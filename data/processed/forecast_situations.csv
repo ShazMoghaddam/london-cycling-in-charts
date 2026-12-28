@@ -1,0 +1,8 @@
+days_like,days,last_week,four_weeks,model,model_without_weather
+All days,364,1.8563,1.5528,1.3772,1.4052
+Weekdays,251,1.8798,1.5662,1.4043,1.4272
+Weekends,105,1.7597,1.4675,1.3159,1.3568
+Dry days,188,1.8984,1.5953,1.4268,1.4247
+Very wet days,28,1.7618,1.4859,1.1746,1.4046
+Bank holidays,8,2.3907,2.254,1.33,1.3507
+Whole-Tube strikes,8,2.5487,2.3141,2.2154,2.1457

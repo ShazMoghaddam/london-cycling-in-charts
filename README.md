@@ -11,7 +11,7 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
   <img alt="Map of central London with the Thames, parks and TfL's cycle routes in different colours. The 100 busiest hire stations cluster around Hyde Park, Waterloo, King's Cross and the City" src="charts/c2-map-light.svg">
 </picture>
 
-**Status:** in progress. The data and findings are ready. Forecasts, a city comparison and the report site come next.
+**Status:** in progress. The data, findings and forecasts are ready. A city comparison and the report site come next.
 
 **Contents:** [What we found](#what-we-found) · [Plan](#plan) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
 
@@ -25,7 +25,8 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
 | [4. The year the rush hour vanished](findings/04-the-year-the-rush-hour-vanished.md) | COVID more than halved the 8am peak, then brought the busiest day in the data |
 | [5. Rain and shine](findings/05-rain-and-shine.md) | Over 10 mm of rain costs about 40% of hires, and weekend riders mind it most |
 | [6. The rise of the e-bike](findings/06-the-rise-of-the-e-bike.md) | E-bikes went from 5% to 19% of hires by adding bikes, not by each one being ridden more |
-| [7. The shape of a year and a week](findings/07-the-shape-of-a-year-and-a-week.md) | June has twice the hires of December, and Tuesday at 8am is the busiest hour |
+| [7. The shape of a year and a week](findings/07-the-shape-of-a-year-and-a-week.md) | June has twice the hires of December, but Christmas Day beats the days either side of it every year |
+| [8. Can we predict tomorrow?](findings/08-can-we-predict-tomorrow.md) | For a whole day at 100 stations, our forecast misses by about 7%, against 16% for the same day last week. Chance sets a limit no model can beat |
 
 Every number in the findings comes from the data when the pages are built. If new data stops supporting a sentence, the build fails.
 
@@ -34,7 +35,7 @@ Every number in the findings comes from the data when the pages are built. If ne
 1. **Data pipeline** (done): every journey since 2017 in one tidy, checked format.
 2. **Context** (done): weather, strikes, bank holidays and TfL's cycle routes.
 3. **Findings** (done): seasons, COVID, the 2023 drop, rain, strikes, e-bikes, and a map of routes and busy stations.
-4. **Forecasts:** hourly demand at the 100 busiest stations, tested against a simple baseline.
+4. **Forecasts** (done): hourly demand at the 100 busiest stations, tested against two simple methods.
 5. **City comparison:** London beside Amsterdam, Copenhagen and Paris.
 6. **Report site.**
 
@@ -70,6 +71,8 @@ python data/fetch.py      # downloads about 13 GB, keeps about 1.5 GB
 python findings/build.py  # redraws the charts and rewrites the findings
 pytest
 ```
+
+Training the forecasts takes several minutes, and is part of the first command. To run it alone, once you have the journeys: `python data/fetch.py --only forecasts`.
 
 If the download stops, run it again and it carries on from the next file.
 

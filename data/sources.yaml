@@ -84,6 +84,40 @@ processed:
       - Only strikes that a source supports as having happened are marked.
       - Bus strikes and strikes at single rail companies are not a complete list.
 
+  forecast_summary.csv: &forecasts
+    title: Average miss for each forecasting method
+    provider: Made by cycling/forecast.py from the TfL journeys and the weather and calendar above
+    url: https://cycling.data.tfl.gov.uk/
+    licence: As for the journeys and the weather
+    caveats:
+      - These are modelled, not measured. The test year is June 2025 to May 2026.
+      - The weather is what really happened, standing in for a weather forecast.
+      - Training again on another computer or library version can change the last decimals.
+
+  forecast_situations.csv:
+    <<: *forecasts
+    title: Average miss by kind of day
+
+  forecast_stations.csv:
+    <<: *forecasts
+    title: Average miss at each of the 100 stations
+
+  forecast_days.csv:
+    <<: *forecasts
+    title: Real and forecast hires a day, all 100 stations together
+
+  forecast_morning.csv:
+    <<: *forecasts
+    title: How many of the 10 fastest-draining stations each method named, by weekday morning
+
+  forecast_example.csv:
+    <<: *forecasts
+    title: One week of hourly hires and forecasts at the busiest station
+
+  forecast_settings.csv:
+    <<: *forecasts
+    title: The model settings tried on the year before the test year
+
 manual:
   strikes.csv:
     title: Tube, rail and bus strikes affecting London, with a source for each day

@@ -1,0 +1,88 @@
+{
+  "options": {
+    "axis": true,
+    "color": [
+      "#6db7ff",
+      "#ff6fa5",
+      "#4fd6a0"
+    ],
+    "frame": "bezel",
+    "heading": "Hires at Christmas",
+    "height": 230,
+    "highlight": "none",
+    "labels": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "series": [
+      "Christmas Eve",
+      "Christmas Day",
+      "Boxing Day"
+    ],
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        7371,
+        9912,
+        10273,
+        15453,
+        10091,
+        8275,
+        6920,
+        9443,
+        8603
+      ],
+      [
+        26589,
+        34300,
+        34116,
+        17451,
+        14859,
+        16248,
+        13302,
+        21563,
+        15085
+      ],
+      [
+        6968,
+        10697,
+        5583,
+        12386,
+        8160,
+        7280,
+        7198,
+        7741,
+        6562
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

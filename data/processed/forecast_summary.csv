@@ -1,0 +1,5 @@
+method,hour_error,station_day_pct,all_stations_day_pct,arrivals_hour_error,chance_hour_error,average_hires_an_hour
+last_week,1.8563,25.6384,16.4675,1.8519,1.1083,2.7467
+four_weeks,1.5528,22.0086,14.434,1.5514,1.1083,2.7467
+model,1.3772,15.6469,6.6469,1.3682,1.1083,2.7467
+model_without_weather,1.4052,18.0233,11.2794,,1.1083,2.7467

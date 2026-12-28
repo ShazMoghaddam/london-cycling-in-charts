@@ -1,0 +1,844 @@
+station_id,name,area,in_use,old_number,new_number,lat,lon,docks,first_hire,last_hire,hires,arrivals
+abbey-orchard-street-westminster,"Abbey Orchard Street, Westminster",Westminster,True,864,003429,51.498125,-0.132102,29,2017-01-01,2026-05-31,127111,152809
+abbotsbury-road-holland-park,"Abbotsbury Road, Holland Park",Holland Park,True,559,200111,51.501391,-0.205991,24,2017-01-02,2026-05-31,42733,39086
+aberdeen-place-st-johns-wood,"Aberdeen Place, St. John's Wood",St. John's Wood,True,394,002698,51.524826,-0.176268,18,2017-01-01,2026-05-31,72177,59991
+aberfeldy-street-poplar,"Aberfeldy Street, Poplar",Poplar,True,554,200078,51.513548,-0.005659,16,2017-01-01,2026-05-31,31601,31525
+abingdon-green-westminster,"Abingdon Green, Westminster",Westminster,True,583,200231,51.49764,-0.125972,20,2017-01-02,2026-05-31,139114,164500
+abingdon-villas-kensington,"Abingdon Villas, Kensington",Kensington,True,38,003442,51.497387,-0.197245,17,2017-01-01,2026-05-31,70707,69795
+abyssinia-close-clapham-junction,"Abyssinia Close, Clapham Junction",Clapham Junction,False,,,,,,2017-01-01,2023-04-10,45194,46800
+ackroyd-drive-bow,"Ackroyd Drive, Bow",Bow,True,505,200038,51.520398,-0.026768,29,2017-01-01,2026-05-31,96734,88768
+ada-street-hackney-central,"Ada Street, Hackney Central",Hackney Central,True,718,300040,51.535716,-0.060291,45,2017-01-01,2026-05-31,114170,119586
+addison-road-holland-park,"Addison Road, Holland Park",Holland Park,True,606,200218,51.504199,-0.210941,26,2017-01-01,2026-05-31,48881,47833
+adeline-place-bloomsbury,"Adeline Place, Bloomsbury",Bloomsbury,True,776,300099,51.517632,-0.129985,22,2025-10-29,2026-05-31,3609,3605
+agar-grove-camden-town,"Agar Grove, Camden Town",Camden Town,True,334,002635,51.542891,-0.132253,18,2025-12-25,2026-05-31,1959,1813
+aintree-street-fulham,"Aintree Street, Fulham",Fulham,True,616,200098,51.481021,-0.209973,24,2017-01-01,2026-05-31,107626,100155
+albany-street-the-regents-park,"Albany Street, The Regent's Park",The Regent's Park,True,881,200134,51.528302,-0.144465,27,2017-01-02,2026-05-31,121123,101938
+albert-bridge-road-battersea-park,"Albert Bridge Road, Battersea Park",Battersea Park,True,710,300045,51.474392,-0.163347,20,2017-01-01,2026-05-31,146390,142540
+albert-embankment-vauxhall,"Albert Embankment, Vauxhall",Vauxhall,True,869,001059,51.490435,-0.122806,24,2017-01-01,2026-05-31,97074,92611
+albert-gardens-stepney,"Albert Gardens, Stepney",Stepney,True,483,022166,51.51328,-0.047784,33,2017-01-01,2026-05-31,104126,96411
+albert-gate-hyde-park,"Albert Gate, Hyde Park",Hyde Park,True,303,001132,51.502953,-0.158456,34,2017-01-01,2026-05-31,456712,454736
+albert-square-stockwell,"Albert Square, Stockwell",Stockwell,True,802,300209,51.47659,-0.118256,32,2017-01-01,2026-05-31,113629,105705
+albert-street-camden-town,"Albert Street, Camden Town",Camden Town,True,456,200118,51.537706,-0.144801,26,2017-01-01,2026-05-31,78657,88305
+alderney-street-pimlico,"Alderney Street, Pimlico",Pimlico,True,185,001174,51.488057,-0.140741,14,2017-01-01,2026-05-31,155385,144339
+aldersgate-street-barbican,"Aldersgate Street, Barbican",Barbican,True,95,001065,51.520841,-0.09734,15,2017-01-01,2026-05-31,195939,199407
+alfreda-street-battersea-park,"Alfreda Street, Battersea Park",Battersea Park,True,726,300047,51.47505,-0.150908,22,2017-01-01,2026-05-31,96156,94270
+all-saints-church-portobello,"All Saints Church, Portobello",Portobello,True,661,300023,51.51632,-0.202608,37,2017-01-01,2026-05-31,154449,152431
+all-saints-road-portobello,"All Saints' Road, Portobello",Portobello,True,643,300026,51.519042,-0.204764,22,2017-01-01,2026-05-31,59313,56127
+allington-street-victoria,"Allington Street, Victoria",Victoria,True,826,300242,51.496863,-0.142943,28,2017-07-20,2026-05-31,237673,239639
+alma-road-wandsworth,"Alma Road, Wandsworth",Wandsworth,True,724,300046,51.457991,-0.184806,28,2017-01-01,2026-05-31,46411,36721
+alpha-grove-millwall,"Alpha Grove, Millwall",Millwall,True,576,200109,51.497304,-0.022793,23,2017-01-01,2026-05-31,45362,45938
+ampton-street-clerkenwell,"Ampton Street, Clerkenwell",Clerkenwell,True,26,001019,51.52728,-0.118295,21,2017-01-01,2026-05-31,84071,74441
+ansell-house-stepney,"Ansell House, Stepney",Stepney,True,500,200148,51.520019,-0.05438,41,2017-01-01,2026-05-31,145136,136617
+antill-road-mile-end,"Antill Road, Mile End",Mile End,True,518,200041,51.528224,-0.037471,30,2017-01-01,2026-05-31,81971,74546
+aquatic-centre-queen-elizabeth-olympic-park,"Aquatic Centre, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,785,300233,51.541482,-0.010437,30,2017-01-01,2026-05-31,297068,299125
+archbishops-park-waterloo,"Archbishop's Park, Waterloo",Waterloo,True,641,300025,51.498241,-0.117495,23,2017-01-01,2026-05-31,79688,85386
+argyle-street-kings-cross,"Argyle Street, Kings Cross",Kings Cross,True,14,001011,51.529416,-0.123944,45,2017-01-01,2026-05-31,532101,522280
+argyll-road-kensington,"Argyll Road, Kensington",Kensington,True,168,003463,51.500401,-0.195455,19,2017-01-01,2026-05-31,78309,78985
+arlington-road-camden-town,"Arlington Road, Camden Town",Camden Town,True,545,200070,51.539957,-0.145246,24,2017-01-01,2026-05-31,78249,78343
+arundel-street-temple,"Arundel Street, Temple",Temple,True,79,003455,51.511726,-0.113855,18,2018-02-21,2026-05-31,59779,63220
+ashley-crescent-battersea,"Ashley Crescent, Battersea",Battersea,True,670,200169,51.467185,-0.152248,28,2017-01-01,2026-05-31,95973,91857
+ashley-place-victoria,"Ashley Place, Victoria",Victoria,True,177,001122,51.49616,-0.140947,25,2017-01-01,2026-05-31,164888,176823
+ashmole-estate-oval,"Ashmole Estate, Oval",Oval,True,654,200223,51.482678,-0.117661,34,2017-01-01,2026-05-31,91065,86514
+aston-street-stepney,"Aston Street, Stepney",Stepney,True,461,200013,51.516,-0.038775,26,2017-01-01,2026-05-31,71981,67595
+austin-road-battersea-park,"Austin Road, Battersea Park",Battersea Park,True,664,300013,51.474376,-0.155442,24,2017-01-01,2026-05-31,115304,111606
+aylward-street-stepney,"Aylward Street, Stepney",Stepney,True,715,300049,51.51563,-0.049067,22,2017-01-01,2026-05-31,66977,60314
+baker-street-marylebone,"Baker Street, Marylebone",Marylebone,True,121,001086,51.518913,-0.156166,22,2017-01-01,2026-05-31,117759,118368
+baldwin-street-st-lukes,"Baldwin Street, St. Luke's",St. Luke's,True,319,003500,51.527025,-0.088542,21,2017-01-01,2026-05-31,129351,129354
+bancroft-road-bethnal-green,"Bancroft Road, Bethnal Green",Bethnal Green,True,520,200234,51.526041,-0.047218,21,2017-01-01,2026-05-31,88280,78039
+bank-of-england-museum-bank,"Bank of England Museum, Bank",Bank,True,340,001201,51.514441,-0.087587,16,2017-01-01,2026-05-31,173171,183269
+bankside-mix-bankside,"Bankside Mix, Bankside",Bankside,True,193,000963,51.505817,-0.100186,60,2017-01-01,2026-05-31,150528,174188
+barbican-centre-barbican,"Barbican Centre, Barbican",Barbican,True,275,001191,51.520044,-0.092176,19,2017-01-01,2026-05-31,108755,111172
+barons-court-station-west-kensington,"Barons Court Station, West Kensington",West Kensington,True,707,200197,51.490217,-0.215087,32,2017-01-01,2026-05-31,132342,127576
+bath-street-st-lukes,"Bath Street, St. Luke's",St. Luke's,True,119,000964,51.525893,-0.090847,18,2017-01-01,2026-05-31,175269,176836
+battersea-church-road-battersea,"Battersea Church Road, Battersea",Battersea,True,700,200201,51.476964,-0.174347,25,2017-01-01,2026-05-31,111554,106319
+battersea-park-road-nine-elms,"Battersea Park Road, Nine Elms",Nine Elms,True,631,200183,51.479501,-0.14177,27,2017-01-01,2026-05-31,187494,183513
+battersea-power-station-battersea-park,"Battersea Power Station, Battersea Park",Battersea Park,True,821,300221,51.483507,-0.147714,27,2017-02-02,2026-05-31,248307,244192
+baylis-road-waterloo,"Baylis Road, Waterloo",Waterloo,True,272,001133,51.501444,-0.110699,22,2017-01-02,2026-05-31,242479,250586
+bayswater-road-hyde-park,"Bayswater Road, Hyde Park",Hyde Park,True,153,001096,51.511933,-0.174411,27,2017-03-28,2026-05-31,260310,243013
+bbc-white-city-white-city,"BBC White City, White City",White City,True,879,200136,51.514767,-0.225786,36,2017-01-01,2026-05-31,96904,100854
+beaumont-street-marylebone,"Beaumont Street, Marylebone",Marylebone,True,242,003482,51.522008,-0.151359,23,2017-01-01,2026-05-31,117107,116265
+bedford-way-bloomsbury,"Bedford Way, Bloomsbury",Bloomsbury,True,287,001156,51.523673,-0.128377,23,2017-01-01,2026-05-31,74719,71883
+belford-house-haggerston,"Belford House, Haggerston",Haggerston,True,699,200057,51.536654,-0.07023,39,2017-01-01,2026-05-31,52008,44829
+belgrave-road-victoria,"Belgrave Road, Victoria",Victoria,True,,,,,,2017-01-01,2026-05-31,134895,136427
+belgrave-square-belgravia,"Belgrave Square, Belgravia",Belgravia,True,181,003473,51.499412,-0.152317,21,2017-01-01,2026-05-31,69775,68506
+bell-lane-liverpool-street,"Bell Lane, Liverpool Street",Liverpool Street,True,506,200036,51.517475,-0.075855,23,2017-01-01,2026-05-31,127047,129097
+bell-street-marylebone,"Bell Street, Marylebone",Marylebone,True,182,001166,51.522029,-0.165842,18,2017-01-01,2026-05-31,104421,100501
+belvedere-road-1-south-bank,"Belvedere Road 1, South Bank",South Bank,True,273,001186,51.506133,-0.114686,38,2017-01-03,2026-05-31,135156,151071
+belvedere-road-2-south-bank,"Belvedere Road 2, South Bank",South Bank,True,819,300246,51.50621,-0.114842,38,2017-01-03,2026-05-31,97519,106374
+bermondsey-station-bermondsey,"Bermondsey Station, Bermondsey",Bermondsey,True,845,300253,51.497995,-0.063471,30,2021-01-14,2026-05-31,61077,63847
+bermondsey-street-bermondsey,"Bermondsey Street, Bermondsey",Bermondsey,True,321,002637,51.497855,-0.081608,24,2017-01-01,2026-05-31,190634,185505
+berry-street-clerkenwell,"Berry Street, Clerkenwell",Clerkenwell,True,246,001159,51.522853,-0.099994,41,2017-01-01,2026-05-31,165221,168907
+beryl-road-hammersmith,"Beryl Road, Hammersmith",Hammersmith,True,686,200097,51.488144,-0.222456,26,2017-01-01,2026-05-31,81940,80351
+bethnal-green-garden-bethnal-green,"Bethnal Green Garden, Bethnal Green",Bethnal Green,True,444,200047,51.52568,-0.055312,24,2017-01-01,2026-05-31,98729,94806
+bethnal-green-road-shoreditch,"Bethnal Green Road, Shoreditch",Shoreditch,True,132,000973,51.523648,-0.074754,38,2017-01-01,2026-05-31,325245,327350
+bevington-road-north-kensington,"Bevington Road, North Kensington",North Kensington,False,,,,,,2017-01-03,2020-06-14,6862,5822
+bevington-road-west-north-kensington,"Bevington Road West, North Kensington",North Kensington,True,807,300236,51.5212,-0.208888,24,2017-01-01,2026-05-31,112644,111216
+binfield-road-stockwell,"Binfield Road, Stockwell",Stockwell,True,772,300015,51.472509,-0.122831,35,2017-01-01,2026-05-31,152024,153604
+birkenhead-street-kings-cross,"Birkenhead Street, King's Cross",King's Cross,True,798,300212,51.530199,-0.122299,27,2017-01-01,2026-05-31,148761,150051
+bishops-avenue-fulham,"Bishop's Avenue, Fulham",Fulham,True,681,200043,51.473036,-0.214749,46,2017-01-01,2026-05-31,97175,98275
+bishops-bridge-road-east-bayswater,"Bishop's Bridge Road East, Bayswater",Bayswater,True,592,200108,51.5171,-0.18377,20,2017-01-01,2026-05-31,61674,52640
+bishops-bridge-road-west-bayswater,"Bishop's Bridge Road West, Bayswater",Bayswater,True,568,200110,51.51616,-0.18697,18,2017-01-01,2026-05-31,157650,150958
+black-lion-gate-kensington-gardens,"Black Lion Gate, Kensington Gardens",Kensington Gardens,True,307,001157,51.509908,-0.187842,24,2017-01-01,2026-05-31,443787,441053
+black-prince-road-vauxhall,"Black Prince Road, Vauxhall",Vauxhall,True,310,001205,51.490867,-0.116911,19,2017-01-01,2026-05-31,114918,111612
+blackfriars-road-southwark,"Blackfriars Road, Southwark",Southwark,True,792,STAT-0792,51.505461,-0.10454,42,2017-01-01,2026-05-31,129163,132787
+blackfriars-station-st-pauls,"Blackfriars Station, St. Paul's",St. Paul's,True,659,200212,51.511934,-0.103078,35,2019-12-17,2026-05-31,129487,134327
+blenheim-crescent-ladbroke-grove,"Blenheim Crescent, Ladbroke Grove",Ladbroke Grove,True,742,300090,51.515108,-0.208565,22,2017-01-01,2026-05-31,99823,99339
+blythe-road-olympia,"Blythe Road, Olympia",Olympia,True,525,200153,51.496927,-0.2135,24,2022-02-02,2026-05-31,34671,33769
+blythe-road-west-shepherds-bush,"Blythe Road West, Shepherd's Bush",Shepherd's Bush,True,657,200220,51.49968,-0.221791,21,2017-01-01,2026-05-31,66164,65273
+bolsover-street-fitzrovia,"Bolsover Street, Fitzrovia",Fitzrovia,True,28,001025,51.523518,-0.143613,19,2017-01-01,2026-05-31,140425,137144
+bonner-gate-victoria-park,"Bonner Gate, Victoria Park",Victoria Park,True,502,200241,51.53341,-0.049591,21,2019-08-01,2026-05-31,129711,126791
+bonny-street-camden-town,"Bonny Street, Camden Town",Camden Town,True,462,200105,51.541603,-0.138853,45,2017-01-01,2026-05-31,155209,147926
+borough-high-street-the-borough,"Borough High Street, The Borough",The Borough,True,125,000996,51.500694,-0.094524,21,2017-01-01,2026-05-31,111857,110858
+borough-road-elephant-castle,"Borough Road, Elephant & Castle",Elephant & Castle,True,92,001082,51.498898,-0.10044,41,2017-01-01,2026-05-31,93313,95291
+boston-place-marylebone,"Boston Place, Marylebone",Marylebone,True,45,001035,51.522511,-0.162298,26,2017-01-01,2026-05-31,188208,151212
+bourne-street-belgravia,"Bourne Street, Belgravia",Belgravia,True,259,001180,51.490959,-0.153233,16,2018-04-15,2026-05-31,87266,87580
+bouverie-street-temple,"Bouverie Street, Temple",Temple,False,,,,,,2017-01-03,2024-10-13,102572,113312
+bow-church-station-bow,"Bow Church Station, Bow",Bow,True,495,200252,51.528169,-0.018703,39,2017-01-01,2026-05-31,121752,117802
+bow-road-station-bow,"Bow Road Station, Bow",Bow,True,498,200251,51.527058,-0.025296,42,2017-01-01,2026-05-31,101391,94995
+bradmead-battersea-park,"Bradmead, Battersea Park",Battersea Park,False,,,,,,2017-01-01,2021-04-03,25808,23928
+braham-street-aldgate,"Braham Street, Aldgate",Aldgate,True,115,001062,51.514233,-0.073537,34,2017-01-01,2026-05-31,191129,194152
+bramham-gardens-earls-court,"Bramham Gardens, Earl's Court",Earl's Court,True,219,001183,51.490163,-0.190393,29,2017-01-01,2026-05-31,169964,153623
+brandon-street-walworth,"Brandon Street, Walworth",Walworth,True,850,300060,51.489102,-0.091548,22,2022-08-19,2026-05-31,33011,31986
+breams-buildings-holborn,"Breams Buildings, Holborn",Holborn,True,84,003449,51.515937,-0.111778,25,2017-01-01,2026-05-31,83266,85190
+brick-lane-market-shoreditch,"Brick Lane Market, Shoreditch",Shoreditch,True,399,002687,51.522617,-0.071653,24,2017-01-01,2026-05-31,126278,126769
+bricklayers-arms-borough,"Bricklayers Arms, Borough",Borough,True,94,001070,51.495061,-0.085814,28,2017-01-01,2026-05-31,159276,153813
+bridge-avenue-hammersmith,"Bridge Avenue, Hammersmith",Hammersmith,True,730,300082,51.492084,-0.229116,18,2017-01-01,2026-05-31,126667,129476
+british-museum-bloomsbury,"British Museum, Bloomsbury",Bloomsbury,True,24,000981,51.51908,-0.124678,35,2017-01-01,2026-05-31,156561,156660
+broadcasting-house-marylebone,"Broadcasting House, Marylebone",Marylebone,True,6,003424,51.518117,-0.144228,18,2017-01-01,2026-05-31,129705,134389
+broadley-terrace-marylebone,"Broadley Terrace, Marylebone",Marylebone,True,759,300072,51.524561,-0.165668,18,2017-01-01,2026-05-31,51318,43535
+broadwick-street-soho,"Broadwick Street, Soho",Soho,True,260,003489,51.513684,-0.13558,18,2017-01-01,2026-05-31,143588,149822
+bromley-high-street-bow,"Bromley High Street, Bow",Bow,True,484,022172,51.528828,-0.013258,24,2017-01-01,2026-05-31,57595,56730
+brook-green-south-brook-green,"Brook Green South, Brook Green",Brook Green,True,634,300002,51.494347,-0.215804,33,2017-01-02,2026-05-31,73778,73759
+broomhouse-lane-parsons-green,"Broomhouse Lane, Parsons Green",Parsons Green,True,656,200040,51.468418,-0.199135,29,2017-01-01,2026-05-31,41982,41047
+brunswick-square-bloomsbury,"Brunswick Square, Bloomsbury",Bloomsbury,True,11,001022,51.523951,-0.122502,24,2017-01-01,2026-05-31,131714,130108
+brushfield-street-liverpool-street,"Brushfield Street, Liverpool Street",Liverpool Street,True,251,001161,51.518908,-0.079249,34,2017-01-01,2026-05-31,349022,423278
+bruton-street-mayfair,"Bruton Street, Mayfair",Mayfair,True,44,001034,51.510736,-0.144165,21,2017-01-01,2026-05-31,77543,82263
+buckingham-gate-westminster,"Buckingham Gate, Westminster",Westminster,True,646,200178,51.498865,-0.137424,16,2017-01-01,2026-05-31,140368,153320
+bucknall-street-covent-garden,"Bucknall Street, Covent Garden",Covent Garden,True,244,001145,51.51615,-0.128417,18,2017-01-01,2026-05-31,145650,149694
+bunhill-row-moorgate,"Bunhill Row, Moorgate",Moorgate,True,331,001211,51.520858,-0.089887,30,2017-01-01,2026-05-31,173395,193373
+burdett-road-mile-end,"Burdett Road, Mile End",Mile End,True,890,200123,51.516196,-0.029137,33,2017-01-01,2026-05-31,102545,102651
+burgess-park-albany-road-walworth,"Burgess Park Albany Road, Walworth",Walworth,True,846,300063,51.48224,-0.094284,30,2022-08-19,2026-05-31,51835,52087
+bury-place-holborn,"Bury Place, Holborn",Holborn,True,562,200074,51.51742,-0.123189,21,2017-01-01,2026-05-31,92716,96326
+butler-place-westminster,"Butler Place, Westminster",Westminster,True,359,002662,51.497829,-0.13544,18,2017-01-01,2026-05-31,81208,89616
+buxton-street-1-shoreditch,"Buxton Street 1, Shoreditch",Shoreditch,True,390,001223,51.521776,-0.068856,41,2017-01-01,2026-05-31,55458,51460
+cadogan-close-victoria-park,"Cadogan Close, Victoria Park",Victoria Park,True,692,200112,51.542118,-0.028941,22,2017-01-01,2026-05-31,130843,130629
+cadogan-gardens-chelsea,"Cadogan Gardens, Chelsea",Chelsea,True,395,002695,51.492462,-0.159919,15,2017-01-01,2026-05-31,141212,146237
+cadogan-place-knightsbridge,"Cadogan Place, Knightsbridge",Knightsbridge,True,211,003469,51.494645,-0.158105,34,2017-01-01,2026-05-31,92147,105409
+caldwell-street-stockwell,"Caldwell Street, Stockwell",Stockwell,True,603,200137,51.477839,-0.116493,44,2017-01-01,2026-05-31,112650,113738
+calshot-street-kings-cross,"Calshot Street, King's Cross",King's Cross,True,70,001066,51.53136,-0.117069,24,2017-01-01,2026-05-31,51586,42965
+camley-street-camden-town,"Camley Street, Camden Town",Camden Town,True,,,,,,2024-06-11,2026-05-31,10735,10141
+campden-hill-road-notting-hill,"Campden Hill Road, Notting Hill",Notting Hill,True,212,003487,51.506584,-0.199004,17,2017-01-01,2026-05-31,48347,39681
+canada-water-station,Canada Water Station,Canada Water Station,False,,,,,,,,0,1
+canada-water-station-rotherhithe,"Canada Water Station, Rotherhithe",Rotherhithe,True,844,300252,51.498439,-0.04915,35,2020-12-23,2026-05-31,78736,82459
+canton-street-poplar,"Canton Street, Poplar",Poplar,True,487,022175,51.511811,-0.025626,23,2017-01-01,2026-05-31,52355,51154
+cantrell-road-bow,"Cantrell Road, Bow",Bow,True,468,200150,51.521564,-0.022694,24,2017-01-01,2026-05-31,35691,32135
+carey-street-holborn,"Carey Street, Holborn",Holborn,True,232,001139,51.51501,-0.112753,16,2017-01-01,2026-05-31,51771,54286
+carnegie-street-kings-cross,"Carnegie Street, King's Cross",King's Cross,True,674,300035,51.535467,-0.116191,40,2017-01-01,2026-05-31,79108,60374
+cartier-circle-canary-wharf,"Cartier Circle, Canary Wharf",Canary Wharf,False,,,,,,2022-01-27,2022-02-01,75,58
+cartwright-gardens-bloomsbury,"Cartwright Gardens, Bloomsbury",Bloomsbury,True,16,001010,51.526357,-0.125979,21,2017-01-01,2026-05-31,119970,108830
+castalia-square-cubitt-town,"Castalia Square, Cubitt Town",Cubitt Town,False,,,,,,2017-01-04,2019-07-29,3388,4075
+castlehaven-road-camden-town,"Castlehaven Road, Camden Town",Camden Town,True,457,200016,51.542138,-0.145393,29,2017-01-01,2026-05-31,159025,155819
+central-house-aldgate,"Central House, Aldgate",Aldgate,True,33,003430,51.515231,-0.07015,24,2017-01-01,2026-05-31,148755,149124
+cephas-street-bethnal-green,"Cephas Street, Bethnal Green",Bethnal Green,True,501,200073,51.522561,-0.054883,24,2017-01-01,2026-05-31,90086,81954
+chadwell-street-angel,"Chadwell Street, Angel",Angel,True,254,003471,51.530515,-0.106408,18,2017-01-01,2026-05-31,116744,101160
+chancery-lane-holborn,"Chancery Lane, Holborn",Holborn,False,,,,,,2017-01-01,2024-02-12,55089,56189
+chapel-place-marylebone,"Chapel Place, Marylebone",Marylebone,True,141,001003,51.515308,-0.147203,29,2017-01-01,2026-05-31,126332,134549
+charing-cross-hospital-hammersmith,"Charing Cross Hospital, Hammersmith",Hammersmith,True,696,300018,51.487285,-0.217995,21,2017-01-01,2026-05-31,96853,95347
+charlbert-street-st-johns-wood,"Charlbert Street, St. John's Wood",St. John's Wood,True,7,003422,51.5343,-0.168074,16,2017-01-01,2026-05-31,73984,67197
+charles-ii-street-west-end,"Charles II Street, West End",West End,True,226,003488,51.508446,-0.131961,24,2017-01-01,2026-05-31,123939,138098
+charlotte-street-fitzrovia,"Charlotte Street, Fitzrovia",Fitzrovia,True,381,002669,51.51953,-0.135777,14,2017-01-01,2026-05-31,105676,107591
+charlotte-terrace-angel,"Charlotte Terrace, Angel",Angel,True,697,200129,51.536392,-0.112721,25,2017-01-01,2026-05-31,78563,60574
+cheapside-bank,"Cheapside, Bank",Bank,True,427,022180,51.51397,-0.09294,43,2017-01-01,2026-05-31,290224,306855
+chelsea-bridge-pimlico,"Chelsea Bridge, Pimlico",Pimlico,True,419,022160,51.485821,-0.149004,15,2017-01-01,2026-05-31,106361,103957
+chelsea-green-chelsea,"Chelsea Green, Chelsea",Chelsea,True,220,001179,51.490664,-0.166485,15,2017-01-01,2026-05-31,79914,81144
+chepstow-villas-notting-hill,"Chepstow Villas, Notting Hill",Notting Hill,True,151,001120,51.512136,-0.201554,26,2017-01-01,2026-05-31,94585,80836
+cheshire-street-bethnal-green,"Cheshire Street, Bethnal Green",Bethnal Green,True,445,200003,51.52388,-0.065076,28,2017-01-01,2026-05-31,85564,75015
+chesilton-road-fulham,"Chesilton Road, Fulham",Fulham,True,727,300054,51.475698,-0.205876,23,2017-01-01,2026-05-31,112300,108100
+chicheley-street-south-bank,"Chicheley Street, South Bank",South Bank,True,672,200206,51.502698,-0.116747,24,2022-12-07,2026-05-31,62050,64570
+chrisp-street-market-poplar,"Chrisp Street Market, Poplar",Poplar,True,516,200089,51.5112,-0.014438,18,2017-01-01,2026-05-31,64301,65005
+christian-street-whitechapel,"Christian Street, Whitechapel",Whitechapel,True,489,022177,51.513074,-0.064094,34,2017-01-01,2026-05-31,109110,94950
+christopher-street-liverpool-street,"Christopher Street, Liverpool Street",Liverpool Street,True,3,001012,51.521283,-0.084605,32,2017-01-01,2026-05-31,98617,112475
+city-road-angel,"City Road, Angel",Angel,True,365,002690,51.530344,-0.100168,47,2017-01-01,2026-05-31,104442,82566
+clapham-common-north-side-clapham-common,"Clapham Common North Side, Clapham Common",Clapham Common,True,768,300065,51.461343,-0.159322,37,2017-01-01,2026-05-31,122753,114678
+clapham-common-station-clapham-common,"Clapham Common Station, Clapham Common",Clapham Common,True,355,002694,51.461388,-0.139221,21,2021-01-04,2026-05-31,123706,122379
+clapham-road-lingham-street-stockwell,"Clapham Road, Lingham Street, Stockwell",Stockwell,True,814,300245,51.471433,-0.12367,30,2017-01-01,2026-05-31,61790,60223
+clapham-south-clapham-south,"Clapham South, Clapham South",Clapham South,True,753,300006,51.452997,-0.148651,28,2023-08-24,2026-05-31,25097,24882
+claremont-square-angel,"Claremont Square, Angel",Angel,True,189,STAT-0189,51.531666,-0.109914,18,2017-01-01,2026-05-31,77138,53095
+clarence-walk-stockwell,"Clarence Walk, Stockwell",Stockwell,True,630,200194,51.470732,-0.126994,28,2017-01-01,2026-05-31,60137,56197
+clarendon-road-avondale,"Clarendon Road, Avondale",Avondale,True,663,200124,51.51323,-0.211593,24,2017-01-01,2026-05-31,49960,48869
+clarges-street-mayfair,"Clarges Street, Mayfair",Mayfair,True,528,200088,51.507326,-0.145827,16,2017-01-04,2026-05-31,50670,56651
+clarkson-street-bethnal-green,"Clarkson Street, Bethnal Green",Bethnal Green,True,507,200131,51.528692,-0.059091,31,2017-01-01,2026-05-31,58751,52540
+claverton-street-pimlico,"Claverton Street, Pimlico",Pimlico,True,291,001135,51.484839,-0.138089,32,2017-01-01,2026-05-31,95896,87010
+cleaver-street-kennington,"Cleaver Street, Kennington",Kennington,True,412,010628,51.488105,-0.110121,17,2017-01-01,2026-05-31,60098,58473
+clements-road-bermondsey,"Clements Road, Bermondsey",Bermondsey,True,687,200216,51.4954,-0.061698,23,2022-10-11,2026-05-31,16140,16707
+clerkenwell-green-clerkenwell,"Clerkenwell Green, Clerkenwell",Clerkenwell,True,135,001053,51.52326,-0.104708,21,2017-01-01,2026-05-31,161809,164115
+cleveland-gardens-bayswater,"Cleveland Gardens, Bayswater",Bayswater,True,164,001178,51.515607,-0.183118,16,2017-01-01,2026-05-31,78878,68662
+cleveland-way-stepney,"Cleveland Way, Stepney",Stepney,True,503,200250,51.520893,-0.051394,36,2017-01-01,2026-05-31,195873,192895
+clifford-street-mayfair,"Clifford Street, Mayfair",Mayfair,True,391,002688,51.510662,-0.142345,17,2017-01-01,2026-05-31,43654,56622
+clifton-road-maida-vale,"Clifton Road, Maida Vale",Maida Vale,True,255,001147,51.525575,-0.179592,22,2017-01-01,2026-05-31,108004,100149
+clifton-street-shoreditch,"Clifton Street, Shoreditch",Shoreditch,True,323,003501,51.523196,-0.083067,24,2017-01-01,2026-05-31,64898,67504
+clinton-road-mile-end,"Clinton Road, Mile End",Mile End,True,522,200161,51.525941,-0.036017,36,2017-01-01,2026-05-31,90303,90750
+cloudesley-road-angel,"Cloudesley Road, Angel",Angel,True,93,STAT-0093,51.534408,-0.109025,37,2017-01-01,2026-05-31,99442,60911
+colet-gardens-hammersmith,"Colet Gardens, Hammersmith",Hammersmith,True,608,200224,51.491093,-0.216493,30,2017-01-02,2026-05-31,15121,15830
+collingham-gardens-earls-court,"Collingham Gardens, Earl's Court",Earl's Court,True,171,003459,51.491615,-0.186753,14,2017-01-01,2026-05-31,94734,89552
+colombo-street-southwark,"Colombo Street, Southwark",Southwark,True,240,STAT-0240,51.505459,-0.105692,14,2017-01-03,2026-05-31,34669,35845
+columbia-road-shoreditch,"Columbia Road, Shoreditch",Shoreditch,True,401,002701,51.528187,-0.075375,24,2017-01-01,2026-05-31,138255,128055
+commercial-street-shoreditch,"Commercial Street, Shoreditch",Shoreditch,True,40,001083,51.52127,-0.075578,16,2017-01-01,2026-05-31,99887,101933
+concert-hall-approach-1-south-bank,"Concert Hall Approach 1, South Bank",South Bank,False,,,,,,2017-01-02,2024-08-29,75560,79086
+concert-hall-approach-south-bank,"Concert Hall Approach, South Bank",South Bank,True,336,001212,51.504841,-0.115153,30,2017-01-02,2026-05-31,77848,90574
+coomer-place-west-kensington,"Coomer Place, West Kensington",West Kensington,True,852,200081,51.48357,-0.202038,27,2017-01-01,2026-05-31,131291,130276
+copper-box-arena-queen-elizabeth-olympic-park,"Copper Box Arena, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,788,300226,51.544909,-0.020542,31,2017-01-01,2026-05-31,62683,63372
+coram-street-bloomsbury,"Coram Street, Bloomsbury",Bloomsbury,True,796,300201,51.524,-0.126409,29,2017-01-01,2026-05-31,87863,76699
+cotton-garden-estate-kennington,"Cotton Garden Estate, Kennington",Kennington,True,62,000990,51.490757,-0.106323,24,2017-01-01,2026-05-31,69724,63775
+courland-grove-wandsworth-road,"Courland Grove, Wandsworth Road",Wandsworth Road,True,624,200173,51.472918,-0.132102,40,2017-01-01,2026-05-31,89207,86356
+crabtree-lane-fulham,"Crabtree Lane, Fulham",Fulham,True,655,200221,51.482944,-0.219346,27,2017-01-02,2026-05-31,76243,74074
+cranmer-road-stockwell,"Cranmer Road, Stockwell",Stockwell,True,827,300247,51.479601,-0.111471,24,2018-02-05,2026-05-31,117630,117912
+craven-street-strand,"Craven Street, Strand",Strand,True,341,001160,51.508103,-0.126021,23,2017-01-03,2026-05-31,294664,304135
+crawford-street-marylebone,"Crawford Street, Marylebone",Marylebone,True,43,001036,51.52026,-0.157183,18,2017-01-01,2026-05-31,133277,131890
+crimscott-street-bermondsey,"Crimscott Street, Bermondsey",Bermondsey,True,849,300061,51.495598,-0.078893,19,2022-12-09,2026-05-31,36360,34816
+crinan-street-kings-cross,"Crinan Street, King's Cross",King's Cross,True,431,022183,51.534474,-0.122203,20,2017-01-01,2026-05-31,53635,54231
+crisp-road-hammersmith,"Crisp Road, Hammersmith",Hammersmith,True,682,200059,51.488108,-0.226606,46,2017-01-01,2026-05-31,132539,137184
+cromer-street-bloomsbury,"Cromer Street, Bloomsbury",Bloomsbury,True,793,300205,51.528279,-0.119558,28,2017-01-01,2026-05-31,74407,69954
+crosswall-tower,"Crosswall, Tower",Tower,True,104,000991,51.511594,-0.077121,34,2017-01-01,2026-05-31,264250,279202
+culvert-road-battersea,"Culvert Road, Battersea",Battersea,True,750,300080,51.471095,-0.15785,27,2017-01-01,2026-05-31,49363,47052
+curlew-street-shad-thames,"Curlew Street, Shad Thames",Shad Thames,True,298,001213,51.502279,-0.074189,21,2017-01-01,2026-05-31,188586,188689
+curzon-street-mayfair,"Curzon Street, Mayfair",Mayfair,True,49,003437,51.507069,-0.145904,16,2017-01-06,2026-05-31,83483,96725
+danvers-street-west-chelsea,"Danvers Street, West Chelsea",West Chelsea,True,610,200222,51.482567,-0.172078,21,2017-01-01,2026-05-31,95471,93729
+de-vere-gardens-kensington,"De Vere Gardens, Kensington",Kensington,True,36,003446,51.501737,-0.18498,28,2017-01-01,2026-05-31,131042,116796
+denyer-street-knightsbridge,"Denyer Street, Knightsbridge",Knightsbridge,True,209,003454,51.493583,-0.165101,30,2017-01-01,2026-05-31,65359,65682
+derry-street-kensington,"Derry Street, Kensington",Kensington,True,133,003436,51.501364,-0.191462,18,2017-01-01,2026-05-31,236621,243064
+devons-road-bow,"Devons Road, Bow",Bow,True,496,200255,51.52512,-0.015578,39,2017-01-01,2026-05-31,70111,69099
+devonshire-square-liverpool-street,"Devonshire Square, Liverpool Street",Liverpool Street,False,87,003438,51.516468,-0.079684,16,2017-01-01,2023-07-07,74617,76613
+devonshire-terrace-bayswater,"Devonshire Terrace, Bayswater",Bayswater,True,397,001227,51.51348,-0.17977,16,2017-01-01,2026-05-31,157555,142196
+dickens-square-borough,"Dickens Square, Borough",Borough,True,317,001208,51.496791,-0.093913,32,2017-01-01,2026-05-31,55935,55131
+disraeli-road-putney,"Disraeli Road, Putney",Putney,True,708,200217,51.46161,-0.216145,33,2017-01-01,2026-05-31,63795,67068
+dock-street-wapping,"Dock Street, Wapping",Wapping,True,237,003467,51.509786,-0.068161,30,2017-01-01,2026-05-31,133444,131712
+doddington-grove-kennington,"Doddington Grove, Kennington",Kennington,True,580,200084,51.486929,-0.102996,36,2017-01-01,2026-05-31,116667,111516
+doric-way-somers-town,"Doric Way, Somers Town",Somers Town,True,25,001004,51.528833,-0.13225,50,2017-01-01,2026-05-31,153069,130409
+dorothy-road-clapham-junction,"Dorothy Road, Clapham Junction",Clapham Junction,True,683,200119,51.465064,-0.16375,28,2017-01-01,2026-05-31,80585,77809
+dorset-square-marylebone,"Dorset Square, Marylebone",Marylebone,True,201,001162,51.522596,-0.161113,16,2017-01-01,2026-05-31,148063,147692
+drayton-gardens-west-chelsea,"Drayton Gardens, West Chelsea",West Chelsea,True,589,200060,51.487196,-0.179369,18,2017-01-01,2026-05-31,176697,178052
+driffield-road-old-ford,"Driffield Road, Old Ford",Old Ford,True,521,200030,51.534137,-0.037366,19,2017-01-01,2026-05-31,112766,108881
+drummond-street-euston,"Drummond Street, Euston",Euston,True,20,000993,51.527326,-0.136052,28,2017-01-02,2026-05-31,74100,57763
+drury-lane-covent-garden,"Drury Lane, Covent Garden",Covent Garden,True,18,001007,51.51477,-0.122219,27,2017-01-01,2026-05-31,214839,226343
+duke-street-hill-london-bridge,"Duke Street Hill, London Bridge",London Bridge,True,732,300083,51.506304,-0.087262,21,2017-01-01,2026-05-31,370787,389703
+dunston-road-haggerston,"Dunston Road, Haggerston",Haggerston,True,717,300024,51.536585,-0.075885,43,2017-01-01,2026-05-31,196972,184808
+durant-street-bethnal-green,"Durant Street, Bethnal Green",Bethnal Green,True,702,200213,51.528681,-0.06555,24,2017-01-01,2026-05-31,107639,95732
+eagle-wharf-road-hoxton,"Eagle Wharf Road, Hoxton",Hoxton,True,574,200246,51.53356,-0.09315,45,2017-01-01,2026-05-31,245747,205482
+east-ferry-road-cubitt-town,"East Ferry Road, Cubitt Town",Cubitt Town,True,455,200031,51.49447,-0.014409,17,2017-01-01,2026-05-31,37089,38226
+east-india-dlr-blackwall,"East India DLR, Blackwall",Blackwall,True,547,200127,51.509474,-0.002275,51,2017-01-01,2026-05-31,63738,69245
+east-road-hoxton,"East Road, Hoxton",Hoxton,True,50,001054,51.528673,-0.087459,27,2017-01-01,2026-05-31,99208,85710
+east-village-queen-elizabeth-olympic-park,"East Village, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,784,300200,51.546326,-0.009935,34,2017-01-01,2026-05-31,124222,124828
+eastbourne-mews-paddington,"Eastbourne Mews, Paddington",Paddington,True,330,001203,51.516417,-0.179135,34,2017-01-01,2026-05-31,166744,146299
+eaton-square-belgravia,"Eaton Square, Belgravia",Belgravia,True,124,001069,51.496544,-0.150905,18,2017-01-01,2026-05-31,58502,56962
+eaton-square-south-belgravia,"Eaton Square (South), Belgravia",Belgravia,True,423,022164,51.494561,-0.153933,31,2017-01-01,2026-05-31,66696,69190
+ebury-bridge-pimlico,"Ebury Bridge, Pimlico",Pimlico,True,424,022159,51.490491,-0.149186,29,2017-01-01,2026-05-31,104787,98711
+eccleston-place-victoria,"Eccleston Place, Victoria",Victoria,True,167,003465,51.49395,-0.147624,19,2017-01-01,2026-05-31,201015,203349
+edgware-road-station-marylebone,"Edgware Road Station, Marylebone",Marylebone,False,,,,,,2017-01-01,2025-12-10,120917,104930
+eel-brook-common-walham-green,"Eel Brook Common, Walham Green",Walham Green,True,618,300003,51.476259,-0.193254,24,2017-01-01,2026-05-31,80627,77701
+elgin-avenue-maida-hill,"Elgin Avenue, Maida Hill",Maida Hill,True,760,300071,51.524309,-0.201234,18,2023-06-08,2026-05-31,26155,25528
+elizabeth-bridge-victoria,"Elizabeth Bridge, Victoria",Victoria,True,288,001138,51.492369,-0.147478,34,2017-01-01,2026-05-31,148991,164044
+elysium-place-fulham,"Elysium Place, Fulham",Fulham,True,617,200028,51.471079,-0.207842,21,2017-01-01,2026-05-31,50793,47466
+embankment-horse-guards-westminster,"Embankment (Horse Guards), Westminster",Westminster,False,,,,,,2018-04-12,2018-04-14,23,25
+embankment-savoy-strand,"Embankment (Savoy), Strand",Strand,True,309,001192,51.509631,-0.119047,41,2017-01-03,2026-05-31,104808,116142
+emperors-gate-south-kensington,"Emperor's Gate, South Kensington",South Kensington,True,128,001116,51.495362,-0.185296,22,2017-01-01,2026-05-31,107107,105687
+empire-square-the-borough,"Empire Square, The Borough",The Borough,True,269,001209,51.500823,-0.08974,46,2017-01-01,2026-05-31,130761,132574
+endsleigh-gardens-euston,"Endsleigh Gardens, Euston",Euston,True,214,001079,51.526838,-0.130504,32,2017-01-01,2026-05-31,169004,155246
+erin-close-walham-green,"Erin Close, Walham Green",Walham Green,True,691,200184,51.479463,-0.195777,24,2017-01-01,2026-05-31,135644,138165
+esmond-street-putney,"Esmond Street, Putney",Putney,True,678,200170,51.462312,-0.211468,30,2017-01-01,2026-05-31,24629,26149
+ethelburga-estate-battersea-park,"Ethelburga Estate, Battersea Park",Battersea Park,True,658,300005,51.477292,-0.164786,30,2017-01-01,2026-05-31,217825,215944
+euston-road-euston,"Euston Road, Euston",Euston,True,69,000983,51.526236,-0.134407,24,2017-01-01,2026-05-31,93074,89908
+euston-square-gardens-euston,"Euston Square Gardens, Euston",Euston,True,795,300203,51.527068,-0.131861,30,2017-01-01,2026-05-31,76683,76038
+everington-street-fulham,"Everington Street, Fulham",Fulham,True,711,300028,51.483356,-0.216305,31,2017-01-01,2026-05-31,78609,75966
+eversholt-street-camden-town,"Eversholt Street, Camden Town",Camden Town,True,131,001005,51.533005,-0.136792,16,2017-01-01,2026-05-31,75571,69969
+evesham-street-avondale,"Evesham Street, Avondale",Avondale,True,652,300022,51.511486,-0.21819,20,2017-01-02,2026-05-31,33845,35336
+exhibition-road-knightsbridge,"Exhibition Road, Knightsbridge",Knightsbridge,True,428,022179,51.499917,-0.174554,20,2017-01-01,2026-05-31,296627,335384
+exhibition-road-museums-1-south-kensington,"Exhibition Road Museums 1, South Kensington",South Kensington,True,432,022158,51.496468,-0.173796,13,2017-01-01,2026-05-31,133855,139034
+exhibition-road-museums-2-south-kensington,"Exhibition Road Museums 2, South Kensington",South Kensington,True,482,200052,51.495947,-0.173689,14,2020-07-22,2026-05-31,63319,66263
+falcon-road-clapham-junction,"Falcon Road, Clapham Junction",Clapham Junction,True,638,300014,51.466633,-0.169821,28,2017-01-01,2026-05-31,179482,182956
+falkirk-street-hoxton,"Falkirk Street, Hoxton",Hoxton,True,96,001047,51.53095,-0.078505,26,2017-01-01,2026-05-31,88241,81939
+fanshaw-street-hoxton,"Fanshaw Street, Hoxton",Hoxton,True,31,003427,51.529537,-0.083353,36,2017-01-01,2026-05-31,144911,127804
+farm-street-mayfair,"Farm Street, Mayfair",Mayfair,True,382,002678,51.509351,-0.147449,15,2017-01-01,2026-05-31,55129,62265
+farringdon-lane-clerkenwell,"Farringdon Lane, Clerkenwell",Clerkenwell,True,72,003432,51.52352,-0.10834,16,2017-01-01,2026-05-31,97585,98013
+farringdon-street-holborn,"Farringdon Street, Holborn",Holborn,True,835,300220,51.516785,-0.104947,25,2018-10-04,2026-05-31,68184,67900
+fashion-street-whitechapel,"Fashion Street, Whitechapel",Whitechapel,True,236,003483,51.51838,-0.073438,30,2017-01-01,2026-05-31,84395,85248
+fawcett-close-battersea,"Fawcett Close, Battersea",Battersea,True,642,200192,51.469161,-0.174485,30,2017-01-01,2026-05-31,42864,39948
+felsham-road-putney,"Felsham Road, Putney",Putney,True,693,300019,51.464786,-0.215618,18,2017-01-01,2026-05-31,66865,68849
+ferndale-road-brixton,"Ferndale Road, Brixton",Brixton,True,832,200240,51.464019,-0.115781,30,2018-02-06,2026-05-31,112596,115834
+finlay-street-fulham,"Finlay Street, Fulham",Fulham,True,615,200029,51.476885,-0.215895,24,2017-01-01,2026-05-31,103856,100713
+finnis-street-bethnal-green,"Finnis Street, Bethnal Green",Bethnal Green,True,722,300041,51.524583,-0.058631,19,2017-01-01,2026-05-31,76521,70258
+finsbury-circus-liverpool-street,"Finsbury Circus, Liverpool Street",Liverpool Street,True,55,000984,51.517075,-0.086685,33,2017-01-02,2026-05-31,251721,288163
+finsbury-leisure-centre-st-lukes,"Finsbury Leisure Centre, St. Luke's",St. Luke's,True,107,001049,51.526008,-0.096317,20,2017-01-01,2026-05-31,203775,195807
+finsbury-library-finsbury,"Finsbury Library, Finsbury",Finsbury,True,51,000986,51.526717,-0.104298,29,2017-01-01,2026-05-31,82432,74283
+finsbury-square-moorgate,"Finsbury Square, Moorgate",Moorgate,True,140,001056,51.520962,-0.085634,33,2017-01-01,2026-05-31,130141,145300
+fire-brigade-pier-vauxhall,"Fire Brigade Pier, Vauxhall",Vauxhall,True,387,002703,51.493699,-0.121394,30,2017-01-01,2026-05-31,121051,108118
+fishermans-walk-west-canary-wharf,"Fisherman's Walk West, Canary Wharf",Canary Wharf,True,448,022165,51.50623,-0.02296,36,2017-01-01,2026-05-31,98935,99675
+flamborough-street-limehouse,"Flamborough Street, Limehouse",Limehouse,True,480,200115,51.512871,-0.038986,25,2017-01-01,2026-05-31,185788,183941
+flood-street-chelsea,"Flood Street, Chelsea",Chelsea,True,345,001218,51.488023,-0.166878,33,2017-01-01,2026-05-31,198866,201785
+foley-street-fitzrovia,"Foley Street, Fitzrovia",Fitzrovia,True,311,003494,51.519181,-0.140485,24,2018-03-26,2026-05-31,100408,100843
+ford-road-old-ford,"Ford Road, Old Ford",Old Ford,True,517,200027,51.532513,-0.033085,18,2017-01-01,2026-05-31,82465,80310
+fore-street-avenue-guildhall,"Fore Street Avenue, Guildhall",Guildhall,True,509,200253,51.517842,-0.090075,19,2017-01-02,2026-05-31,74353,87113
+fore-street-guildhall,"Fore Street, Guildhall",Guildhall,True,838,300222,51.518093,-0.091401,25,2018-10-11,2026-05-31,59042,68005
+fournier-street-whitechapel,"Fournier Street, Whitechapel",Whitechapel,True,508,200157,51.519362,-0.074431,18,2017-01-01,2026-05-31,157834,159582
+frampton-street-paddington,"Frampton Street, Paddington",Paddington,True,238,001099,51.523353,-0.175116,32,2017-01-01,2026-05-31,76861,67670
+freston-road-avondale,"Freston Road, Avondale",Avondale,True,741,300085,51.512981,-0.219486,23,2017-01-01,2026-05-31,38207,39554
+frith-street-soho,"Frith Street, Soho",Soho,True,383,002660,51.513103,-0.131213,18,2017-01-01,2026-05-31,149280,157945
+fulham-broadway-walham-green,"Fulham Broadway, Walham Green",Walham Green,True,737,300086,51.479932,-0.194116,26,2017-01-01,2026-05-31,245821,248026
+fulham-park-road-fulham,"Fulham Park Road, Fulham",Fulham,True,597,200229,51.473471,-0.20782,27,2017-01-01,2026-05-31,88992,85732
+furze-green-bow,"Furze Green, Bow",Bow,True,499,200011,51.519265,-0.021345,36,2017-01-01,2026-05-31,114379,110763
+garnet-street-shadwell,"Garnet Street, Shadwell",Shadwell,True,453,200045,51.508447,-0.055167,24,2017-01-01,2026-05-31,90725,85813
+gas-holders-battersea-park,"Gas Holders, Battersea Park",Battersea Park,True,834,300216,51.477966,-0.147857,26,2018-11-11,2026-05-31,141299,142784
+gascoyne-road-victoria-park,"Gascoyne Road, Victoria Park",Victoria Park,True,474,200155,51.541515,-0.038557,20,2020-11-04,2026-05-31,58455,58635
+gauden-road-clapham,"Gauden Road, Clapham",Clapham,True,808,300207,51.464995,-0.130908,28,2021-01-27,2026-05-31,82529,79869
+gaywood-street-elephant-castle,"Gaywood Street, Elephant & Castle",Elephant & Castle,True,549,200132,51.49605,-0.104193,45,2017-01-01,2026-05-31,94908,92332
+george-place-mews-marylebone,"George Place Mews, Marylebone",Marylebone,True,403,010630,51.516892,-0.158249,16,2017-01-01,2026-05-22,90653,90937
+george-row-bermondsey,"George Row, Bermondsey",Bermondsey,True,840,002679,51.498585,-0.068981,22,2020-09-11,2026-05-31,86670,86550
+george-street-marylebone,"George Street, Marylebone",Marylebone,True,400,001225,51.517703,-0.154106,27,2017-01-01,2026-05-31,119945,130301
+geraldine-street-elephant-castle,"Geraldine Street, Elephant & Castle",Elephant & Castle,True,297,003498,51.496127,-0.106,17,2017-01-01,2026-05-31,40641,38141
+globe-town-market-bethnal-green,"Globe Town Market, Bethnal Green",Bethnal Green,True,577,200247,51.528869,-0.047548,20,2017-01-01,2026-05-31,115005,109230
+gloucester-avenue-camden-town,"Gloucester Avenue, Camden Town",Camden Town,True,885,200145,51.537349,-0.147154,24,2017-01-01,2026-05-31,102153,97240
+gloucester-road-central-south-kensington,"Gloucester Road (Central), South Kensington",South Kensington,True,113,003435,51.496462,-0.183289,19,2017-01-01,2026-05-31,87725,86664
+gloucester-road-north-kensington,"Gloucester Road (North), Kensington",Kensington,True,97,003447,51.497924,-0.183834,18,2017-01-01,2026-05-31,127314,127482
+gloucester-road-station-south-kensington,"Gloucester Road Station, South Kensington",South Kensington,True,405,001107,51.494185,-0.18267,15,2017-01-01,2026-05-31,222231,222964
+gloucester-street-pimlico,"Gloucester Street, Pimlico",Pimlico,True,243,001103,51.490962,-0.139625,25,2017-01-01,2026-05-31,133169,118094
+gloucester-terrace-bayswater,"Gloucester Terrace, Bayswater",Bayswater,True,176,001173,51.517919,-0.188098,23,2017-01-01,2026-05-31,89735,80665
+godliman-street-st-pauls,"Godliman Street, St. Paul's",St. Paul's,True,48,000971,51.512484,-0.099141,25,2017-01-02,2026-05-31,157729,171519
+golden-lane-barbican,"Golden Lane, Barbican",Barbican,True,54,000967,51.521747,-0.094475,27,2017-01-01,2026-05-31,107947,108712
+golden-square-soho,"Golden Square, Soho",Soho,True,129,003451,51.511897,-0.137043,18,2017-01-01,2026-05-31,149826,161590
+goldsmiths-row-haggerston,"Goldsmith's Row, Haggerston",Haggerston,True,534,200159,51.531864,-0.066035,27,2017-01-01,2026-05-31,148317,136097
+goods-way-kings-cross,"Good's Way, King's Cross",King's Cross,True,804,300243,51.534667,-0.125078,27,2017-01-01,2026-05-31,182037,182713
+goswell-road-city-uni-finsbury,"Goswell Road (City Uni), Finsbury",Finsbury,True,344,001222,51.528246,-0.101026,16,2017-01-01,2026-05-31,74445,64208
+gower-place-euston,"Gower Place, Euston",Euston,True,65,000969,51.525227,-0.135188,17,2017-01-01,2026-05-31,78498,74959
+grafton-street-mayfair,"Grafton Street, Mayfair",Mayfair,True,53,003431,51.509992,-0.143495,18,2017-01-01,2026-05-31,61113,77337
+graham-street-angel,"Graham Street, Angel",Angel,True,326,001131,51.532661,-0.099981,26,2017-01-01,2026-05-31,165110,139278
+granby-street-shoreditch,"Granby Street, Shoreditch",Shoreditch,True,486,022174,51.525645,-0.069543,37,2017-01-01,2026-05-31,151534,142804
+grant-road-central-clapham-junction,"Grant Road Central, Clapham Junction",Clapham Junction,False,,,,,,2017-01-01,2018-11-17,1568,2432
+grant-road-east-clapham-junction,"Grant Road East, Clapham Junction",Clapham Junction,True,735,200120,51.464894,-0.173029,28,2017-01-01,2026-05-31,113652,117928
+grant-road-west-clapham-junction,"Grant Road West, Clapham Junction",Clapham Junction,False,,,,,,2017-01-02,2018-11-17,2703,3015
+great-dover-street-the-borough,"Great Dover Street, The Borough",The Borough,True,61,001017,51.497382,-0.089446,33,2017-01-01,2026-05-31,125965,118444
+great-marlborough-street-soho,"Great Marlborough Street, Soho",Soho,False,,,,,,2017-01-01,2021-06-29,106205,119350
+great-percy-street-clerkenwell,"Great Percy Street, Clerkenwell",Clerkenwell,True,227,003470,51.528915,-0.11548,23,2017-01-01,2026-05-31,93403,84040
+great-russell-street-bloomsbury,"Great Russell Street, Bloomsbury",Bloomsbury,True,15,000988,51.517727,-0.127854,26,2017-01-01,2026-05-31,123897,127341
+great-suffolk-street-the-borough,"Great Suffolk Street, The Borough",The Borough,True,645,200200,51.501732,-0.100292,21,2017-01-01,2026-05-31,92754,89672
+great-titchfield-street-fitzrovia,"Great Titchfield Street, Fitzrovia",Fitzrovia,True,81,003450,51.520253,-0.141327,19,2017-01-01,2026-05-31,110508,111765
+great-tower-street-monument,"Great Tower Street, Monument",Monument,True,199,001080,51.510484,-0.082989,24,2017-01-01,2026-05-31,250987,277166
+green-park-station-mayfair,"Green Park Station, Mayfair",Mayfair,True,541,200096,51.506613,-0.142844,28,2017-01-01,2026-05-31,265433,282343
+green-street-mayfair,"Green Street, Mayfair",Mayfair,True,138,003464,51.512276,-0.157436,19,2017-01-01,2026-05-31,182357,184249
+greenberry-street-stjohns-wood,"Greenberry Street, St.John's Wood",St.John's Wood,True,590,200236,51.53256,-0.16862,26,2017-01-01,2026-05-31,43775,30752
+greenland-road-camden-town,"Greenland Road, Camden Town",Camden Town,True,572,200026,51.539099,-0.141728,36,2017-01-01,2026-05-31,152452,156671
+grenfell-road-avondale,"Grenfell Road, Avondale",Avondale,True,754,300067,51.5129,-0.214762,24,2017-01-02,2026-05-31,42907,42723
+greycoat-street-westminster,"Greycoat Street, Westminster",Westminster,True,353,010623,51.494591,-0.134234,17,2017-01-01,2026-05-31,48455,49145
+greyhound-road-hammersmith,"Greyhound Road, Hammersmith",Hammersmith,True,635,200215,51.486062,-0.214428,37,2017-01-01,2026-05-31,111264,107825
+grosvenor-crescent-belgravia,"Grosvenor Crescent, Belgravia",Belgravia,True,207,001169,51.501352,-0.153194,18,2017-01-01,2026-05-31,42549,41569
+grosvenor-road-pimlico,"Grosvenor Road, Pimlico",Pimlico,True,245,001140,51.485357,-0.142207,29,2017-01-01,2026-05-31,71803,61999
+grosvenor-square-mayfair,"Grosvenor Square, Mayfair",Mayfair,True,348,010627,51.51217,-0.150481,17,2017-01-01,2026-05-31,116100,132416
+grove-end-road-st-johns-wood,"Grove End Road, St. John's Wood",St. John's Wood,True,312,001130,51.530889,-0.17677,20,2017-01-01,2026-05-31,99793,87285
+guildhouse-street-victoria,"Guildhouse Street, Victoria",Victoria,True,,,,,,2017-01-01,2026-05-31,76974,76339
+guilford-street-bloomsbury,"Guilford Street, Bloomsbury",Bloomsbury,True,57,000974,51.523346,-0.120202,32,2017-01-01,2026-05-31,150619,150779
+gunmakers-lane-old-ford,"Gunmakers Lane, Old Ford",Old Ford,True,459,200014,51.535179,-0.03338,17,2017-01-01,2026-05-31,109034,105146
+gwendwr-road-west-kensington,"Gwendwr Road, West Kensington",West Kensington,True,770,300097,51.491026,-0.209121,30,2017-01-01,2026-05-31,72848,69687
+haggerston-road-haggerston,"Haggerston Road, Haggerston",Haggerston,True,749,300081,51.539328,-0.074284,37,2017-01-01,2026-05-31,144927,142446
+halford-road-west-kensington,"Halford Road, West Kensington",West Kensington,True,782,300210,51.483911,-0.197609,24,2017-01-01,2026-05-31,117703,115604
+hammersmith-road-hammersmith,"Hammersmith Road, Hammersmith",Hammersmith,True,595,200142,51.493267,-0.21985,22,2017-01-01,2026-05-31,126978,127631
+hammersmith-town-hall-hammersmith,"Hammersmith Town Hall, Hammersmith",Hammersmith,False,,,,,,2017-01-01,2022-11-17,17252,20038
+hampstead-road-cartmel-euston,"Hampstead Road (Cartmel), Euston",Euston,False,,,,,,2017-01-01,2020-06-29,16079,13458
+hampstead-road-euston,"Hampstead Road, Euston",Euston,True,98,000972,51.525542,-0.138231,54,2017-01-01,2026-05-31,156972,143059
+hampton-street-walworth,"Hampton Street, Walworth",Walworth,True,152,001118,51.49217,-0.101536,21,2017-01-01,2026-05-31,118549,115720
+handyside-street-kings-cross,"Handyside Street, King's Cross",King's Cross,True,874,300241,51.53724,-0.124807,27,2017-01-01,2026-05-31,116321,111889
+hansard-mews-holland-park,"Hansard Mews, Holland Park",Holland Park,True,527,200154,51.503802,-0.215808,20,2017-01-01,2026-05-31,69894,73590
+harcourt-terrace-west-brompton,"Harcourt Terrace, West Brompton",West Brompton,True,757,300069,51.487958,-0.187404,24,2017-01-01,2026-05-31,126424,118378
+hardwick-street-clerkenwell,"Hardwick Street, Clerkenwell",Clerkenwell,True,170,001057,51.527842,-0.108068,30,2017-01-01,2026-05-31,69871,48355
+harford-street-mile-end,"Harford Street, Mile End",Mile End,True,550,200102,51.521564,-0.039264,23,2017-01-01,2026-05-31,73279,67051
+harper-road-the-borough,"Harper Road, The Borough",The Borough,True,249,001137,51.498597,-0.096191,42,2017-01-01,2026-05-31,77959,78165
+harrington-square-1-camden-town,"Harrington Square 1, Camden Town",Camden Town,True,90,001038,51.533019,-0.139174,27,2017-01-01,2026-05-31,71109,62008
+harrington-square-2-camden-town,"Harrington Square 2, Camden Town",Camden Town,False,,,,,,2017-01-01,2021-09-17,49449,45495
+harris-academy-bermondsey,"Harris Academy, Bermondsey",Bermondsey,True,666,300004,51.492668,-0.07235,18,2022-10-18,2026-05-31,26362,25785
+harrowby-street-marylebone,"Harrowby Street, Marylebone",Marylebone,True,367,002680,51.517372,-0.164207,16,2017-01-01,2026-05-31,88608,82473
+hartington-road-stockwell,"Hartington Road, Stockwell",Stockwell,True,676,200207,51.47787,-0.126874,35,2017-01-01,2026-05-31,108543,106754
+hatton-garden-holborn,"Hatton Garden, Holborn",Holborn,True,67,000985,51.518825,-0.108028,28,2017-01-01,2026-05-31,139021,132493
+hatton-wall-holborn,"Hatton Wall, Holborn",Holborn,True,17,001008,51.521661,-0.109006,26,2017-01-01,2026-05-31,177514,180235
+hawley-crescent-camden-town,"Hawley Crescent, Camden Town",Camden Town,True,713,200122,51.541007,-0.14326,22,2017-01-01,2026-05-31,54514,54929
+heath-road-battersea,"Heath Road, Battersea",Battersea,True,677,200023,51.468669,-0.146544,27,2017-01-02,2026-05-31,48217,44059
+here-east-north-queen-elizabeth-olympic-park,"Here East North, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,812,300217,51.548731,-0.022606,28,2017-01-01,2026-05-31,46843,48700
+here-east-south-queen-elizabeth-olympic-park,"Here East South, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,816,300219,51.546532,-0.020597,20,2017-03-09,2026-05-31,29834,30829
+hereford-road-bayswater,"Hereford Road, Bayswater",Bayswater,True,29,001016,51.513735,-0.193487,22,2017-01-01,2026-05-31,111047,100413
+hermitage-court-wapping,"Hermitage Court, Wapping",Wapping,True,451,200021,51.504719,-0.063531,16,2017-01-01,2026-05-31,83651,78525
+heron-quays-dlr-canary-wharf,"Heron Quays DLR, Canary Wharf",Canary Wharf,True,556,200138,51.502661,-0.021596,27,2017-01-01,2026-05-31,36895,38196
+hertford-road-de-beauvoir-town,"Hertford Road, De Beauvoir Town",De Beauvoir Town,True,,,,,,2017-01-01,2026-05-31,121715,108659
+hewison-street-old-ford,"Hewison Street, Old Ford",Old Ford,True,471,200006,51.533283,-0.028155,19,2017-01-01,2026-05-31,85367,83451
+hibbert-street-battersea,"Hibbert Street, Battersea",Battersea,True,673,300051,51.46517,-0.180389,36,2017-01-01,2026-05-31,108780,109372
+high-holborn-covent-garden,"High Holborn, Covent Garden",Covent Garden,True,358,001229,51.516398,-0.124257,20,2017-01-01,2026-05-31,135005,142443
+hinde-street-marylebone,"Hinde Street, Marylebone",Marylebone,True,210,003476,51.516814,-0.151926,21,2017-01-01,2026-05-31,150850,161991
+holborn-circus-holborn,"Holborn Circus, Holborn",Holborn,True,66,000982,51.51795,-0.108657,40,2017-01-01,2026-05-31,230351,326369
+holden-street-battersea,"Holden Street, Battersea",Battersea,True,627,200007,51.46879,-0.15823,20,2017-01-01,2026-05-31,42785,40125
+holland-park-kensington,"Holland Park, Kensington",Kensington,True,398,010631,51.502319,-0.200742,30,2017-01-01,2026-05-31,75169,57803
+hollybush-gardens-bethnal-green,"Hollybush Gardens, Bethnal Green",Bethnal Green,True,578,200244,51.527607,-0.057133,32,2017-01-01,2026-05-31,61778,62138
+holy-trinity-brompton-knightsbridge,"Holy Trinity Brompton, Knightsbridge",Knightsbridge,True,150,001002,51.497056,-0.168917,28,2017-01-01,2026-05-31,114925,123975
+hop-exchange-the-borough,"Hop Exchange, The Borough",The Borough,True,194,000960,51.504627,-0.091773,56,2017-01-01,2026-05-31,406522,536716
+horseferry-road-westminster,"Horseferry Road, Westminster",Westminster,True,221,001170,51.494816,-0.130458,16,2017-01-01,2026-05-31,126373,134420
+hortensia-road-west-brompton,"Hortensia Road, West Brompton",West Brompton,True,739,300091,51.481765,-0.185273,28,2017-01-01,2026-05-31,97647,95416
+houghton-street-strand,"Houghton Street, Strand",Strand,True,256,003484,51.51362,-0.116764,15,2017-01-01,2026-05-31,65985,68455
+houndsditch-aldgate,"Houndsditch, Aldgate",Aldgate,True,779,200072,51.514449,-0.077178,28,2017-01-01,2026-05-31,110540,124927
+howick-place-westminster,"Howick Place, Westminster",Westminster,True,360,002666,51.496753,-0.138733,27,2017-01-01,2026-05-31,154817,184775
+howland-street-fitzrovia,"Howland Street, Fitzrovia",Fitzrovia,True,357,002691,51.520994,-0.139016,30,2017-01-01,2026-05-31,152101,156603
+hoxton-station-hoxton,"Hoxton Station, Hoxton",Hoxton,True,539,200151,51.531091,-0.075901,22,2017-01-01,2026-05-31,100237,92424
+hoxton-street-hoxton,"Hoxton Street, Hoxton",Hoxton,True,588,200071,51.52959,-0.0801,27,2017-01-01,2026-05-19,69435,59821
+humbolt-road-fulham,"Humbolt Road, Fulham",Fulham,True,761,300068,51.483217,-0.21186,26,2017-01-01,2026-05-31,93889,88398
+hurlingham-park-parsons-green,"Hurlingham Park, Parsons Green",Parsons Green,True,774,300098,51.470131,-0.20464,20,2017-01-01,2026-05-31,39933,38621
+hyde-park-corner-hyde-park,"Hyde Park Corner, Hyde Park",Hyde Park,True,191,001075,51.503117,-0.15352,36,2017-01-01,2026-05-31,698020,685872
+ilchester-gardens-bayswater,"Ilchester Gardens, Bayswater",Bayswater,True,584,200086,51.51244,-0.19096,21,2017-01-01,2026-05-31,126830,114139
+ilchester-place-kensington,"Ilchester Place, Kensington",Kensington,True,145,001115,51.500743,-0.202759,24,2017-01-01,2026-05-31,41182,34305
+imperial-college-knightsbridge,"Imperial College, Knightsbridge",Knightsbridge,True,392,001220,51.499428,-0.179702,33,2017-01-01,2026-05-31,183442,207571
+imperial-road-sands-end,"Imperial Road, Sands End",Sands End,True,738,300087,51.475142,-0.187278,37,2017-01-01,2026-05-31,77641,74702
+imperial-wharf-station-sands-end,"Imperial Wharf Station, Sands End",Sands End,True,780,300070,51.474665,-0.183165,25,2017-01-01,2026-05-31,166252,166480
+import-dock-canary-wharf,"Import Dock, Canary Wharf",Canary Wharf,True,551,200066,51.505772,-0.01646,39,2018-07-24,2026-05-31,77346,78884
+ingrave-street-clapham-junction,"Ingrave Street, Clapham Junction",Clapham Junction,True,744,300077,51.467454,-0.172293,30,2017-01-01,2026-05-31,33085,34084
+irene-road-parsons-green,"Irene Road, Parsons Green",Parsons Green,True,619,300012,51.473763,-0.19701,23,2017-01-01,2026-05-31,72076,70045
+islington-green-angel,"Islington Green, Angel",Angel,True,695,300031,51.536384,-0.102757,21,2017-01-01,2026-05-31,270349,260833
+jewry-street-aldgate,"Jewry Street, Aldgate",Aldgate,True,102,001045,51.513406,-0.076793,17,2017-01-01,2026-05-31,122679,125987
+jubilee-crescent-cubitt-town,"Jubilee Crescent, Cubitt Town",Cubitt Town,True,447,200054,51.493381,-0.007542,54,2017-01-01,2026-05-31,44260,43850
+jubilee-gardens-south-bank,"Jubilee Gardens, South Bank",South Bank,False,,,,,,2017-01-03,2022-12-16,136449,157890
+jubilee-plaza-canary-wharf,"Jubilee Plaza, Canary Wharf",Canary Wharf,True,532,200163,51.5034,-0.020242,62,2017-01-01,2026-05-31,134526,142789
+jubilee-street-stepney,"Jubilee Street, Stepney",Stepney,True,450,200002,51.515975,-0.053177,28,2017-01-01,2026-05-31,87447,74468
+kennington-cross-kennington,"Kennington Cross, Kennington",Kennington,True,144,001093,51.48894,-0.111435,47,2017-01-01,2026-05-31,170679,163618
+kennington-lane-rail-bridge-vauxhall,"Kennington Lane Rail Bridge, Vauxhall",Vauxhall,True,868,001190,51.486343,-0.122492,31,2017-01-01,2026-05-31,254123,255447
+kennington-lane-tesco-vauxhall,"Kennington Lane Tesco, Vauxhall",Vauxhall,False,,,,,,2017-01-01,2019-07-01,21090,22543
+kennington-oval-oval,"Kennington Oval, Oval",Oval,True,440,200032,51.483145,-0.113134,33,2017-01-01,2026-05-31,103970,104089
+kennington-road-post-office-oval,"Kennington Road Post Office, Oval",Oval,True,149,001073,51.484788,-0.110683,18,2017-01-01,2026-05-31,107558,105231
+kennington-road-vauxhall,"Kennington Road, Vauxhall",Vauxhall,True,235,001154,51.495718,-0.110889,36,2017-01-01,2026-05-31,104480,97371
+kennington-station-kennington,"Kennington Station, Kennington",Kennington,True,435,022170,51.488852,-0.105593,23,2017-01-01,2026-05-31,93914,92805
+kensington-church-street-kensington,"Kensington Church Street, Kensington",Kensington,True,277,001143,51.503157,-0.191496,17,2017-01-01,2026-05-31,128356,128147
+kensington-gore-knightsbridge,"Kensington Gore, Knightsbridge",Knightsbridge,True,258,001193,51.501432,-0.178656,23,2017-01-01,2026-05-31,73935,68995
+kensington-olympia-station-olympia,"Kensington Olympia Station, Olympia",Olympia,True,293,001214,51.498157,-0.209494,25,2017-01-01,2026-05-31,75930,70128
+kensington-town-hall-kensington,"Kensington Town Hall, Kensington",Kensington,True,375,010632,51.501945,-0.194392,18,2017-01-01,2026-05-31,53833,52979
+killick-street-kings-cross,"Killick Street, King's Cross",King's Cross,True,439,200053,51.5338,-0.118677,22,2017-01-01,2026-05-31,41136,36546
+king-edward-street-st-pauls,"King Edward Street, St Pauls",St Pauls,True,557,200203,51.51601,-0.0985,20,2017-01-01,2026-05-31,70656,74535
+king-edward-walk-waterloo,"King Edward Walk, Waterloo",Waterloo,True,,,,,,2017-01-01,2026-05-31,37049,35564
+kings-gate-house-westminster,"Kings Gate House, Westminster",Westminster,True,799,300202,51.497698,-0.137598,24,2017-01-01,2026-05-31,68116,74233
+kingsway-covent-garden,"Kingsway, Covent Garden",Covent Garden,True,283,001141,51.514409,-0.118478,16,2017-02-08,2026-05-31,41607,42221
+kingsway-southbound-strand,"Kingsway Southbound, Strand",Strand,True,594,200226,51.513875,-0.117774,33,2017-01-01,2026-05-31,103194,125414
+knaresborough-place-earls-court,"Knaresborough Place, Earl's Court",Earl's Court,True,296,200069,51.493631,-0.190603,18,2017-01-01,2026-05-31,100538,96612
+knightsbridge-hyde-park,"Knightsbridge, Hyde Park",Hyde Park,True,222,001101,51.502757,-0.155349,43,2017-01-01,2026-05-31,106687,72102
+ladbroke-grove-central-ladbroke-grove,"Ladbroke Grove Central, Ladbroke Grove",Ladbroke Grove,True,560,200015,51.511624,-0.205921,21,2017-01-01,2026-05-31,34102,21958
+lambeth-north-station-waterloo,"Lambeth North Station, Waterloo",Waterloo,True,284,001117,51.49914,-0.112031,20,2017-01-03,2026-05-31,88705,90157
+lambeth-palace-road-waterloo,"Lambeth Palace Road, Waterloo",Waterloo,True,815,300231,51.500089,-0.116628,35,2017-01-01,2026-05-31,210252,214234
+lambeth-road-vauxhall,"Lambeth Road, Vauxhall",Vauxhall,True,,,,,,2017-01-01,2026-05-31,86428,84453
+lancaster-drive-blackwall,"Lancaster Drive, Blackwall",Blackwall,True,526,200143,51.503143,-0.008428,27,2017-01-01,2026-05-31,38150,38264
+lancaster-gate-bayswater,"Lancaster Gate, Bayswater",Bayswater,True,524,200017,51.511654,-0.179668,38,2017-01-01,2026-05-31,152437,113168
+langdon-park-poplar,"Langdon Park, Poplar",Poplar,True,523,200160,51.51549,-0.013475,24,2017-01-01,2026-05-31,33116,33366
+lansdowne-drive-hackney-central,"Lansdowne Drive, Hackney Central",Hackney Central,True,21,003426,51.539834,-0.062806,26,2022-04-08,2026-05-31,41118,40087
+lansdowne-road-ladbroke-grove,"Lansdowne Road, Ladbroke Grove",Ladbroke Grove,True,622,200172,51.507481,-0.205535,29,2017-01-01,2026-05-31,112334,110725
+lansdowne-walk-ladbroke-grove,"Lansdowne Walk, Ladbroke Grove",Ladbroke Grove,True,543,200065,51.509591,-0.204666,21,2017-01-01,2026-05-31,31696,25080
+lansdowne-way-bus-garage-stockwell,"Lansdowne Way Bus Garage, Stockwell",Stockwell,False,,,,,,2017-01-01,2020-09-20,8585,9003
+lavington-street-bankside,"Lavington Street, Bankside",Bankside,True,801,300208,51.505224,-0.098031,29,2017-01-01,2026-05-31,107701,112710
+lee-valley-velopark-queen-elizabeth-olympic-park,"Lee Valley VeloPark, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,786,300029,51.549369,-0.015717,44,2017-01-02,2026-05-31,109476,108449
+leman-street-aldgate,"Leman Street, Aldgate",Aldgate,True,202,001102,51.512363,-0.069542,37,2017-01-01,2026-05-31,201541,197328
+leonard-circus-shoreditch,"Leonard Circus, Shoreditch",Shoreditch,True,865,001020,51.524696,-0.084439,43,2017-01-01,2026-05-31,194059,205447
+lexham-gardens-kensington,"Lexham Gardens, Kensington",Kensington,True,155,001121,51.495866,-0.191933,19,2017-01-01,2026-05-31,106582,102176
+lightermans-road-millwall,"Lightermans Road, Millwall",Millwall,True,475,200004,51.499041,-0.020157,31,2017-01-01,2026-05-31,68179,70206
+limburg-road-clapham-junction,"Limburg Road, Clapham Junction",Clapham Junction,True,866,300100,51.461923,-0.165297,21,2017-01-02,2026-05-31,38176,37800
+limerston-street-west-chelsea,"Limerston Street, West Chelsea",West Chelsea,True,573,200001,51.485587,-0.18119,18,2017-01-01,2026-05-31,235491,236852
+lincolns-inn-fields-holborn,"Lincoln's Inn Fields, Holborn",Holborn,True,809,300240,51.516277,-0.118272,28,2017-01-01,2026-05-31,92808,105949
+lindfield-street-poplar,"Lindfield Street, Poplar",Poplar,True,469,022178,51.513757,-0.020467,44,2017-01-01,2026-05-31,82640,80877
+lisson-grove-st-johns-wood,"Lisson Grove, St. John's Wood",St. John's Wood,True,60,001030,51.526448,-0.17219,18,2017-01-01,2026-05-31,56564,47217
+little-argyll-street-west-end,"Little Argyll Street, West End",West End,True,116,000995,51.514499,-0.141423,21,2017-01-01,2026-05-31,275985,299781
+little-brook-green-brook-green,"Little Brook Green, Brook Green",Brook Green,True,775,300101,51.496664,-0.223868,33,2017-01-01,2026-05-31,67159,72243
+liverpool-road-n1-centre-angel,"Liverpool Road (N1 Centre), Angel",Angel,True,234,001081,51.534504,-0.106992,24,2017-01-01,2026-05-31,160049,159103
+lmu-commercial-road-whitechapel,"LMU Commercial Road, Whitechapel",Whitechapel,True,200,001105,51.514924,-0.066078,14,2017-01-01,2026-05-31,120639,117397
+lodge-road-st-johns-wood,"Lodge Road, St. John's Wood",St. John's Wood,False,,,,,,2017-01-02,2018-10-25,3673,3035
+lollard-street-vauxhall,"Lollard Street, Vauxhall",Vauxhall,True,117,000998,51.49288,-0.114934,25,2017-01-01,2026-05-31,121158,112368
+london-fields-hackney-central,"London Fields, Hackney Central",Hackney Central,True,883,200025,51.54119,-0.058826,21,2021-04-05,2026-05-31,136756,136267
+london-street-paddington,"London Street, Paddington",Paddington,True,752,300079,51.515117,-0.173712,19,2022-04-19,2026-05-31,106642,95457
+london-zoo-car-park-the-regents-park,"London Zoo Car Park, The Regent's Park",The Regent's Park,True,887,001188,51.536922,-0.150181,36,2017-01-01,2026-05-31,81084,76584
+london-zoo-the-regents-park,"London Zoo, The Regent's Park",The Regent's Park,True,271,001136,51.535836,-0.156285,32,2017-01-01,2026-05-31,84156,82535
+long-lane-bermondsey,"Long Lane, Bermondsey",Bermondsey,True,308,001189,51.499075,-0.085666,20,2017-01-01,2026-05-31,108262,104744
+longford-street-the-regents-park,"Longford Street, The Regent's Park",The Regent's Park,True,76,000976,51.525595,-0.144083,21,2017-01-01,2026-05-31,72629,62050
+lords-st-johns-wood,"Lord's, St. John's Wood",St. John's Wood,True,363,002665,51.529121,-0.171185,24,2017-01-02,2026-05-31,32762,23927
+lots-road-west-chelsea,"Lots Road, West Chelsea",West Chelsea,True,746,300076,51.479573,-0.179038,24,2017-01-01,2026-05-31,81964,78839
+lower-marsh-waterloo,"Lower Marsh, Waterloo",Waterloo,True,870,001219,51.500139,-0.113935,17,2017-01-03,2026-05-31,110749,113967
+lower-thames-street-monument,"Lower Thames Street, Monument",Monument,True,276,001098,51.509301,-0.084985,24,2017-01-01,2026-05-31,77905,79174
+lowndes-square-knightsbridge,"Lowndes Square, Knightsbridge",Knightsbridge,False,368,002681,51.50058,-0.158837,23,2017-01-01,2026-04-29,120531,127830
+lsbu-borough-road-elephant-castle,"LSBU (Borough Road), Elephant & Castle",Elephant & Castle,True,262,001095,51.498744,-0.103132,35,2017-01-01,2026-05-31,75174,74267
+macclesfield-rd-st-lukes,"Macclesfield Rd, St Lukes",St Lukes,True,351,001226,51.529423,-0.097122,28,2017-01-01,2026-05-31,146868,115971
+maclise-road-olympia,"Maclise Road, Olympia",Olympia,False,,,,,,2017-01-01,2021-06-16,51643,49934
+maida-vale-maida-vale,"Maida Vale, Maida Vale",Maida Vale,True,8,003423,51.529857,-0.183486,39,2018-10-31,2026-05-31,122756,118810
+malet-street-bloomsbury,"Malet Street, Bloomsbury",Bloomsbury,True,12,000980,51.52168,-0.130431,49,2017-01-01,2026-05-31,202071,205343
+mallory-street-marylebone,"Mallory Street, Marylebone",Marylebone,True,208,001175,51.525051,-0.166304,20,2017-01-01,2026-05-31,50718,40629
+malmesbury-road-bow,"Malmesbury Road, Bow",Bow,True,472,200019,51.529452,-0.027616,21,2017-01-01,2026-05-31,21538,19417
+manbre-road-hammersmith,"Manbre Road, Hammersmith",Hammersmith,True,599,200235,51.485743,-0.223616,28,2017-01-01,2026-05-31,54740,53371
+manfred-road-east-putney,"Manfred Road, East Putney",East Putney,False,,,,,,2017-01-01,2019-11-14,5039,3750
+manresa-road-chelsea,"Manresa Road, Chelsea",Chelsea,True,529,200010,51.486892,-0.170983,18,2017-01-01,2026-05-31,103473,104009
+maplin-street-mile-end,"Maplin Street, Mile End",Mile End,True,882,200230,51.525501,-0.032267,39,2020-01-29,2026-05-31,122500,120455
+margery-street-clerkenwell,"Margery Street, Clerkenwell",Clerkenwell,True,204,003468,51.526599,-0.112432,19,2017-01-01,2026-05-31,82522,77840
+marloes-road-kensington,"Marloes Road, Kensington",Kensington,True,384,003505,51.496481,-0.192404,15,2017-01-01,2026-05-31,54276,51457
+marylebone-lane-marylebone,"Marylebone Lane, Marylebone",Marylebone,True,301,001152,51.514759,-0.148105,24,2017-01-01,2026-05-31,158851,165621
+merchant-street-bow,"Merchant Street, Bow",Bow,True,497,200242,51.526578,-0.027581,27,2017-01-01,2026-05-31,51490,48542
+mexfield-road-east-putney,"Mexfield Road, East Putney",East Putney,True,704,200063,51.45682,-0.202802,18,2017-01-02,2026-05-31,30507,27157
+michael-road-walham-green,"Michael Road, Walham Green",Walham Green,True,731,300095,51.477276,-0.18921,37,2017-01-01,2026-05-31,71843,71032
+mile-end-park-leisure-centre-mile-end,"Mile End Park Leisure Centre, Mile End",Mile End,True,763,300027,51.520597,-0.032566,47,2017-01-01,2026-05-31,103902,99840
+mile-end-stadium-mile-end,"Mile End Stadium, Mile End",Mile End,True,712,300056,51.518541,-0.034903,22,2017-01-01,2026-05-31,99699,95308
+millbank-tower-pimlico,"Millbank Tower, Pimlico",Pimlico,True,376,002683,51.491884,-0.125674,24,2017-01-01,2026-05-31,130064,131030
+millennium-hotel-mayfair,"Millennium Hotel, Mayfair",Mayfair,True,366,001230,51.510919,-0.151126,27,2017-01-01,2026-05-31,64767,71196
+millharbour-millwall,"Millharbour, Millwall",Millwall,True,473,022167,51.496137,-0.019355,19,2017-01-01,2026-05-31,25225,26068
+milroy-walk-south-bank,"Milroy Walk, South Bank",South Bank,True,195,STAT-0195,51.507244,-0.106237,30,2017-01-03,2026-05-31,149548,152267
+monier-road-hackney-wick,"Monier Road, Hackney Wick",Hackney Wick,True,783,300213,51.540311,-0.02163,27,2017-01-01,2026-05-31,127415,127454
+montgomery-square-canary-wharf,"Montgomery Square, Canary Wharf",Canary Wharf,False,,,,,,2017-01-01,2018-10-05,5538,5735
+montpelier-street-knightsbridge,"Montpelier Street, Knightsbridge",Knightsbridge,True,292,001206,51.498884,-0.165471,16,2017-01-01,2026-05-31,150517,154741
+montserrat-road-putney,"Montserrat Road, Putney",Putney,True,709,200205,51.463211,-0.21555,23,2017-01-01,2026-05-31,41511,46350
+monument-street-monument,"Monument Street, Monument",Monument,True,587,200101,51.50964,-0.08497,22,2017-01-01,2026-05-31,177847,190830
+moor-street-soho,"Moor Street, Soho",Soho,True,386,003504,51.513527,-0.13011,16,2017-01-01,2026-05-31,219490,229276
+moorfields-moorgate,"Moorfields, Moorgate",Moorgate,True,215,001092,51.519069,-0.088285,54,2017-01-01,2026-05-31,213402,243682
+morie-street-wandsworth,"Morie Street, Wandsworth",Wandsworth,True,629,200187,51.459953,-0.190184,28,2017-01-01,2026-05-31,28024,31909
+mostyn-grove-bow,"Mostyn Grove, Bow",Bow,True,470,200174,51.530535,-0.025492,46,2017-01-01,2026-05-31,74031,68339
+mudchute-dlr-cubitt-town,"Mudchute DLR, Cubitt Town",Cubitt Town,True,586,200092,51.490645,-0.014582,31,2017-01-01,2026-05-31,27508,29016
+murray-grove-hoxton,"Murray Grove, Hoxton",Hoxton,True,63,000989,51.53089,-0.089782,27,2017-01-01,2026-05-31,94388,77346
+museum-of-london-barbican,"Museum of London, Barbican",Barbican,True,126,001043,51.517821,-0.096496,52,2017-01-01,2026-05-31,148513,148546
+nantes-close-wandsworth,"Nantes Close, Wandsworth",Wandsworth,True,623,200186,51.46193,-0.180791,22,2017-01-01,2026-05-31,41205,39179
+napier-avenue-millwall,"Napier Avenue, Millwall",Millwall,True,454,200046,51.487679,-0.021582,20,2017-01-01,2026-05-31,40282,40753
+natural-history-museum-south-kensington,"Natural History Museum, South Kensington",South Kensington,True,378,002677,51.495592,-0.179077,42,2017-01-01,2026-05-31,128536,139010
+naval-row-blackwall,"Naval Row, Blackwall",Blackwall,True,538,200050,51.508981,-0.00699,21,2017-01-01,2026-05-31,45507,46681
+nesham-street-wapping,"Nesham Street, Wapping",Wapping,True,46,001031,51.507131,-0.06691,16,2017-01-01,2026-05-31,211119,209294
+nevern-place-earls-court,"Nevern Place, Earl's Court",Earl's Court,True,332,001210,51.493343,-0.194757,20,2017-01-01,2026-05-31,73657,68726
+neville-gill-close-wandsworth,"Neville Gill Close, Wandsworth",Wandsworth,True,684,200188,51.454752,-0.195197,32,2017-01-01,2026-05-31,66904,71233
+new-cavendish-street-marylebone,"New Cavendish Street, Marylebone",Marylebone,True,581,200005,51.519167,-0.147983,18,2017-01-01,2026-05-31,126004,130372
+new-fetter-lane-holborn,"New Fetter Lane, Holborn",Holborn,True,546,200044,51.517428,-0.107987,21,2017-01-01,2026-05-31,125885,120738
+new-globe-walk-bankside,"New Globe Walk, Bankside",Bankside,True,9,001015,51.507385,-0.09644,19,2017-01-01,2026-05-31,101897,103108
+new-inn-yard-shoreditch,"New Inn Yard, Shoreditch",Shoreditch,True,58,001032,51.524526,-0.079248,20,2017-01-01,2026-05-31,142609,144993
+new-kent-road-the-borough,"New Kent Road, The Borough",The Borough,True,156,000966,51.494436,-0.092921,33,2017-01-01,2026-05-31,95311,94372
+new-north-road-1-hoxton,"New North Road 1, Hoxton",Hoxton,False,,,,,,2017-01-01,2022-12-14,27347,15685
+new-north-road-2-hoxton,"New North Road 2, Hoxton",Hoxton,True,328,002641,51.53114,-0.086016,22,2017-01-01,2026-05-31,56475,47009
+new-road-1-whitechapel,"New Road 1, Whitechapel",Whitechapel,True,206,001171,51.518154,-0.062697,36,2017-01-01,2026-05-31,166257,166741
+new-spring-gardens-walk-vauxhall,"New Spring Gardens Walk, Vauxhall",Vauxhall,True,813,300224,51.487807,-0.122759,33,2017-01-01,2026-05-31,59491,78313
+newby-place-poplar,"Newby Place, Poplar",Poplar,True,530,200146,51.508896,-0.012413,18,2017-01-01,2026-05-31,36601,37982
+newgate-street-st-pauls,"Newgate Street, St. Paul's",St. Paul's,True,71,001074,51.515768,-0.099894,35,2017-01-01,2026-05-31,225150,264310
+newton-street-covent-garden,"Newton Street, Covent Garden",Covent Garden,True,751,300074,51.516128,-0.120909,24,2017-01-01,2026-05-31,73984,78478
+normand-park-west-kensington,"Normand Park, West Kensington",West Kensington,True,626,300008,51.484386,-0.204815,24,2017-01-01,2026-05-31,146053,143430
+normandy-road-stockwell,"Normandy Road, Stockwell",Stockwell,True,828,300225,51.473874,-0.11258,32,2018-02-05,2026-05-31,91296,89936
+north-audley-street-mayfair,"North Audley Street, Mayfair",Mayfair,True,180,001126,51.512911,-0.153645,17,2017-01-01,2026-05-31,127985,133283
+north-wharf-road-paddington,"North Wharf Road, Paddington",Paddington,True,279,001108,51.518623,-0.176603,23,2017-01-01,2026-05-31,102814,93689
+northdown-street-kings-cross,"Northdown Street, King's Cross",King's Cross,True,593,200058,51.531066,-0.11934,21,2017-01-01,2026-05-31,70524,67183
+northfields-wandsworth,"Northfields, Wandsworth",Wandsworth,True,688,200204,51.460951,-0.200667,28,2017-01-01,2026-05-31,38113,37012
+northington-street-holborn,"Northington Street, Holborn",Holborn,True,22,003425,51.522264,-0.114079,19,2017-01-01,2026-05-31,136481,136710
+northumberland-avenue-strand,"Northumberland Avenue, Strand",Strand,True,354,001097,51.506767,-0.123702,37,2017-01-03,2026-05-31,145917,170241
+norton-folgate-liverpool-street,"Norton Folgate, Liverpool Street",Liverpool Street,True,888,001068,51.521113,-0.078869,23,2017-01-01,2026-05-31,119983,128204
+notting-hill-gate-station-notting-hill,"Notting Hill Gate Station, Notting Hill",Notting Hill,True,225,001182,51.509353,-0.196422,30,2017-01-01,2026-05-31,201958,175718
+nutford-place-marylebone,"Nutford Place, Marylebone",Marylebone,True,188,001112,51.516517,-0.164393,18,2017-01-01,2026-05-31,79788,75481
+old-brompton-road-south-kensington,"Old Brompton Road, South Kensington",South Kensington,True,216,003479,51.490945,-0.18119,30,2017-01-01,2026-05-31,131929,124725
+old-ford-road-bethnal-green,"Old Ford Road, Bethnal Green",Bethnal Green,True,485,022173,51.531127,-0.048017,24,2017-01-01,2026-05-31,92766,85507
+old-montague-street-whitechapel,"Old Montague Street, Whitechapel",Whitechapel,True,537,200239,51.51793,-0.067937,18,2017-01-01,2026-05-31,112611,110077
+old-quebec-street-marylebone,"Old Quebec Street, Marylebone",Marylebone,True,876,001085,51.514577,-0.158264,16,2017-01-01,2026-05-31,219890,222699
+old-street-station-st-lukes,"Old Street Station, St. Luke's",St. Luke's,True,73,001064,51.525615,-0.088532,34,2017-01-01,2026-05-31,266080,271157
+olympia-way-olympia,"Olympia Way, Olympia",Olympia,False,,,,,,2017-01-01,2020-10-20,42818,40676
+one-tower-bridge-bermondsey,"One Tower Bridge, Bermondsey",Bermondsey,False,,,,,,2017-01-01,2019-06-30,41597,41408
+ontario-street-elephant-castle,"Ontario Street, Elephant & Castle",Elephant & Castle,True,324,001200,51.49652,-0.101384,15,2017-01-01,2026-05-24,126321,126982
+orbel-street-battersea,"Orbel Street, Battersea",Battersea,True,679,200114,51.474535,-0.17021,26,2017-01-02,2026-05-31,78931,73826
+orchard-place-blackwall-tunnel,"Orchard Place, Blackwall Tunnel",Blackwall Tunnel,True,410,001058,51.510212,0.004979,24,2026-04-11,2026-05-31,578,581
+ormonde-gate-chelsea,"Ormonde Gate, Chelsea",Chelsea,True,747,300089,51.487964,-0.161765,24,2017-01-01,2026-05-31,97672,97752
+orsett-terrace-bayswater,"Orsett Terrace, Bayswater",Bayswater,True,165,002585,51.517932,-0.183716,15,2017-01-02,2026-05-31,39200,33087
+osiers-road-wandsworth,"Osiers Road, Wandsworth",Wandsworth,True,685,200219,51.46067,-0.198735,30,2017-01-01,2026-05-31,82057,80646
+ossulston-street-somers-town,"Ossulston Street, Somers Town",Somers Town,True,797,300211,51.5293,-0.128279,30,2017-01-01,2026-05-31,119657,115038
+oval-way-vauxhall,"Oval Way, Vauxhall",Vauxhall,False,,,,,,2017-01-01,2021-01-03,9444,10758
+oxford-road-putney,"Oxford Road, Putney",Putney,True,743,300078,51.460792,-0.212607,20,2017-01-03,2026-05-31,29870,31218
+paddington-green-paddington,"Paddington Green, Paddington",Paddington,True,370,002670,51.520205,-0.174593,20,2017-01-01,2026-05-31,36171,30630
+paddington-green-police-station-paddington,"Paddington Green Police Station, Paddington",Paddington,False,,,,,,2017-01-01,2021-11-13,19754,16457
+paddington-street-marylebone,"Paddington Street, Marylebone",Marylebone,True,56,001033,51.520583,-0.154701,16,2017-01-01,2026-05-31,116928,116681
+page-street-westminster,"Page Street, Westminster",Westminster,True,558,200048,51.493978,-0.127554,24,2017-01-01,2026-05-31,152142,160698
+palace-gardens-terrace-notting-hill,"Palace Gardens Terrace, Notting Hill",Notting Hill,True,333,002633,51.508605,-0.193764,37,2017-01-01,2026-05-31,144934,125534
+palace-gate-kensington-gardens,"Palace Gate, Kensington Gardens",Kensington Gardens,True,404,001110,51.502042,-0.1844,13,2017-01-01,2026-05-31,267485,267629
+palissy-street-shoreditch,"Palissy Street, Shoreditch",Shoreditch,True,322,003502,51.526293,-0.073955,26,2017-01-01,2026-05-31,87463,79820
+pall-mall-east-west-end,"Pall Mall East, West End",West End,True,233,001153,51.50777,-0.130699,22,2017-01-01,2026-05-31,173872,204555
+pancras-road-kings-cross,"Pancras Road, King's Cross",King's Cross,True,34,003428,51.534123,-0.129386,16,2017-01-01,2026-05-31,73148,72712
+panton-street-west-end,"Panton Street, West End",West End,True,83,003452,51.509639,-0.13151,21,2017-01-01,2026-05-31,192265,204402
+park-lane-hyde-park,"Park Lane, Hyde Park",Hyde Park,True,111,001037,51.510017,-0.157275,28,2017-01-01,2026-05-31,311684,312080
+park-lane-mayfair,"Park Lane, Mayfair",Mayfair,True,733,300093,51.505426,-0.150817,18,2017-01-01,2026-05-31,74370,73909
+park-road-baker-street-the-regents-park,"Park Road (Baker Street), The Regent's Park",The Regent's Park,True,114,001050,51.524517,-0.158963,22,2017-01-01,2026-05-31,173942,171504
+park-street-bankside,"Park Street, Bankside",Bankside,True,10,001024,51.505974,-0.092754,18,2017-01-01,2026-05-31,76310,79186
+parsons-green-parsons-green,"Parson's Green, Parson's Green",Parson's Green,True,596,200237,51.472817,-0.199783,21,2017-01-01,2026-05-31,147971,146323
+parsons-green-station-parsons-green,"Parsons Green Station, Parsons Green",Parsons Green,True,671,300052,51.475089,-0.201968,56,2017-01-01,2026-05-31,150478,147798
+pembridge-villas-notting-hill,"Pembridge Villas, Notting Hill",Notting Hill,True,337,002589,51.511084,-0.197524,16,2017-01-01,2026-05-31,85209,78277
+penfold-street-marylebone,"Penfold Street, Marylebone",Marylebone,True,402,010625,51.522892,-0.171681,15,2017-01-01,2026-05-31,51852,46288
+pennington-street-wapping,"Pennington Street, Wapping",Wapping,True,490,200090,51.508622,-0.065006,45,2017-01-01,2026-05-31,56701,52153
+penywern-road-earls-court,"Penywern Road, Earl's Court",Earl's Court,True,37,003444,51.491593,-0.192369,17,2017-01-01,2026-05-31,134441,127897
+percival-street-finsbury,"Percival Street, Finsbury",Finsbury,True,544,200051,51.526153,-0.102208,22,2017-01-01,2026-05-31,92955,82542
+percy-street-bloomsbury,"Percy Street, Bloomsbury",Bloomsbury,True,88,001006,51.51863,-0.132676,29,2017-01-01,2026-05-31,155291,161553
+peterborough-road-sands-end,"Peterborough Road, Sands End",Sands End,True,648,200171,51.46904,-0.196274,20,2017-01-01,2026-05-31,43539,41657
+phene-street-chelsea,"Phene Street, Chelsea",Chelsea,True,662,200189,51.484984,-0.167919,24,2017-01-01,2026-05-31,120834,118553
+phillimore-gardens-kensington,"Phillimore Gardens, Kensington",Kensington,True,2,001018,51.499606,-0.197574,37,2017-01-01,2026-05-31,148944,156830
+philpot-street-whitechapel,"Philpot Street, Whitechapel",Whitechapel,True,443,200033,51.515256,-0.058641,30,2017-01-01,2026-05-31,106402,99776
+pindar-street-liverpool-street,"Pindar Street, Liverpool Street",Liverpool Street,True,41,001084,51.520955,-0.083493,24,2017-01-01,2026-05-31,84152,93007
+pitfield-street-central-hoxton,"Pitfield Street Central, Hoxton",Hoxton,True,569,200248,51.53213,-0.08299,30,2017-01-01,2026-05-31,97851,80010
+pitfield-street-north-hoxton,"Pitfield Street North,Hoxton","Pitfield Street North,Hoxton",True,465,200152,51.53558,-0.08249,28,2017-01-01,2026-05-31,166204,148684
+plough-terrace-clapham-junction,"Plough Terrace, Clapham Junction",Clapham Junction,True,734,300094,51.462305,-0.175407,31,2017-01-01,2026-05-31,53074,49050
+podium-queen-elizabeth-olympic-park,"Podium, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,789,300021,51.538718,-0.011889,40,2017-01-01,2026-05-31,191076,194950
+pont-street-knightsbridge,"Pont Street, Knightsbridge",Knightsbridge,True,143,001114,51.496886,-0.161203,24,2017-01-01,2026-05-31,110693,116187
+porchester-place-paddington,"Porchester Place, Paddington",Paddington,True,169,003477,51.514746,-0.165164,18,2017-01-01,2026-05-31,168812,160633
+portland-place-marylebone,"Portland Place, Marylebone",Marylebone,True,184,001164,51.520715,-0.145211,34,2017-01-01,2026-05-31,115810,115997
+portman-square-marylebone,"Portman Square, Marylebone",Marylebone,True,514,200008,51.516204,-0.155525,17,2017-01-01,2026-05-31,108662,114947
+portugal-street-holborn,"Portugal Street, Holborn",Holborn,True,147,003456,51.514943,-0.116146,16,2017-01-01,2026-05-31,29571,32059
+pott-street-bethnal-green,"Pott Street, Bethnal Green",Bethnal Green,True,479,200156,51.527152,-0.058005,20,2017-01-01,2026-05-31,135180,132801
+poured-lines-bankside,"Poured Lines, Bankside",Bankside,True,230,001144,51.506692,-0.103137,31,2017-01-01,2026-05-31,93932,98554
+prestons-road-cubitt-town,"Preston's Road, Cubitt Town",Cubitt Town,True,563,200232,51.499286,-0.009152,26,2017-01-01,2026-05-31,40033,40331
+prince-albert-road-the-regents-park,"Prince Albert Road, The Regent's Park",The Regent's Park,True,329,002636,51.535892,-0.160854,24,2017-01-01,2026-05-31,123280,117014
+prince-consort-road-knightsbridge,"Prince Consort Road, Knightsbridge",Knightsbridge,True,373,003499,51.499806,-0.176415,18,2017-01-01,2026-05-31,90060,105506
+prince-of-wales-drive-battersea-park,"Prince of Wales Drive, Battersea Park",Battersea Park,True,756,300073,51.475153,-0.159169,21,2017-01-01,2026-05-31,106215,103956
+princedale-road-holland-park,"Princedale Road, Holland Park",Holland Park,True,611,200067,51.506465,-0.208486,20,2017-01-01,2026-05-31,67925,65944
+princes-square-bayswater,"Princes Square, Bayswater",Bayswater,True,261,003491,51.513489,-0.191351,16,2017-01-01,2026-05-31,66216,55891
+pritchards-road-bethnal-green,"Pritchard's Road, Bethnal Green",Bethnal Green,True,867,200083,51.532091,-0.061419,30,2017-01-01,2026-05-31,167833,160679
+putney-bridge-road-east-putney,"Putney Bridge Road, East Putney",East Putney,True,728,300044,51.461999,-0.20624,29,2017-01-01,2026-05-31,39516,38260
+putney-bridge-station-fulham,"Putney Bridge Station, Fulham",Fulham,True,607,200125,51.468814,-0.210279,21,2017-01-01,2026-05-31,86708,87546
+putney-pier-wandsworth,"Putney Pier, Wandsworth",Wandsworth,True,302,003492,51.466907,-0.216573,28,2017-01-01,2026-05-31,91104,98429
+putney-rail-station-putney,"Putney Rail Station, Putney",Putney,True,694,300033,51.460717,-0.216526,20,2017-01-01,2026-05-31,48383,47805
+queen-marys-mile-end,"Queen Mary's, Mile End",Mile End,True,491,200249,51.522507,-0.041378,45,2017-01-01,2026-05-31,133411,128181
+queen-mother-sports-centre-victoria,"Queen Mother Sports Centre, Victoria",Victoria,True,320,001148,51.493573,-0.139956,26,2017-01-01,2026-05-31,139322,148131
+queen-street-1-bank,"Queen Street 1, Bank",Bank,True,101,000999,51.511553,-0.09294,22,2017-01-02,2026-05-31,273665,326801
+queen-street-2-bank,"Queen Street 2, Bank",Bank,True,579,200128,51.511246,-0.093051,36,2017-01-02,2026-05-31,244764,290153
+queen-victoria-street-st-pauls,"Queen Victoria Street, St. Paul's",St. Paul's,True,136,001048,51.511961,-0.097441,32,2017-01-01,2026-05-31,150783,162373
+queens-circus-battersea-park,"Queen's Circus, Battersea Park",Battersea Park,True,625,200190,51.477619,-0.149551,28,2017-01-01,2026-05-31,203567,202659
+queens-gate-central-south-kensington,"Queen's Gate (Central), South Kensington",South Kensington,True,231,001089,51.493967,-0.178732,31,2017-01-01,2026-05-31,104657,106333
+queens-gate-kensington-gardens,"Queen's Gate, Kensington Gardens",Kensington Gardens,True,350,001231,51.501715,-0.179854,21,2017-01-01,2026-05-31,241942,242446
+queens-gate-north-kensington,"Queen's Gate (North), Kensington",Kensington,True,266,001204,51.501026,-0.180246,41,2017-01-01,2026-05-31,131702,135146
+queens-gate-south-south-kensington,"Queen's Gate (South), South Kensington",South Kensington,True,187,001172,51.492479,-0.178433,25,2017-01-01,2026-05-31,118199,117608
+queensbridge-road-haggerston,"Queensbridge Road, Haggerston",Haggerston,True,536,200024,51.53385,-0.06992,35,2017-01-01,2026-05-31,73684,65042
+queensdale-road-shepherds-bush,"Queensdale Road, Shepherd's Bush",Shepherd's Bush,True,736,300088,51.50659,-0.216104,28,2017-01-02,2026-05-31,41318,43285
+queensway-kensington-gardens,"Queensway, Kensington Gardens",Kensington Gardens,True,224,001150,51.51031,-0.187402,17,2017-01-01,2026-05-31,172439,165702
+rainville-road-hammersmith,"Rainville Road, Hammersmith",Hammersmith,True,644,200182,51.483732,-0.223852,36,2017-01-01,2026-05-31,88437,87936
+ram-street-wandsworth,"Ram Street, Wandsworth",Wandsworth,True,766,200079,51.457529,-0.192165,25,2017-01-01,2026-05-31,114597,117899
+rampayne-street-pimlico,"Rampayne Street, Pimlico",Pimlico,True,190,001106,51.489975,-0.132845,21,2017-01-01,2026-05-31,137865,131244
+ranelagh-gardens-fulham,"Ranelagh Gardens, Fulham",Fulham,True,765,300064,51.467601,-0.206827,29,2017-01-01,2026-05-31,51671,51285
+rathbone-street-fitzrovia,"Rathbone Street, Fitzrovia",Fitzrovia,True,306,003497,51.518162,-0.135025,16,2017-01-01,2026-05-31,84067,85016
+ravenscourt-park-station-hammersmith,"Ravenscourt Park Station, Hammersmith",Hammersmith,True,668,300037,51.494223,-0.236769,26,2017-01-01,2026-05-31,115191,120355
+reardon-street-wapping,"Reardon Street, Wapping",Wapping,True,488,022176,51.506946,-0.058681,22,2017-01-01,2026-05-31,102208,97131
+rectory-square-stepney,"Rectory Square, Stepney",Stepney,True,561,200037,51.518369,-0.043371,22,2017-01-01,2026-05-31,73128,66613
+red-lion-square-holborn,"Red Lion Square, Holborn",Holborn,True,23,003421,51.519435,-0.119123,16,2017-01-01,2026-05-31,73347,70807
+red-lion-street-holborn,"Red Lion Street, Holborn",Holborn,True,436,022171,51.51824,-0.11655,36,2017-01-01,2026-05-31,172106,173832
+regency-street-westminster,"Regency Street, Westminster",Westminster,True,267,001155,51.49206,-0.132224,22,2017-01-01,2026-05-31,108396,101414
+regents-row-haggerston,"Regent's Row, Haggerston",Haggerston,True,553,200064,51.535678,-0.062546,24,2017-01-01,2026-05-31,307033,302931
+richmond-way-shepherds-bush,"Richmond Way, Shepherd's Bush",Shepherd's Bush,True,647,200181,51.500353,-0.217515,27,2017-01-01,2026-05-31,91251,90669
+rifle-place-avondale,"Rifle Place, Avondale",Avondale,True,771,300007,51.509224,-0.216016,21,2017-01-01,2026-05-31,37213,37789
+risinghill-street-angel,"Risinghill Street, Angel",Angel,True,872,STAT-0872,51.533319,-0.111781,25,2017-01-01,2026-05-31,57906,41419
+river-street-clerkenwell,"River Street, Clerkenwell",Clerkenwell,True,1,001023,51.529163,-0.10997,19,2017-01-01,2026-05-31,71120,49762
+riverlight-north-nine-elms,"Riverlight North, Nine Elms",Nine Elms,True,183,001165,51.482362,-0.136123,24,2017-01-01,2026-05-31,162550,161726
+riverlight-south-nine-elms,"Riverlight South, Nine Elms",Nine Elms,False,,,,,,2017-01-01,2025-11-14,117728,115861
+rochester-row-westminster,"Rochester Row, Westminster",Westminster,True,118,003457,51.495827,-0.135478,13,2017-01-01,2026-05-31,76206,82805
+rodney-road-walworth,"Rodney Road, Walworth",Walworth,True,223,003481,51.491484,-0.09022,24,2017-01-01,2026-05-31,109192,102997
+rodney-street-angel,"Rodney Street, Angel",Angel,False,,,,,,2018-11-18,2018-11-29,4,4
+roscoe-street-st-lukes,"Roscoe Street, St. Luke's",St. Luke's,True,52,001026,51.522954,-0.094934,18,2017-01-01,2026-05-31,100462,100355
+rossmore-road-marylebone,"Rossmore Road, Marylebone",Marylebone,False,,,,,,2017-01-01,2022-02-07,24196,20519
+rotherhithe-roundabout-rotherhithe,"Rotherhithe Roundabout, Rotherhithe",Rotherhithe,True,411,010629,51.499169,-0.055846,19,2020-09-28,2026-05-31,51320,51469
+royal-avenue-1-chelsea,"Royal Avenue 1, Chelsea",Chelsea,True,250,003440,51.489932,-0.162727,10,2017-01-01,2026-05-31,68429,70871
+royal-avenue-2-chelsea,"Royal Avenue 2, Chelsea",Chelsea,True,280,003462,51.490083,-0.162418,10,2017-01-01,2026-05-31,119991,122517
+royal-college-street-camden-town,"Royal College Street, Camden Town",Camden Town,True,362,002686,51.536264,-0.133952,57,2017-01-01,2026-05-31,95242,83450
+royal-london-hospital-whitechapel,"Royal London Hospital, Whitechapel",Whitechapel,True,282,001077,51.518675,-0.06111,42,2017-01-01,2026-05-31,238278,239588
+russell-gardens-olympia,"Russell Gardens, Olympia",Olympia,True,515,200080,51.500088,-0.211316,24,2017-01-01,2026-05-31,50645,48118
+russell-square-station-bloomsbury,"Russell Square Station, Bloomsbury",Bloomsbury,True,77,000978,51.523418,-0.124121,26,2017-01-01,2026-05-31,142117,142073
+sackville-street-mayfair,"Sackville Street, Mayfair",Mayfair,True,318,001197,51.510048,-0.138846,18,2017-01-01,2026-05-31,125945,136421
+sadlers-sports-centre-finsbury,"Sadlers Sports Centre, Finsbury",Finsbury,True,78,003433,51.524868,-0.099489,17,2017-01-01,2026-05-31,124536,118677
+sail-street-vauxhall,"Sail Street, Vauxhall",Vauxhall,True,441,200039,51.495656,-0.114605,24,2017-01-01,2026-05-31,78745,73551
+salmon-lane-limehouse,"Salmon Lane, Limehouse",Limehouse,True,542,200147,51.514115,-0.033828,33,2017-01-01,2026-05-31,107627,103380
+saltoun-road-brixton,"Saltoun Road, Brixton",Brixton,True,833,300206,51.460232,-0.115375,42,2018-02-09,2026-05-31,101082,110948
+sancroft-street-vauxhall,"Sancroft Street, Vauxhall",Vauxhall,True,86,003434,51.489479,-0.115156,24,2017-01-01,2026-05-31,66360,62493
+sandilands-road-walham-green,"Sandilands Road, Walham Green",Walham Green,True,769,300001,51.473611,-0.191803,21,2017-01-01,2026-05-31,106548,104822
+santos-road-wandsworth,"Santos Road, Wandsworth",Wandsworth,True,767,200177,51.457059,-0.200806,30,2017-01-02,2026-05-31,23737,20318
+sardinia-street-holborn,"Sardinia Street, Holborn",Holborn,True,372,002649,51.515208,-0.117863,24,2017-01-01,2026-05-31,91913,98868
+saunders-ness-road-cubitt-town,"Saunders Ness Road, Cubitt Town",Cubitt Town,True,481,200022,51.487129,-0.009001,35,2017-01-01,2026-05-31,102801,111352
+scala-street-fitzrovia,"Scala Street, Fitzrovia",Fitzrovia,True,13,000970,51.519914,-0.136039,21,2017-01-02,2026-05-31,85579,87831
+sea-containers-south-bank,"Sea Containers, South Bank",South Bank,True,839,STAT-0839,51.508033,-0.106823,30,2018-12-13,2026-05-31,117441,119380
+sedding-street-sloane-square,"Sedding Street, Sloane Square",Sloane Square,True,5,003420,51.49313,-0.156876,27,2017-01-01,2026-05-31,184978,201522
+selby-street-whitechapel,"Selby Street, Whitechapel",Whitechapel,True,565,200135,51.521905,-0.063386,17,2017-01-01,2026-05-31,66099,63842
+serpentine-car-park-hyde-park,"Serpentine Car Park, Hyde Park",Hyde Park,True,300,001217,51.505014,-0.17306,18,2017-01-01,2026-05-31,305471,303668
+seville-street-knightsbridge,"Seville Street, Knightsbridge",Knightsbridge,True,166,001177,51.501855,-0.159237,27,2017-01-01,2026-05-31,136974,140150
+seymour-place-marylebone,"Seymour Place, Marylebone",Marylebone,True,605,200198,51.520331,-0.163667,29,2017-01-01,2026-05-31,102497,99238
+shadwell-station-shadwell,"Shadwell Station, Shadwell",Shadwell,True,449,200020,51.511088,-0.057159,35,2017-01-01,2026-05-31,142010,132691
+sheepcote-lane-battersea,"Sheepcote Lane, Battersea",Battersea,True,632,200176,51.470538,-0.163041,28,2017-01-01,2026-05-31,68862,66893
+shepherds-bush-road-north-shepherds-bush,"Shepherd's Bush Road North, Shepherd's Bush",Shepherd's Bush,True,667,200209,51.501594,-0.222293,34,2017-01-01,2026-05-31,90054,92040
+shoreditch-court-haggerston,"Shoreditch Court, Haggerston",Haggerston,True,698,200121,51.539083,-0.070329,35,2017-01-01,2026-05-31,87939,83122
+shoreditch-high-street-shoreditch,"Shoreditch High Street, Shoreditch",Shoreditch,True,39,003445,51.526377,-0.07813,41,2017-01-01,2026-05-31,243916,243660
+shoreditch-park-hoxton,"Shoreditch Park, Hoxton",Hoxton,True,253,001051,51.534042,-0.086379,30,2017-01-01,2026-05-31,148050,130883
+shouldham-street-marylebone,"Shouldham Street, Marylebone",Marylebone,True,396,002693,51.51809,-0.163609,16,2017-01-01,2026-05-31,94041,89045
+sidney-road-stockwell,"Sidney Road, Stockwell",Stockwell,True,830,300229,51.469202,-0.119022,27,2018-02-07,2026-05-31,65815,64983
+silverthorne-road-battersea,"Silverthorne Road, Battersea",Battersea,True,640,200179,51.472865,-0.148059,28,2017-01-01,2026-05-31,88430,86097
+simpson-street-clapham-junction,"Simpson Street, Clapham Junction",Clapham Junction,True,653,200196,51.470847,-0.170703,25,2017-01-01,2026-05-31,128656,127646
+sirdar-road-avondale,"Sirdar Road, Avondale",Avondale,True,740,300084,51.510928,-0.214594,20,2017-01-01,2026-05-31,24059,24102
+sloane-avenue-knightsbridge,"Sloane Avenue, Knightsbridge",Knightsbridge,True,163,003461,51.493184,-0.167894,27,2017-01-01,2026-05-31,156869,159495
+smith-square-westminster,"Smith Square, Westminster",Westminster,True,281,003480,51.495805,-0.127575,18,2017-01-02,2026-05-31,115162,126913
+smugglers-way-wandsworth,"Smugglers Way, Wandsworth",Wandsworth,True,665,200113,51.461083,-0.191722,27,2017-01-01,2026-05-31,68197,68957
+snow-hill-farringdon,"Snow Hill, Farringdon",Farringdon,True,393,002699,51.517334,-0.103604,15,2017-01-01,2026-05-31,110458,110696
+snowsfields-london-bridge,"Snowsfields, London Bridge",London Bridge,True,706,200193,51.502153,-0.083632,31,2017-01-01,2026-05-31,145864,158366
+soho-square-soho,"Soho Square, Soho",Soho,True,109,001052,51.515631,-0.132328,57,2017-01-01,2026-05-31,304281,358897
+somerset-house-strand,"Somerset House, Strand",Strand,True,564,200068,51.509943,-0.117619,41,2017-01-03,2026-05-31,201249,222733
+sopwith-way-battersea-park,"Sopwith Way, Battersea Park",Battersea Park,False,800,300248,51.481121,-0.149035,30,2017-01-01,2026-02-24,141831,143445
+south-audley-street-mayfair,"South Audley Street, Mayfair",Mayfair,True,289,003493,51.50923,-0.151289,15,2017-01-01,2026-05-31,53056,57028
+south-bermondsey-station-bermondsey,"South Bermondsey Station, Bermondsey",Bermondsey,True,847,300062,51.488067,-0.057774,24,2022-10-11,2026-05-31,18371,18738
+south-kensington-station-south-kensington,"South Kensington Station, South Kensington",South Kensington,True,356,002685,51.494412,-0.173881,15,2017-01-01,2026-05-31,245566,251250
+south-lambeth-road-vauxhall,"South Lambeth Road, Vauxhall",Vauxhall,True,600,200133,51.481747,-0.124642,21,2017-01-01,2026-05-31,144859,144335
+south-parade-chelsea,"South Parade, Chelsea",Chelsea,True,430,022182,51.48902,-0.17524,18,2017-01-01,2026-05-31,77636,77922
+south-park-sands-end,"South Park, Sands End",Sands End,True,636,200180,51.467064,-0.193502,28,2017-01-01,2026-05-31,84215,80682
+south-quay-east-canary-wharf,"South Quay East, Canary Wharf",Canary Wharf,True,494,200233,51.50196,-0.016251,36,2017-01-04,2026-05-31,15777,17527
+south-wharf-road-paddington,"South Wharf Road, Paddington",Paddington,True,,,,,,2017-01-01,2026-05-31,161978,151689
+southampton-place-holborn,"Southampton Place, Holborn",Holborn,True,162,001123,51.517606,-0.121328,20,2017-01-01,2026-05-31,116440,121408
+southampton-street-strand,"Southampton Street, Strand",Strand,True,388,001228,51.510701,-0.121723,14,2017-01-01,2026-05-31,150628,157659
+southern-grove-bow,"Southern Grove, Bow",Bow,True,467,200168,51.523538,-0.030556,17,2017-01-01,2026-05-31,54950,50686
+southerton-road-hammersmith,"Southerton Road, Hammersmith",Hammersmith,True,598,200166,51.494499,-0.228188,38,2017-01-01,2026-05-31,85807,92626
+southwark-station-1-southwark,"Southwark Station 1, Southwark",Southwark,False,,,,,,2017-01-03,2024-02-15,67529,75562
+southwark-station-2-southwark,"Southwark Station 2, Southwark",Southwark,False,,,,,,2017-01-03,2026-04-21,128501,129182
+southwark-street-bankside,"Southwark Street, Bankside",Bankside,True,803,300238,51.505409,-0.098341,23,2017-01-01,2026-05-31,70818,73323
+southwick-street-paddington,"Southwick Street, Paddington",Paddington,True,265,003490,51.515953,-0.169249,17,2017-01-01,2026-05-31,116814,103666
+spanish-road-clapham-junction,"Spanish Road, Clapham Junction",Clapham Junction,True,689,200106,51.459225,-0.180884,30,2017-01-01,2026-05-31,28927,21384
+spencer-park-wandsworth-common,"Spencer Park, Wandsworth Common",Wandsworth Common,True,877,200191,51.45787,-0.174691,25,2017-01-01,2026-05-31,35329,33228
+spindrift-avenue-millwall,"Spindrift Avenue, Millwall",Millwall,True,477,200018,51.49109,-0.018716,36,2017-01-01,2026-05-31,45450,47793
+st-bride-street-holborn,"St. Bride Street, Holborn",Holborn,True,703,200094,51.514665,-0.104583,24,2017-01-01,2026-05-31,136951,171062
+st-chads-street-kings-cross,"St. Chad's Street, King's Cross",King's Cross,True,4,001013,51.530059,-0.120973,23,2017-01-01,2026-05-31,72821,79623
+st-george-street-mayfair,"St. George Street, Mayfair",Mayfair,True,349,001221,51.51196,-0.142783,18,2017-01-01,2026-05-31,97491,121169
+st-georges-square-pimlico,"St. George's Square, Pimlico",Pimlico,True,294,001195,51.488226,-0.135635,16,2017-01-01,2026-05-31,142277,131255
+st-jamess-square-st-jamess,"St. James's Square, St. James's",St. James's,True,228,001067,51.507424,-0.134621,40,2017-01-01,2026-05-31,262640,356771
+st-john-street-finsbury,"St. John Street, Finsbury",Finsbury,True,123,000992,51.52836,-0.104724,18,2017-01-01,2026-05-31,69217,59237
+st-johns-crescent-brixton,"St John's Crescent, Brixton",Brixton,True,831,300215,51.466232,-0.113179,25,2018-02-07,2026-05-31,47368,51709
+st-johns-park-cubitt-town,"St. John's Park, Cubitt Town",Cubitt Town,True,504,200243,51.496454,-0.009506,30,2017-01-02,2026-05-31,28952,28703
+st-johns-road-clapham-junction,"St. John's Road, Clapham Junction",Clapham Junction,True,764,200185,51.462392,-0.168292,33,2017-01-01,2026-05-31,104515,119194
+st-johns-wood-church-the-regents-park,"St. John's Wood Church, The Regent's Park",The Regent's Park,True,247,001091,51.530529,-0.167515,50,2017-01-01,2026-05-31,92716,72161
+st-johns-wood-road-st-johns-wood,"St. John's Wood Road, St. John's Wood",St. John's Wood,True,286,001187,51.527294,-0.174653,35,2017-01-01,2026-05-31,82352,58935
+st-katharines-way-tower,"St. Katharine's Way, Tower",Tower,True,452,200049,51.505697,-0.070542,24,2017-01-01,2026-05-31,109585,105865
+st-lukes-church-chelsea,"St. Luke's Church, Chelsea",Chelsea,True,218,003486,51.489716,-0.170194,20,2017-01-01,2026-05-31,114659,115290
+st-marks-road-north-kensington,"St. Mark's Road, North Kensington",North Kensington,True,650,300034,51.51687,-0.213872,21,2017-01-01,2026-05-31,79417,79408
+st-martins-close-camden-town,"St Martins Close, Camden Town",Camden Town,True,604,200195,51.538792,-0.138535,18,2017-01-01,2026-05-31,49319,44227
+st-martins-street-west-end,"St. Martin's Street, West End",West End,False,,,,,,2017-01-01,2026-05-01,88532,97013
+st-mary-axe-aldgate,"St. Mary Axe, Aldgate",Aldgate,True,263,001184,51.514225,-0.08066,21,2017-01-01,2026-05-31,114108,117018
+st-mary-st-michael-church-stepney,"St. Mary & St. Michael Church, Stepney",Stepney,True,464,200082,51.51417,-0.052099,25,2017-01-01,2026-05-31,31954,27298
+st-marys-hospital-paddington,"St Mary's Hospital, Paddington",Paddington,True,290,003496,51.518268,-0.171103,20,2017-01-01,2026-05-31,184990,177846
+st-pancras-way-camden-town,"St. Pancras Way, Camden Town",Camden Town,True,873,001111,51.537071,-0.13285,20,2025-05-05,2026-05-31,3707,3251
+st-peters-terrace-fulham,"St. Peter's Terrace, Fulham",Fulham,True,729,300043,51.478939,-0.208485,24,2017-01-01,2026-05-31,122467,115566
+stainsby-road-poplar,"Stainsby Road, Poplar",Poplar,True,716,300048,51.515427,-0.023565,24,2017-01-01,2026-05-31,70956,67114
+stamford-street-south-bank,"Stamford Street, South Bank",South Bank,True,197,000962,51.505569,-0.111606,27,2017-01-03,2026-05-31,118600,131401
+stanhope-gate-mayfair,"Stanhope Gate, Mayfair",Mayfair,True,380,003506,51.506864,-0.150666,21,2017-01-01,2026-05-31,62899,64265
+stanley-grove-battersea,"Stanley Grove, Battersea",Battersea,True,690,200199,51.470475,-0.15213,24,2017-01-02,2026-05-31,55779,52119
+star-road-west-kensington,"Star Road, West Kensington",West Kensington,True,720,300038,51.487244,-0.205279,23,2017-01-01,2026-05-31,85910,81963
+stebondale-street-cubitt-town,"Stebondale Street, Cubitt Town",Cubitt Town,True,476,200009,51.489096,-0.009205,29,2017-01-01,2026-05-31,29109,34084
+stephendale-road-sands-end,"Stephendale Road, Sands End",Sands End,True,723,300053,51.46822,-0.190346,48,2017-01-01,2026-05-31,141830,138484
+stepney-green-station-stepney,"Stepney Green Station, Stepney",Stepney,True,478,200012,51.521889,-0.04667,21,2017-01-01,2026-05-31,171850,170253
+stewarts-road-wandsworth-road,"Stewart's Road, Wandsworth Road",Wandsworth Road,True,714,300055,51.473116,-0.137235,28,2017-01-01,2026-05-31,48373,44464
+stockwell-roundabout-stockwell,"Stockwell Roundabout, Stockwell",Stockwell,False,,,,,,2017-01-01,2021-01-26,11033,12801
+stonecutter-street-holborn,"Stonecutter Street, Holborn",Holborn,True,112,001061,51.515809,-0.10527,21,2017-01-01,2026-05-31,59956,68307
+store-street-bloomsbury,"Store Street, Bloomsbury",Bloomsbury,True,364,003507,51.519572,-0.13214,32,2017-01-01,2026-05-31,127325,129062
+storeys-gate-westminster,"Storey's Gate, Westminster",Westminster,True,762,200202,51.500703,-0.129698,21,2017-01-02,2026-05-31,307132,339983
+strand-strand,"Strand, Strand",Strand,True,857,001100,51.512582,-0.115057,35,2017-01-03,2026-05-31,132618,140070
+strata-elephant-castle,"Strata, Elephant & Castle",Elephant & Castle,True,409,010624,51.493146,-0.099828,41,2017-01-01,2026-05-31,186167,188489
+stratford-station-stratford,"Stratford Station, Stratford",Stratford,True,790,300234,51.541793,-0.00481,28,2017-01-01,2026-05-31,121431,126045
+sugden-road-clapham,"Sugden Road, Clapham",Clapham,True,609,200208,51.465123,-0.157788,19,2017-01-01,2026-05-31,75746,68873
+sumner-place-south-kensington,"Sumner Place, South Kensington",South Kensington,True,172,001124,51.491211,-0.173715,19,2017-01-01,2026-05-31,87256,89042
+sun-street-liverpool-street,"Sun Street, Liverpool Street",Liverpool Street,True,408,001129,51.520009,-0.083935,24,2021-11-17,2026-05-31,62761,67244
+surrey-lane-battersea,"Surrey Lane, Battersea",Battersea,True,620,300010,51.47518,-0.16716,26,2017-01-01,2026-05-31,87934,83254
+sutton-street-shadwell,"Sutton Street, Shadwell",Shadwell,True,511,200256,51.511066,-0.053558,33,2017-01-01,2026-05-31,143559,133145
+swan-street-the-borough,"Swan Street, The Borough",The Borough,True,295,001216,51.500296,-0.092762,27,2017-01-01,2026-05-31,103023,98970
+tachbrook-street-victoria,"Tachbrook Street, Victoria",Victoria,True,148,000965,51.492111,-0.138364,16,2017-01-01,2026-05-31,121315,118569
+tallis-street-temple,"Tallis Street, Temple",Temple,True,773,300096,51.511891,-0.107349,24,2017-01-03,2026-05-31,125803,142857
+tanner-street-bermondsey,"Tanner Street, Bermondsey",Bermondsey,True,85,000994,51.500647,-0.0786,41,2017-01-01,2026-05-31,160734,168288
+tate-modern-bankside,"Tate Modern, Bankside",Bankside,True,810,300237,51.506725,-0.098807,30,2017-01-01,2026-05-31,145564,151849
+tavistock-place-bloomsbury,"Tavistock Place, Bloomsbury",Bloomsbury,True,89,003439,51.52625,-0.123509,19,2017-01-01,2026-05-31,111421,101602
+tavistock-street-covent-garden,"Tavistock Street, Covent Garden",Covent Garden,True,335,001207,51.511968,-0.120718,33,2017-01-01,2026-05-31,151978,175806
+taviton-street-bloomsbury,"Taviton Street, Bloomsbury",Bloomsbury,True,19,001009,51.52505,-0.131161,30,2017-01-01,2026-05-31,129375,121455
+temple-gardens-temple,"Temple Gardens, Temple",Temple,True,842,300250,51.510981,-0.108322,24,2020-09-28,2026-05-31,82337,84709
+teversham-lane-stockwell,"Teversham Lane, Stockwell",Stockwell,True,669,300036,51.476149,-0.123258,39,2017-01-01,2026-05-31,54505,56786
+teviot-street-poplar,"Teviot Street, Poplar",Poplar,True,519,200254,51.518811,-0.011662,33,2017-01-02,2026-05-31,19078,18947
+the-blue-bermondsey,"The Blue, Bermondsey",Bermondsey,True,851,300059,51.492221,-0.062513,22,2022-10-03,2026-05-31,24175,24479
+the-green-bridge-mile-end,"The Green Bridge, Mile End",Mile End,False,,,,,,2017-01-01,2020-01-28,67469,65143
+the-guildhall-guildhall,"The Guildhall, Guildhall",Guildhall,True,120,001044,51.515735,-0.09308,17,2017-01-01,2026-05-31,67428,78653
+the-metropolitan-portobello,"The Metropolitan, Portobello",Portobello,True,805,300244,51.520509,-0.200804,18,2020-06-15,2026-05-31,44580,42148
+the-tennis-courts-the-regents-park,"The Tennis Courts, The Regent's Park",The Regent's Park,True,315,001199,51.525367,-0.153463,16,2017-01-01,2026-05-31,118067,117805
+the-vale-chelsea,"The Vale, Chelsea",Chelsea,True,755,300058,51.485121,-0.174971,24,2017-01-01,2026-05-31,141138,141205
+theobalds-road-holborn,"Theobald's Road, Holborn",Holborn,True,68,000975,51.520596,-0.116688,26,2017-01-01,2026-05-31,137183,135022
+thessaly-road-north-wandsworth-road,"Thessaly Road North, Wandsworth Road",Wandsworth Road,False,,,,,,2017-01-02,2019-06-12,4818,4212
+thorndike-close-west-chelsea,"Thorndike Close, West Chelsea",West Chelsea,True,651,300030,51.480898,-0.183853,25,2017-01-01,2026-05-31,78312,72297
+thornfield-house-poplar,"Thornfield House, Poplar",Poplar,False,,,,,,2017-01-02,2020-07-21,1871,2007
+thurtle-road-haggerston,"Thurtle Road, Haggerston",Haggerston,True,463,200093,51.534776,-0.071881,22,2017-01-01,2026-05-31,58895,46682
+timber-lodge-queen-elizabeth-olympic-park,"Timber Lodge, Queen Elizabeth Olympic Park",Queen Elizabeth Olympic Park,True,787,300227,51.546805,-0.014691,35,2017-01-01,2026-05-31,113810,113548
+tooley-street-bermondsey,"Tooley Street, Bermondsey",Bermondsey,True,278,001142,51.503493,-0.07962,27,2017-01-01,2026-05-31,316243,336060
+torrens-street-angel,"Torrens Street, Angel",Angel,True,75,001060,51.532199,-0.10548,19,2017-01-01,2026-05-31,87317,84308
+tower-gardens-tower,"Tower Gardens, Tower",Tower,True,130,001071,51.509506,-0.075459,24,2017-01-01,2026-05-31,280033,293945
+tower-wharf-bermondsey,"Tower Wharf, Bermondsey",Bermondsey,True,841,002667,51.500845,-0.074704,20,2020-09-15,2026-05-31,81530,81279
+trebovir-road-earls-court,"Trebovir Road, Earl's Court",Earl's Court,True,158,001113,51.490853,-0.19617,18,2017-01-01,2026-05-31,105602,101857
+triangle-car-park-hyde-park,"Triangle Car Park, Hyde Park",Hyde Park,True,248,001088,51.506451,-0.170279,27,2017-01-01,2026-05-31,343840,338831
+turquoise-island-notting-hill,"Turquoise Island, Notting Hill",Notting Hill,True,379,002682,51.514311,-0.200838,21,2017-01-01,2026-05-31,124052,119929
+twig-folly-bridge-mile-end,"Twig Folly Bridge, Mile End",Mile End,True,531,200167,51.530326,-0.042744,21,2017-01-01,2026-05-31,128893,117542
+tyers-gate-bermondsey,"Tyers Gate, Bermondsey",Bermondsey,True,314,003485,51.500889,-0.083159,36,2017-01-01,2026-05-31,99076,102307
+tysoe-street-clerkenwell,"Tysoe Street, Clerkenwell",Clerkenwell,True,264,001146,51.526443,-0.109256,20,2017-01-01,2026-05-31,154558,152961
+union-grove-wandsworth-road,"Union Grove, Wandsworth Road",Wandsworth Road,True,602,200211,51.472993,-0.133972,45,2017-01-01,2026-05-31,96291,94694
+union-street-the-borough,"Union Street, The Borough",The Borough,True,196,000961,51.503688,-0.098497,17,2017-01-01,2026-05-31,106281,105719
+upcerne-road-west-chelsea,"Upcerne Road, West Chelsea",West Chelsea,True,745,300075,51.478169,-0.182435,29,2017-01-01,2026-05-31,75319,71121
+upper-bank-street-canary-wharf,"Upper Bank Street, Canary Wharf",Canary Wharf,True,570,200099,51.503083,-0.017676,36,2017-01-01,2026-05-31,126565,131666
+upper-grosvenor-street-mayfair,"Upper Grosvenor Street, Mayfair",Mayfair,True,389,010621,51.51013,-0.155757,18,2017-01-01,2026-05-31,40922,38169
+upper-richmond-road-putney,"Upper Richmond Road, Putney",Putney,True,705,300042,51.459715,-0.212145,25,2017-01-01,2026-05-31,38853,37991
+usk-road-clapham-junction,"Usk Road, Clapham Junction",Clapham Junction,True,675,200126,51.463489,-0.182126,30,2017-01-01,2026-05-31,78907,76416
+vauxhall-bridge-pimlico,"Vauxhall Bridge, Pimlico",Pimlico,True,146,001046,51.488365,-0.129361,35,2017-01-01,2026-05-31,68314,67951
+vauxhall-cross-vauxhall,"Vauxhall Cross, Vauxhall",Vauxhall,True,74,001000,51.485917,-0.124469,17,2017-01-01,2026-05-31,261445,262220
+vauxhall-street-vauxhall,"Vauxhall Street, Vauxhall",Vauxhall,True,352,001224,51.486965,-0.116625,19,2017-01-01,2026-05-31,88461,89684
+vauxhall-walk-vauxhall,"Vauxhall Walk, Vauxhall",Vauxhall,True,437,200056,51.488124,-0.120903,27,2017-01-01,2026-05-31,75298,76047
+vereker-road-west-kensington,"Vereker Road, West Kensington",West Kensington,True,,,,,,2017-01-01,2026-05-31,120979,116928
+vicarage-crescent-battersea,"Vicarage Crescent, Battersea",Battersea,True,701,200077,51.472876,-0.176267,30,2017-01-01,2026-05-31,135163,129984
+vicarage-gate-kensington,"Vicarage Gate, Kensington",Kensington,True,103,003441,51.504723,-0.192538,18,2017-01-01,2026-05-31,61304,55620
+victoria-albert-museum-south-kensington,"Victoria & Albert Museum, South Kensington",South Kensington,True,878,300032,51.495898,-0.173009,30,2017-01-01,2026-05-31,83116,91045
+victoria-park-road-hackney-central,"Victoria Park Road, Hackney Central",Hackney Central,True,719,300011,51.536424,-0.054162,34,2017-01-01,2026-05-31,140792,138130
+victoria-rise-clapham-common,"Victoria Rise, Clapham Common",Clapham Common,True,875,300204,51.461376,-0.147804,23,2020-09-21,2026-05-31,45210,43429
+victory-place-walworth,"Victory place, Walworth",Walworth,True,820,300239,51.492807,-0.091938,24,2017-01-01,2026-05-31,74650,66922
+vincent-square-westminster,"Vincent Square, Westminster",Westminster,True,299,001196,51.493985,-0.136928,19,2017-01-01,2026-05-31,54826,54467
+vincent-street-pimlico,"Vincent Street, Pimlico",Pimlico,True,426,022161,51.493072,-0.129925,17,2017-01-01,2026-05-31,93291,88713
+walmer-road-avondale,"Walmer Road, Avondale",Avondale,True,442,200035,51.510101,-0.211358,24,2017-01-01,2026-05-31,44970,43587
+walnut-tree-walk-vauxhall,"Walnut Tree Walk, Vauxhall",Vauxhall,True,91,001076,51.493686,-0.111014,20,2017-01-01,2026-05-31,98614,90146
+walworth-road-elephant-castle,"Walworth Road, Elephant & Castle",Elephant & Castle,False,,,,,,2017-01-01,2020-09-27,65511,69455
+walworth-square-walworth,"Walworth Square, Walworth",Walworth,True,725,300050,51.491327,-0.096518,24,2019-07-23,2026-05-31,110056,108961
+wandsworth-rd-isley-court-wandsworth-road,"Wandsworth Rd, Isley Court, Wandsworth Road",Wandsworth Road,True,612,200175,51.469259,-0.141812,30,2017-01-01,2026-05-31,90500,85835
+wandsworth-town-station-wandsworth,"Wandsworth Town Station, Wandsworth",Wandsworth,True,621,200091,51.460864,-0.187427,33,2017-01-01,2026-05-31,100687,107699
+wapping-high-street-wapping,"Wapping High Street, Wapping",Wapping,True,134,001039,51.504904,-0.06797,20,2017-01-01,2026-05-31,80027,77610
+wapping-lane-wapping,"Wapping Lane, Wapping",Wapping,True,458,200034,51.504749,-0.057544,28,2017-01-01,2026-05-31,137053,134496
+wardour-street-soho,"Wardour Street, Soho",Soho,True,192,001163,51.512515,-0.133201,16,2017-01-01,2026-05-31,203418,210056
+warren-street-station-euston,"Warren Street Station, Euston",Euston,True,239,001090,51.524438,-0.138019,26,2017-01-01,2026-05-31,240625,238464
+warwick-avenue-station-maida-vale,"Warwick Avenue Station, Maida Vale",Maida Vale,True,47,001027,51.523344,-0.183846,19,2017-01-01,2026-05-31,145191,138951
+warwick-road-olympia,"Warwick Road, Olympia",Olympia,True,274,001134,51.496712,-0.205284,36,2017-01-01,2026-05-31,128106,125843
+warwick-row-westminster,"Warwick Row, Westminster",Westminster,True,316,000968,51.497998,-0.14296,21,2019-12-16,2026-05-31,125602,135328
+warwick-square-pimlico,"Warwick Square, Pimlico",Pimlico,True,178,003460,51.489856,-0.141923,19,2017-01-01,2026-05-31,120633,103233
+waterloo-bridge-south-bank,"Waterloo Bridge, South Bank",South Bank,True,377,002648,51.505354,-0.113656,15,2017-01-03,2026-05-31,63569,66769
+waterloo-place-st-jamess,"Waterloo Place, St. James's",St. James's,True,160,003458,51.506633,-0.131773,20,2017-01-01,2026-05-31,140617,148453
+waterloo-road-south-bank,"Waterloo Road, South Bank",South Bank,True,173,001176,51.50486,-0.113001,15,2017-01-03,2026-05-31,97488,99352
+waterloo-station-1-waterloo,"Waterloo Station 1, Waterloo",Waterloo,True,374,002696,51.504027,-0.113864,36,2017-01-02,2026-05-31,447435,427344
+waterloo-station-2-waterloo,"Waterloo Station 2, Waterloo",Waterloo,True,361,002692,51.503919,-0.113426,55,2017-01-02,2026-05-31,271791,187343
+waterloo-station-3-waterloo,"Waterloo Station 3, Waterloo",Waterloo,True,154,001072,51.503791,-0.112824,35,2017-01-02,2026-05-31,542699,530550
+watney-market-stepney,"Watney Market, Stepney",Stepney,True,513,200162,51.514222,-0.055656,51,2017-01-01,2026-05-31,87247,82117
+watney-street-shadwell,"Watney Street, Shadwell",Shadwell,True,552,200149,51.511542,-0.056667,27,2017-01-01,2026-05-31,125063,115466
+webber-street-southwark,"Webber Street, Southwark",Southwark,True,80,003448,51.500693,-0.102091,45,2017-01-01,2026-05-31,116091,109233
+wellington-arch-hyde-park,"Wellington Arch, Hyde Park",Hyde Park,True,213,001109,51.50274,-0.149569,36,2017-01-01,2026-05-31,374144,373328
+wellington-road-st-johns-wood,"Wellington Road, St. John's Wood",St. John's Wood,True,110,001055,51.533043,-0.172528,17,2017-01-01,2026-05-31,87791,79579
+wellington-row-bethnal-green,"Wellington Row, Bethnal Green",Bethnal Green,True,533,200165,51.528222,-0.069743,33,2017-01-01,2026-05-31,106977,100713
+wellington-street-strand,"Wellington Street, Strand",Strand,True,338,001202,51.511756,-0.119643,24,2017-05-03,2026-05-31,197563,208801
+wells-street-fitzrovia,"Wells Street, Fitzrovia",Fitzrovia,True,313,003495,51.517344,-0.138072,38,2017-01-01,2026-05-31,159215,164328
+wendon-street-old-ford,"Wendon Street, Old Ford",Old Ford,True,721,300039,51.536039,-0.026262,18,2017-01-01,2026-05-31,67292,65225
+wenlock-road-hoxton,"Wenlock Road, Hoxton",Hoxton,True,42,000979,51.530991,-0.093903,28,2017-01-01,2026-05-31,146727,119955
+west-cromwell-road-earls-court,"West Cromwell Road, Earl's Court",Earl's Court,True,142,001001,51.493724,-0.198286,24,2017-01-01,2026-05-31,89462,84888
+west-kensington-station-west-kensington,"West Kensington Station, West Kensington",West Kensington,True,660,300020,51.49087,-0.206029,22,2017-01-01,2026-05-31,77175,74677
+west-smithfield-rotunda-farringdon,"West Smithfield Rotunda, Farringdon",Farringdon,True,203,001040,51.518218,-0.100791,15,2017-01-01,2026-05-31,159607,162612
+westbourne-green-westbourne,"Westbourne Green, Westbourne",Westbourne,True,327,001128,51.522168,-0.192814,21,2024-02-23,2026-05-31,15005,14582
+westbourne-grove-bayswater,"Westbourne Grove, Bayswater",Bayswater,True,105,001041,51.515529,-0.19024,26,2017-01-01,2026-05-31,114781,107743
+westbourne-park-road-portobello,"Westbourne Park Road, Portobello",Portobello,True,758,300057,51.51787,-0.201005,23,2017-01-01,2026-05-31,74108,69222
+westbridge-road-battersea,"Westbridge Road, Battersea",Battersea,True,680,200210,51.477684,-0.170329,28,2017-01-01,2026-05-31,174414,171615
+westferry-circus-canary-wharf,"Westferry Circus, Canary Wharf",Canary Wharf,True,811,300228,51.505703,-0.027772,36,2017-01-01,2026-05-31,141735,149204
+westferry-dlr-limehouse,"Westferry DLR, Limehouse",Limehouse,True,510,200238,51.509303,-0.025996,41,2017-01-01,2026-05-31,144090,158435
+westfield-ariel-way-white-city,"Westfield Ariel Way, White City",White City,True,884,200141,51.509158,-0.224103,42,2017-01-01,2026-05-31,97744,105760
+westfield-library-corner-shepherds-bush,"Westfield Library Corner, Shepherd's Bush",Shepherd's Bush,True,591,200227,51.506093,-0.224223,27,2017-01-01,2026-05-31,57379,59778
+westfield-southern-terrace-shepherds-bush,"Westfield Southern Terrace,Shepherd's Bush","Westfield Southern Terrace,Shepherd's Bush",True,571,200061,51.506256,-0.218337,29,2017-01-02,2026-05-31,56485,63373
+westminster-bridge-road-elephant-castle,"Westminster Bridge Road, Elephant & Castle",Elephant & Castle,True,548,200076,51.498386,-0.107913,26,2017-01-01,2026-05-31,33939,32243
+westminster-pier-westminster,"Westminster Pier, Westminster",Westminster,True,818,300249,51.501513,-0.123823,27,2019-09-26,2026-05-31,236435,245036
+westminster-university-marylebone,"Westminster University, Marylebone",Marylebone,True,257,001194,51.522481,-0.154907,16,2017-01-01,2026-05-31,84814,84492
+whiston-road-haggerston,"Whiston Road, Haggerston",Haggerston,True,466,200158,51.534464,-0.076341,21,2017-01-01,2026-05-31,81911,68868
+whitehall-place-strand,"Whitehall Place, Strand",Strand,True,229,001151,51.506543,-0.123179,46,2017-01-03,2026-05-31,267669,306606
+william-iv-street-strand,"William IV Street, Strand",Strand,True,64,001028,51.509462,-0.124749,26,2017-01-01,2026-05-31,214608,251848
+william-morris-way-sands-end,"William Morris Way, Sands End",Sands End,True,628,200062,51.468819,-0.184318,26,2017-01-01,2026-05-31,91715,91812
+windsor-terrace-hoxton,"Windsor Terrace, Hoxton",Hoxton,True,30,001029,51.529154,-0.093421,24,2017-01-01,2026-05-31,118552,99900
+wood-street-guildhall,"Wood Street, Guildhall",Guildhall,True,127,001063,51.517008,-0.093885,17,2017-01-01,2026-05-31,71490,79915
+woodstock-grove-shepherds-bush,"Woodstock Grove, Shepherd's Bush",Shepherd's Bush,True,613,200214,51.504038,-0.2174,24,2017-01-01,2026-05-31,142923,146226
+woodstock-street-mayfair,"Woodstock Street, Mayfair",Mayfair,True,106,001042,51.514105,-0.147301,21,2017-01-01,2026-05-31,79336,80988
+worlds-end-place-west-chelsea,"World's End Place, West Chelsea",West Chelsea,True,649,300009,51.481805,-0.180274,22,2017-01-01,2026-05-31,112669,111755
+wormwood-street-liverpool-street,"Wormwood Street, Liverpool Street",Liverpool Street,True,217,002587,51.516154,-0.082422,10,2017-01-01,2026-05-31,388697,399128
+worship-street-shoreditch,"Worship Street, Shoreditch",Shoreditch,True,175,000997,51.521668,-0.079608,51,2017-01-01,2026-05-31,122579,135719
+wren-street-holborn,"Wren Street, Holborn",Holborn,True,433,022169,51.524564,-0.116279,33,2017-01-01,2026-05-31,133297,125874
+wrights-lane-kensington,"Wright's Lane, Kensington",Kensington,True,157,001094,51.500397,-0.193068,37,2017-01-01,2026-05-31,171581,182207
+wynne-road-stockwell,"Wynne Road, Stockwell",Stockwell,True,829,300230,51.469217,-0.112686,25,2018-02-07,2026-05-31,39506,39761
+york-hall-bethnal-green,"York Hall, Bethnal Green",Bethnal Green,True,446,200042,51.528936,-0.055894,27,2017-01-01,2026-05-31,127198,124023
+york-way-kings-cross,"York Way, Kings Cross",Kings Cross,True,836,300235,51.541596,-0.125441,24,2018-08-23,2026-05-31,76937,74845

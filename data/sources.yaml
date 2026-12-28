@@ -1,0 +1,53 @@
+# The source register: where every processed file comes from, its licence, and what to keep in mind.
+# Tests check that every processed file is listed here.
+
+attribution:
+  - Powered by TfL Open Data
+  - Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]
+
+processed:
+  daily.csv: &journeys
+    title: Hires, e-bike hires and median trip length by day
+    provider: Transport for London, Santander Cycles journey data
+    url: https://cycling.data.tfl.gov.uk/
+    licence: TfL Transport Data Service terms, based on the Open Government Licence v2.0
+    terms: https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service
+    caveats:
+      - These are hires, not people. One person can make several in a day.
+      - The bike type is only recorded from 12 September 2022, so e-bike hires are blank before then.
+      - Trips under a minute appear only in some periods (none from 2018 to 2021, about 0.7% of hires
+        since late 2022), so small changes in totals across September 2022 are not read as trends.
+      - Before September 2022, almost all trip lengths (over 98%) are rounded to whole minutes.
+
+  hourly.csv:
+    <<: *journeys
+    title: Hires across London in every hour
+    caveats:
+      - Times are London local time. When the clocks go back, two hours share one label.
+      - Hours with no hires are left out.
+
+  station_monthly.csv:
+    <<: *journeys
+    title: Hires and arrivals by station and month
+    caveats:
+      - Journeys show bikes leaving and arriving, not how many were docked. An empty station can't be
+        hired from, so real demand can be higher than hires.
+      - A few journeys have no recorded end, so arrivals are slightly lower than hires.
+
+  stations.csv:
+    title: Every public station since 2017, with its location where known
+    provider: Transport for London, journey data and the BikePoint feed
+    url: https://api.tfl.gov.uk/BikePoint
+    licence: TfL Transport Data Service terms, based on the Open Government Licence v2.0
+    terms: https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service
+    caveats:
+      - Locations and docks are from the live feed on the day the pipeline ran, so closed stations have none.
+      - TfL reuses station numbers, so stations are matched by name. Renames are joined by hand in
+        data/manual/station_links.csv.
+
+manual:
+  official_annual_hires.csv:
+    title: TfL's published hires by year, used only to check our totals
+    provider: Transport for London via the London Datastore, as republished by DataHub
+    url: https://datahub.io/core/london-cycle-hire
+    licence: Open Government Licence v2.0 (London Datastore), CC BY 4.0 (DataHub)

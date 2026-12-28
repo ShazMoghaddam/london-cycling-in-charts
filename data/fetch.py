@@ -1,0 +1,111 @@
+"""Download, tidy and check every Santander Cycles journey since 2017.
+
+Usage (from the repo root):
+
+    python data/fetch.py                       # everything
+    python data/fetch.py --only summaries      # rebuild the summary tables from local files
+
+The first run downloads about 13 GB from TfL, one file at a time. Each file is converted to Parquet
+and then deleted, so the finished data takes about 1.5 GB. If it stops part way, run it again and it
+carries on from the next file. No API keys are needed.
+
+The full journey table stays in data/local/ (git-ignored). Summary tables go to data/processed/ and
+are described in data/README.md. The audit writes data/COVERAGE.md, and the run fails if it finds a
+problem.
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+import time
+from datetime import date
+from pathlib import Path
+
+import duckdb
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from cycling import audit, stations, summaries  # noqa: E402
+from cycling.config import JOURNEYS, LOCAL, PROCESSED, RAW  # noqa: E402
+from cycling.http import Fetcher  # noqa: E402
+from cycling.journeys import convert  # noqa: E402
+from cycling.listing import journey_files, missing_days  # noqa: E402
+
+STEPS = ("journeys", "summaries", "audit")
+
+
+def log(msg: str) -> None:
+    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def write(df: pd.DataFrame, name: str) -> None:
+    PROCESSED.mkdir(parents=True, exist_ok=True)
+    df.to_csv(PROCESSED / name, index=False, lineterminator="\n")
+    log(f"wrote data/processed/{name} ({len(df):,} rows)")
+
+
+def converted_files() -> list[Path]:
+    files = sorted(JOURNEYS.glob("*.parquet"))
+    if not files:
+        raise SystemExit("No local journeys yet. Run python data/fetch.py first.")
+    return files
+
+
+def last_day() -> date:
+    """The last day covered, read from the name of the newest converted file."""
+    return max(date.fromisoformat(path.stem.split("_")[1]) for path in converted_files())
+
+
+def step_journeys(con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
+    files = journey_files(fetcher)
+    if gaps := missing_days(files):
+        raise SystemExit(f"TfL's files don't cover {len(gaps)} day(s), starting {gaps[0]}.")
+    waiting = [f for f in files if not (JOURNEYS / f"{f.stem}.parquet").exists()]
+    log(f"{len(files)} journey files, {len(waiting)} to download")
+    for n, file in enumerate(waiting, 1):
+        raw = fetcher.download(file.url, RAW / file.name, file.size)
+        counts = convert(raw, JOURNEYS / f"{file.stem}.parquet", con)
+        raw.unlink()
+        log(f"{n}/{len(waiting)} {file.name}: {counts['rows']:,} journeys")
+
+
+def step_summaries(con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
+    end = last_day()
+    lookup = stations.build_lookup(con)
+    summaries.prepare(con, lookup, end)
+    write(summaries.daily(con), "daily.csv")
+    write(summaries.hourly(con), "hourly.csv")
+    log(f"wrote data/local/station_hourly.parquet ({summaries.station_hourly(con):,} rows)")
+    write(summaries.station_monthly(con, end), "station_monthly.csv")
+    live = stations.live_stations(fetcher)
+    activity = summaries.station_activity(con)
+    write(stations.station_table(lookup, live, activity, str(end)), "stations.csv")
+
+
+def step_audit(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
+    found = audit.run(con, len(converted_files()), last_day())
+    log("wrote data/COVERAGE.md")
+    if found:
+        raise SystemExit("The audit found problems:\n- " + "\n- ".join(found))
+    log("the data passes every check")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--only", nargs="+", choices=STEPS, help="run only these steps")
+    args = parser.parse_args()
+    LOCAL.mkdir(parents=True, exist_ok=True)
+    con = duckdb.connect()
+    # Leaves room for everything else on an 8 GB laptop; DuckDB uses the disk when it needs more.
+    con.execute("set memory_limit = '4GB'")
+    con.execute(f"set temp_directory = '{LOCAL / 'tmp'}'")
+    fetcher = Fetcher()
+    for step in args.only or STEPS:
+        log(f"step: {step}")
+        globals()[f"step_{step}"](con, fetcher)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,56 @@
+{
+  "options": {
+    "color": [
+      "#4fd6a0",
+      "#ff6fa5",
+      "#5f7096"
+    ],
+    "frame": "bezel",
+    "heading": "How much of the fall was the weather? Thousand hires",
+    "height": 230,
+    "labels": [
+      "Jan to Jul 2022",
+      "Worse weather",
+      "Everything else",
+      "Jan to Jul 2023"
+    ],
+    "series": [
+      "Rise",
+      "Fall",
+      "Total"
+    ],
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "totals": [
+      "Jan to Jul 2022",
+      "Jan to Jul 2023"
+    ],
+    "values": [
+      7318,
+      -234,
+      -2115,
+      0
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "waterfall"
+}

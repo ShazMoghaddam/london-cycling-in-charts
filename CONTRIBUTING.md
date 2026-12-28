@@ -15,10 +15,11 @@ The tests run on the summary tables in `data/processed/`, so you don't need the 
 ```bash
 ruff check .
 ruff format .
+python findings/build.py
 pytest
 ```
 
-CI runs the same checks.
+CI runs the same checks, and fails if the committed charts or findings don't match the code. The pages in `findings/` are written by the build, so edit their text in `cycling/findings/pages.py`.
 
 ## Station corrections
 

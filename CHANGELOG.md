@@ -5,6 +5,11 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ## [Unreleased]
 
 ### Added
+- Findings: seven chapters on Tube strikes, the map, the September 2022 drop, COVID, weather, e-bikes and seasons. Each says what the data can't tell us, and the build fails if the data stops supporting its text.
+- A model of expected hires from season, weekday and weather, so strikes are compared with a normal day that had the same weather.
+- A map of TfL's cycle routes, parks, the Thames and every station, drawn without outside map services.
+- Charts in a printed-map style, in light and dark, drawn with Bezel Charts. A workflow redraws them when a new version comes out.
+- `bikes_monthly.csv`: hires, bikes used and trip length by bike type.
 - Data pipeline (`python data/fetch.py`): every Santander Cycles journey from January 2017 to May 2026, downloaded from TfL one file at a time, converted to Parquet and then deleted, so 13 GB of downloads becomes about 1.5 GB. It carries on where it stopped if interrupted.
   - Reads all seven header layouts TfL has used, plus one Excel file, and stops on a layout it doesn't know.
   - Puts back leading zeros missing from station numbers in four 2024 files.

@@ -26,6 +26,13 @@ processed:
       - Times are London local time. When the clocks go back, two hours share one label.
       - Hours with no hires are left out.
 
+  bikes_monthly.csv:
+    <<: *journeys
+    title: Hires, bikes used and typical trip length by bike type and month
+    caveats:
+      - The `bikes_used` column counts bikes hired at least once in the month, which is close to, but not the
+        same as, the number on the street.
+
   station_monthly.csv:
     <<: *journeys
     title: Hires and arrivals by station and month
@@ -82,6 +89,20 @@ manual:
     title: Tube, rail and bus strikes affecting London, with a source for each day
     provider: ORR quarterly performance reports for national rail; news, union and reference pages for the rest
     licence: Facts gathered by hand; each row links to its source
+
+  parks.geojson:
+    title: Public parks and gardens over 6 hectares, for the map
+    provider: Ordnance Survey, OS Open Greenspace (October 2026)
+    url: https://api.os.uk/downloads/v1/products/OpenGreenspace
+    licence: Open Government Licence v3.0
+    attribution: Contains Ordnance Survey data © Crown copyright and database right 2026
+    changes: Outlines simplified to about 9 metres and cut to the area of the map.
+
+  thames.geojson:
+    title: The River Thames through London, for the map
+    provider: Made from the gap between boroughs in the spData package's London boundaries
+    url: https://github.com/Nowosad/spData
+    licence: CC0 (spData)
 
   station_locations.csv:
     title: Locations of closed stations the live feed never listed

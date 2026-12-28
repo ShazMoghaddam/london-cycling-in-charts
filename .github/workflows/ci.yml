@@ -29,5 +29,5 @@ jobs:
           ruff check .
           ruff format --check .
 
-      - name: Test (offline, uses committed data/processed)
+      - name: Test (offline, and checks the charts and findings are up to date)
         run: pytest -q

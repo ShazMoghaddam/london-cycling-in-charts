@@ -1,0 +1,30 @@
+# Contributing
+
+Thanks for your interest. Issues and pull requests are welcome, especially corrections to station names.
+
+## Getting set up
+
+```bash
+pip install -e ".[dev]"
+```
+
+The tests run on the summary tables in `data/processed/`, so you don't need the full download. To rebuild everything, run `python data/fetch.py` (about 13 GB of downloads). No API keys are needed.
+
+## Before you open a pull request
+
+```bash
+ruff check .
+ruff format .
+pytest
+```
+
+CI runs the same checks.
+
+## Station corrections
+
+If two stations should be joined, or are joined by mistake, please open an issue with both names and how you know. Renames live in `data/manual/station_links.csv`, and every row there needs a reason.
+
+## Style
+
+- Plain, clear names and short docstrings that explain why, not just what.
+- Never present an estimate as a fact. If a number is estimated, modelled or projected, say so where it is used.

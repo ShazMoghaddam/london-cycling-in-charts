@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # Python packages, in one pull request a month.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    labels: ["dependencies"]
+    groups:
+      python:
+        patterns: ["*"]
+
+  # The GitHub Actions in the workflows, in one pull request a month.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    labels: ["dependencies"]
+    groups:
+      github-actions:
+        patterns: ["*"]

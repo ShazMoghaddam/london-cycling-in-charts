@@ -1,0 +1,36 @@
+number,name,same_as,reason
+,"Bath Street, St. Lke's","Bath Street, St. Luke's",Spelling or label only
+,"Lansdown Drive, Hackney Central","Lansdowne Drive, Hackney Central",Spelling or label only
+,"Worship Street, Hackney","Worship Street, Shoreditch",Spelling or label only
+,"Queensway, Paddington","Queensway, Kensington Gardens",Spelling or label only
+,"Queensway, Westminster","Queensway, Kensington Gardens",Spelling or label only
+,"St Mary's Hospital, Westminster","St Mary's Hospital, Paddington",Spelling or label only
+,"Exhibition Road Museums, South Kensington","Exhibition Road Museums 1, South Kensington",Spelling or label only
+432,"Exhibition Road, South Kensington","Exhibition Road Museums 1, South Kensington",Spelling or label only
+432,"Exhibition Road Museums, Knightsbridge","Exhibition Road Museums 1, South Kensington",Spelling or label only
+428,"Exhibition Road, South Kensington","Exhibition Road, Knightsbridge",Spelling or label only
+428,"Exhibition Road Museums, Knightsbridge","Exhibition Road, Knightsbridge",Spelling or label only
+,Import Dock,"Import Dock, Canary Wharf",Spelling or label only
+,"Allington street, Westminster","Allington Street, Victoria",Spelling or label only
+,"Allington street, Westminster, SW1E 5EB","Allington Street, Victoria",Spelling or label only
+,"Allington street, Off Victoria Street, Westminster","Allington Street, Victoria",Spelling or label only
+,"York Way, Camden","York Way, Kings Cross",Spelling or label only
+,"Disraeli Road, Putney2","Disraeli Road, Putney",Spelling or label only
+,"Vereker Road North, West Kensington","Vereker Road, West Kensington",Spelling or label only
+,"Belgrove Street , King's Cross","Argyle Street, Kings Cross","Same station number, renamed after an adjoining street"
+,"Bayley Street , Bloomsbury","Percy Street, Bloomsbury","Same station number, renamed after an adjoining street"
+,"Earnshaw Street , Covent Garden","Bucknall Street, Covent Garden","Same station number, renamed after an adjoining street"
+,"Parkway, Camden Town","Albert Street, Camden Town","Same station number, renamed after an adjoining street"
+,"Concert Hall Approach 2, South Bank","Concert Hall Approach, South Bank","Same station number, reopened after a year as one station"
+,"Harriet Street, Knightsbridge","Lowndes Square, Knightsbridge","Same station number, renamed after an adjoining street"
+,"Appold Street, Liverpool Street","Worship Street, Shoreditch","Same station number, renamed after an adjoining street"
+,"Whiteley's, Bayswater","Queensway, Kensington Gardens","Same station number, renamed after the street it is on"
+,"Winsland Street, Paddington","St Mary's Hospital, Paddington","Same station number, renamed after an adjoining street"
+,"Alfred Place, Bloomsbury","Store Street, Bloomsbury","Same station number, renamed after an adjoining street"
+,"Melton Street, Euston","Euston Square Gardens, Euston","Same station number, renamed after an adjoining street"
+41,"Sun Street, Liverpool Street","Pindar Street, Liverpool Street",Same station number; the current Sun Street station is a different one
+509,"Fore Street, Guildhall","Fore Street Avenue, Guildhall",TfL swapped the two Fore Street names on 19 June 2023; the station numbers did not change
+200253,"Fore Street, Guildhall","Fore Street Avenue, Guildhall",TfL swapped the two Fore Street names on 19 June 2023; the station numbers did not change
+838,"Fore Street Avenue, Guildhall","Fore Street, Guildhall",TfL swapped the two Fore Street names on 19 June 2023; the station numbers did not change
+300222,"Fore Street Avenue, Guildhall","Fore Street, Guildhall",TfL swapped the two Fore Street names on 19 June 2023; the station numbers did not change
+,"London Fields, Hackney","London Fields, Hackney Central",Spelling or label only

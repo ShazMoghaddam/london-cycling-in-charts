@@ -1,0 +1,59 @@
+{
+  "options": {
+    "color": [
+      "#ff6fa5",
+      "#ffa04d",
+      "#5f7096",
+      "#5f7096",
+      "#5f7096",
+      "#5f7096"
+    ],
+    "frame": "bezel",
+    "heading": "Average change in hires by kind of strike",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "Whole Tube",
+      "Tube drivers, part of the day",
+      "Some Tube lines (unclear)",
+      "National rail (unclear)",
+      "Some rail companies (unclear)",
+      "Some bus companies (unclear)"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        51,
+        27,
+        10,
+        -7,
+        3,
+        8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

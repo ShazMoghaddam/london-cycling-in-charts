@@ -1,0 +1,89 @@
+{
+  "options": {
+    "color": [
+      "#ff6fa5",
+      "#ffa04d",
+      "#ffa04d",
+      "#ffa04d",
+      "#ffa04d",
+      "#ffa04d",
+      "#ffa04d",
+      "#b99aff",
+      "#4fd6a0",
+      "#4fd6a0",
+      "#4fd6a0",
+      "#4fd6a0",
+      "#6db7ff",
+      "#6db7ff",
+      "#6db7ff",
+      "#6db7ff"
+    ],
+    "frame": "bezel",
+    "heading": "Extra hires on Tube strike days, after allowing for weather",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "9 Jan 2017",
+      "1 Mar 2022",
+      "3 Mar 2022",
+      "6 Jun 2022",
+      "21 Jun 2022",
+      "19 Aug 2022",
+      "10 Nov 2022",
+      "15 Mar 2023",
+      "8 Sep 2025",
+      "9 Sep 2025",
+      "10 Sep 2025",
+      "11 Sep 2025",
+      "21 Apr 2026",
+      "22 Apr 2026",
+      "23 Apr 2026",
+      "24 Apr 2026"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        88,
+        32,
+        54,
+        7,
+        22,
+        63,
+        47,
+        93,
+        44,
+        47,
+        74,
+        68,
+        29,
+        32,
+        25,
+        22
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

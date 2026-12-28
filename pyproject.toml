@@ -4,16 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "london-cycling-in-charts"
-version = "0.1.0"
+version = "0.2.0"
 description = "London's hire bikes since 2017: how weather, strikes and COVID shape demand, and forecasts by station."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Shaz Moghaddam" }]
 requires-python = ">=3.11"
 dependencies = [
+  "bezel-charts==1.18.1",
   "duckdb>=1.1",
   "holidays>=0.60",
   "openpyxl>=3.1",
+  "numpy>=1.26",
   "pandas>=2.2",
   "pyyaml>=6.0",
   "requests>=2.32",
@@ -27,7 +29,7 @@ Homepage = "https://shazmoghaddam.github.io/"
 Repository = "https://github.com/ShazMoghaddam/london-cycling-in-charts"
 
 [tool.setuptools]
-packages = ["cycling"]
+packages = ["cycling", "cycling.findings"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -38,3 +40,7 @@ target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Paragraphs of the findings, which read better unbroken.
+"cycling/findings/pages.py" = ["E501"]

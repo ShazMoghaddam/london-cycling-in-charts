@@ -6,15 +6,34 @@
 
 How London uses its hire bikes, told through 90+ million Santander Cycles journeys since 2017: the seasons, the weather, strikes and COVID, then forecasts of demand by station.
 
-**Status:** in progress. The journeys, weather, strikes and cycle routes are ready. Findings, forecasts and the report site come next.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/c2-map-dark.svg">
+  <img alt="Map of central London with the Thames, parks and TfL's cycle routes in different colours. The 100 busiest hire stations cluster around Hyde Park, Waterloo, King's Cross and the City" src="charts/c2-map-light.svg">
+</picture>
 
-**Contents:** [Plan](#plan) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
+**Status:** in progress. The data and findings are ready. Forecasts, a city comparison and the report site come next.
+
+**Contents:** [What we found](#what-we-found) · [Plan](#plan) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
+
+## What we found
+
+| Chapter | In one line |
+|---|---|
+| [1. When the Tube stops](findings/01-when-the-tube-stops.md) | A strike across the whole Tube lifts hires by about 51%, and the effect is gone straight afterwards |
+| [2. The map](findings/02-the-map.md) | Busy stations sit closer to cycle routes, but near the centre that's down to location, not the routes |
+| [3. The sudden drop](findings/03-the-sudden-drop.md) | Hires fell about 30% the week prices and the hire system changed. Weather explains only about a tenth of the fall |
+| [4. The year the rush hour vanished](findings/04-the-year-the-rush-hour-vanished.md) | COVID more than halved the 8am peak, then brought the busiest day in the data |
+| [5. Rain and shine](findings/05-rain-and-shine.md) | Over 10 mm of rain costs about 40% of hires, and weekend riders mind it most |
+| [6. The rise of the e-bike](findings/06-the-rise-of-the-e-bike.md) | E-bikes went from 5% to 19% of hires by adding bikes, not by each one being ridden more |
+| [7. The shape of a year and a week](findings/07-the-shape-of-a-year-and-a-week.md) | June has twice the hires of December, and Tuesday at 8am is the busiest hour |
+
+Every number in the findings comes from the data when the pages are built. If new data stops supporting a sentence, the build fails.
 
 ## Plan
 
 1. **Data pipeline** (done): every journey since 2017 in one tidy, checked format.
 2. **Context** (done): weather, strikes, bank holidays and TfL's cycle routes.
-3. **Findings:** seasons, COVID, the 2023 drop, rain, strikes, e-bikes, and a map of routes and busy stations.
+3. **Findings** (done): seasons, COVID, the 2023 drop, rain, strikes, e-bikes, and a map of routes and busy stations.
 4. **Forecasts:** hourly demand at the 100 busiest stations, tested against a simple baseline.
 5. **City comparison:** London beside Amsterdam, Copenhagen and Paris.
 6. **Report site.**
@@ -48,6 +67,7 @@ cd london-cycling-in-charts
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 python data/fetch.py      # downloads about 13 GB, keeps about 1.5 GB
+python findings/build.py  # redraws the charts and rewrites the findings
 pytest
 ```
 
@@ -56,16 +76,20 @@ If the download stops, run it again and it carries on from the next file.
 ## Layout
 
 ```
-cycling/     pipeline code: downloader, file list, journey reader, stations, summaries, context, audit
+cycling/     pipeline code, and cycling/findings with one module per chapter
+findings/    the findings, written by findings/build.py
+charts/      every chart in light and dark, with its data beside it
 data/        fetch script, source register, audit, summary tables, hand-made tables (data/manual)
 tests/       offline checks on the code and the summary tables
 ```
 
 ## Credits
 
+Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts).
+
 Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019].
 
-Station locations for some closed stations come from the [spData](https://github.com/Nowosad/spData) package (CC0).
+Parks: contains Ordnance Survey data © Crown copyright and database right 2026, under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The Thames and some closed station locations come from the [spData](https://github.com/Nowosad/spData) package (CC0).
 
 [Weather data by Open-Meteo.com](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), based on ERA5 from the Copernicus Climate Change Service. Times and rain hours were adjusted.
 

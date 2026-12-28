@@ -30,7 +30,7 @@ def prepare(con: duckdb.DuckDBPyConnection, lookup: pd.DataFrame, last_day: date
     con.execute(f"""
         create or replace temp view hires as
         select j.rental_id, j.start_time, j.end_time, j.duration_s, j.bike_type,
-               starts.station_id as start_station, ends.station_id as end_station
+               j.bike_id, starts.station_id as start_station, ends.station_id as end_station
         from {ALL_JOURNEYS} j {match("start")} {match("end")}
         where j.start_time >= '{FIRST_DAY}' and j.start_time < date '{last_day}' + 1
     """)
@@ -80,6 +80,18 @@ def station_monthly(con: duckdb.DuckDBPyConnection, last_day: date) -> pd.DataFr
                sum(hires)::int as hires, sum(arrivals)::int as arrivals
         from read_parquet({quoted(STATION_HOURLY)})
         where hour < date '{last_day}' + 1
+        group by 1, 2 order by 1, 2
+    """).df()
+
+
+def bikes_monthly(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
+    """Hires, bikes used and typical trip by bike type, from the first full month recorded."""
+    return con.execute(f"""
+        select strftime(start_time, '%Y-%m') as month, bike_type, count(*) as hires,
+               count(distinct bike_id) as bikes_used,
+               round(median(duration_s) filter (duration_s >= 60) / 60, 1) as median_minutes
+        from hires
+        where start_time >= date_trunc('month', date '{NEW_SYSTEM_START}') + interval 1 month
         group by 1, 2 order by 1, 2
     """).df()
 

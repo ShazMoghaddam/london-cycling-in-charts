@@ -7,8 +7,12 @@ updates:
       interval: monthly
     labels: ["dependencies"]
     groups:
+      # On its own, because a new version can change how the charts look (see redraw-charts.yml).
+      bezel-charts:
+        patterns: ["bezel-charts"]
       python:
         patterns: ["*"]
+        exclude-patterns: ["bezel-charts"]
 
   # The GitHub Actions in the workflows, in one pull request a month.
   - package-ecosystem: github-actions

@@ -84,6 +84,7 @@ def step_summaries(con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
     summaries.prepare(con, lookup, end)
     write(summaries.daily(con), "daily.csv")
     write(summaries.hourly(con), "hourly.csv")
+    write(summaries.bikes_monthly(con), "bikes_monthly.csv")
     log(f"wrote data/local/station_hourly.parquet ({summaries.station_hourly(con):,} rows)")
     write(summaries.station_monthly(con, end), "station_monthly.csv")
     live = stations.live_stations(fetcher)

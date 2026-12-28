@@ -10,6 +10,9 @@ Run `python data/fetch.py` from the repo root to rebuild everything here. Source
 | `hourly.csv` | hour with at least one hire | `hour` (London time), `hires` |
 | `station_monthly.csv` | station and month | `station_id`, `month`, `hires`, `arrivals` |
 | `stations.csv` | public station | see below |
+| `weather_hourly.csv` | hour | `hour` (London time), `hour_utc`, `temperature_c`, `rain_mm`, `snow_cm`, `wind_kmh` |
+| `calendar.csv` | day | `date`, `bank_holiday`, `tube_strike`, `rail_strike`, `bus_strike` (`network`, `part` or blank), `scheme_down` |
+| `cycle_routes.geojson` | open cycle route | `label`, `name`, `programme` |
 
 `stations.csv` has:
 
@@ -17,13 +20,16 @@ Run `python data/fetch.py` from the repo root to rebuild everything here. Source
 - `name`, `area`: the latest name, and the area after the last comma.
 - `in_use`: had a hire in the last four weeks of the data.
 - `old_number`, `new_number`: TfL's numbers before and after September 2022, from the live feed.
-- `lat`, `lon`, `docks`: from the live feed, so blank for stations no longer in it.
+- `lat`, `lon`, `docks`: from the live feed, or the last known value once a station leaves it.
+- `location_source`: where the location came from. Blank if it isn't known.
 - `first_hire`, `last_hire`, `hires`, `arrivals`: activity since January 2017.
 
 ## Hand-made tables (`manual/`)
 
 - `station_links.csv`: station names that mean the same place, with the reason. `number` is only filled in when the name alone would be ambiguous.
 - `not_public.csv`: workshops, event docks and test entries. Their hires count in the London totals but not as stations.
+- `station_locations.csv`: locations of closed stations the live feed never listed.
+- `strikes.csv`: one row per strike day and dispute. `outcome` is `confirmed` when a source supports that it happened, and `announced` when we only know it was planned. Only confirmed ones reach `calendar.csv`.
 - `official_annual_hires.csv`: TfL's published totals, used only to check ours.
 
 ## Local files (`local/`, not in Git)

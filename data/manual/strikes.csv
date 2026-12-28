@@ -1,0 +1,146 @@
+date,mode,scope,who,union,outcome,note,source
+2017-01-08,tube,network,London Underground,RMT,confirmed,18:00 on 8 January to 18:00 on 9 January,https://en.wikipedia.org/wiki/London_Underground_strikes
+2017-01-09,tube,network,London Underground,RMT,confirmed,18:00 on 8 January to 18:00 on 9 January,https://en.wikipedia.org/wiki/London_Underground_strikes
+2017-02-21,tube,part,Central and Waterloo & City lines,RMT; ASLEF,announced,From 21:00 on 21 February,https://www.timeout.com/london/blog/theres-going-to-be-a-24-hour-tube-strike-on-the-central-and-waterloo-city-lines-starting-tonight-022117
+2017-02-22,tube,part,Central and Waterloo & City lines,RMT; ASLEF,announced,From 21:00 on 21 February,https://www.timeout.com/london/blog/theres-going-to-be-a-24-hour-tube-strike-on-the-central-and-waterloo-city-lines-starting-tonight-022117
+2018-09-26,tube,part,Piccadilly line,RMT,confirmed,,https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2018-09-27,tube,part,Piccadilly line,RMT,confirmed,,https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2018-09-28,tube,part,Piccadilly line,RMT,confirmed,,https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2018-09-29,tube,part,Piccadilly line,RMT,confirmed,,https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2018-10-05,tube,part,Central line,ASLEF,confirmed,,https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2018-11-07,tube,part,Central and Waterloo & City lines,ASLEF; RMT,confirmed,"The source gives 8 November; Railnews and Time Out give 7 November, which is used here",https://www.wsws.org/en/articles/2018/11/09/lond-n09.html
+2019-12-02,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-03,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-04,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-05,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-06,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-07,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-08,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-09,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-10,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-11,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-13,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-14,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-15,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-16,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-17,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-18,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-19,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-20,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-21,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-22,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-23,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-24,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-27,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-28,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-29,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-30,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2019-12-31,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2020-01-01,rail,part,South Western Railway,RMT,confirmed,"Dates from ITV News, 5 November 2019",https://en.wikipedia.org/wiki/South_Western_Railway_(2017%E2%80%932025)
+2021-02-22,bus,part,"RATP companies, west and south-west London",Unite,confirmed,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-02-23,bus,part,"RATP companies, west and south-west London",Unite,confirmed,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-02-24,bus,part,"RATP companies, west and south-west London",Unite,confirmed,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-03-03,bus,part,London Sovereign,Unite,announced,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-03-05,bus,part,London United; Quality Line,Unite,announced,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-03-06,bus,part,London United,Unite,announced,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-03-10,bus,part,London Sovereign,Unite,announced,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-03-17,bus,part,London Sovereign,Unite,announced,,https://www.unitetheunion.org/news-events/news/2021/march/fresh-london-bus-strikes-this-week-in-battle-to-protect-pay-and-conditions
+2021-11-26,tube,part,"Central, Jubilee, Northern, Piccadilly and Victoria lines",RMT,confirmed,,https://www.pressreader.com/uk/the-scotsman/20211127/281835761972141
+2022-03-01,tube,network,London Underground,RMT,confirmed,,https://www.timeout.com/london/news/another-tube-strike-is-set-to-cause-chaos-tomorrow-030222
+2022-03-03,tube,network,London Underground,RMT,confirmed,,https://www.msn.com/en-gb/news/uknews/london-tube-strike-live-third-day-of-travel-chaos-as-tfl-employees-stage-another-24-hour-walkout/ar-AAUxOK9
+2022-06-06,tube,network,London Underground,RMT,confirmed,Station staff strike; some lines ran,https://en.wikipedia.org/wiki/London_Underground_strikes
+2022-06-21,rail,network,National,RMT,confirmed,81% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-06-21,tube,network,London Underground,RMT,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2022-06-23,rail,network,National,RMT,confirmed,81% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-06-25,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-07-27,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-07-30,rail,network,National,ASLEF,confirmed,32% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-08-13,rail,network,National,ASLEF,confirmed,35% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-08-18,rail,network,National,RMT; TSSA,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-08-19,bus,part,London United,Unite,announced,,https://www.ianvisits.co.uk/articles/london-bus-drivers-to-strike-on-same-day-as-tube-strike-56595/
+2022-08-19,tube,network,London Underground,RMT; Unite,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2022-08-20,bus,part,London United,Unite,announced,,https://www.ianvisits.co.uk/articles/london-bus-drivers-to-strike-on-same-day-as-tube-strike-56595/
+2022-08-20,rail,network,National,RMT; TSSA,confirmed,79% fewer trains planned,https://dataportal.orr.gov.uk/media/2165/passenger-performance-jul-sep-2022.pdf
+2022-08-28,bus,part,London United,Unite,announced,,https://www.wired-gov.net/wg/news.nsf/articles/strike+action+to+affect+some+buses+on+sunday+28+and+monday+29+august+24082022090500?open
+2022-08-29,bus,part,London United,Unite,announced,,https://www.wired-gov.net/wg/news.nsf/articles/strike+action+to+affect+some+buses+on+sunday+28+and+monday+29+august+24082022090500?open
+2022-10-01,rail,network,National,RMT; ASLEF; TSSA,confirmed,87% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-10-05,rail,network,National,ASLEF,confirmed,52% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-10-08,rail,network,National,RMT; TSSA,confirmed,79% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-11-10,tube,network,London Underground,RMT; Unite,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2022-11-22,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-11-25,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-11-25,tube,part,Some stations,RMT,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2022-11-26,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-11-26,rail,network,National,ASLEF,confirmed,43% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-01,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-02,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-03,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-09,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-10,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-13,rail,network,National,RMT,confirmed,79% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-14,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-16,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-16,rail,network,National,RMT,confirmed,79% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-17,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-17,rail,network,National,RMT,confirmed,78% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-24,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-24,rail,network,National,RMT,confirmed,55% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-27,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2022-12-27,rail,network,National,RMT,confirmed,53% fewer trains planned,https://dataportal.orr.gov.uk/media/2189/passenger-performance-oct-dec-2022.pdf
+2022-12-31,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-03,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-01-04,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-04,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-01-05,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-05,rail,network,National,ASLEF,confirmed,75% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-01-06,rail,network,National,RMT,confirmed,81% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-01-07,rail,network,National,RMT,confirmed,80% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-01-10,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-12,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-16,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-19,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-25,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-01-26,bus,part,"Abellio, south and west London",Unite,confirmed,Unite says over 20 strike days took place; these are the 21 it announced,https://www.unitetheunion.org/news-events/news/2023/february/long-running-abellio-london-bus-dispute-ends-as-workers-receive-major-pay-boost
+2023-02-01,rail,network,National,RMT; ASLEF,confirmed,61% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-02-03,rail,network,National,RMT; ASLEF,confirmed,61% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-03-15,tube,network,London Underground,ASLEF; RMT,confirmed,,https://www.kentonline.co.uk/news/national/no-tube-services-on-any-lines-due-to-drivers-strike-83504/
+2023-03-16,rail,network,National,RMT,confirmed,55% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-03-18,rail,network,National,RMT,confirmed,50% fewer trains planned,https://dataportal.orr.gov.uk/media/2203/passenger-performance-jan-mar-2023.pdf
+2023-05-12,rail,network,National,ASLEF,confirmed,62% fewer trains planned,https://dataportal.orr.gov.uk/media/vlqfv4tv/passenger-performance-apr-jun-2023.pdf
+2023-05-13,rail,network,National,RMT,confirmed,48% fewer trains planned,https://dataportal.orr.gov.uk/media/vlqfv4tv/passenger-performance-apr-jun-2023.pdf
+2023-05-31,rail,network,National,ASLEF,confirmed,62% fewer trains planned,https://dataportal.orr.gov.uk/media/vlqfv4tv/passenger-performance-apr-jun-2023.pdf
+2023-06-02,rail,network,National,RMT,confirmed,49% fewer trains planned,https://dataportal.orr.gov.uk/media/vlqfv4tv/passenger-performance-apr-jun-2023.pdf
+2023-06-03,rail,network,National,ASLEF,confirmed,58% fewer trains planned,https://dataportal.orr.gov.uk/media/vlqfv4tv/passenger-performance-apr-jun-2023.pdf
+2023-07-20,rail,network,National,RMT,confirmed,49% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-07-22,rail,network,National,RMT,confirmed,47% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-07-29,rail,network,National,RMT,confirmed,38% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-08-26,rail,network,National,RMT,confirmed,47% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-09-01,rail,network,National,ASLEF,confirmed,68% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-09-02,rail,network,National,RMT,confirmed,47% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-09-30,rail,network,National,ASLEF,confirmed,66% fewer trains planned,https://dataportal.orr.gov.uk/media/1kdfjw4u/performance_stats_release_jul-sep-2023.pdf
+2023-10-04,rail,network,National,ASLEF; RMT,confirmed,,https://dataportal.orr.gov.uk/media/jkfh21zr/performance-stats-release-oct-dec-2023.pdf
+2023-12-03,rail,part,Avanti West Coast; Chiltern; Govia Thameslink; West Midlands Trains,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jkfh21zr/performance-stats-release-oct-dec-2023.pdf
+2023-12-05,rail,part,c2c; Greater Anglia,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jkfh21zr/performance-stats-release-oct-dec-2023.pdf
+2023-12-06,rail,part,Southern and Gatwick Express; South Western Railway; Southeastern,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jkfh21zr/performance-stats-release-oct-dec-2023.pdf
+2023-12-07,rail,part,CrossCountry; Great Western Railway; Heathrow Express,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jkfh21zr/performance-stats-release-oct-dec-2023.pdf
+2024-01-30,rail,part,Govia Thameslink; South Western Railway; Southeastern,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jwfpdpty/performance-stats-release-jan-mar-2024.pdf
+2024-02-02,rail,part,c2c; Greater Anglia; LNER,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jwfpdpty/performance-stats-release-jan-mar-2024.pdf
+2024-02-03,rail,part,Avanti West Coast; East Midlands Railway; West Midlands Railway,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jwfpdpty/performance-stats-release-jan-mar-2024.pdf
+2024-02-05,rail,part,Chiltern; CrossCountry; Great Western Railway; Heathrow Express,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/jwfpdpty/performance-stats-release-jan-mar-2024.pdf
+2024-04-05,rail,part,Avanti West Coast; CrossCountry; East Midlands Railway; West Midlands Trains,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/ocib4lie/performance_stats_release_2024-25_q1.pdf
+2024-04-06,rail,part,Chiltern; Great Western Railway; Heathrow Express; LNER; others,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/ocib4lie/performance_stats_release_2024-25_q1.pdf
+2024-04-08,rail,part,c2c; Govia Thameslink; Greater Anglia; Southeastern; South Western Railway,ASLEF,confirmed,,https://dataportal.orr.gov.uk/media/ocib4lie/performance_stats_release_2024-25_q1.pdf
+2024-05-07,rail,part,c2c; Greater Anglia; Govia Thameslink; Southeastern; South Western Railway,ASLEF,confirmed,,https://www.inverness-courier.co.uk/news/national/how-the-rail-strikes-unfolded-over-two-years-114934/
+2024-05-08,rail,part,Avanti West Coast; Chiltern; Great Western Railway; West Midlands Trains; others,ASLEF,confirmed,,https://www.inverness-courier.co.uk/news/national/how-the-rail-strikes-unfolded-over-two-years-114934/
+2025-08-29,bus,part,Some routes in Richmond,,announced,,https://www.richmond.gov.uk/news/news_august_2025/bus_strikes_disrupt_services
+2025-09-01,bus,part,Some routes in Richmond,,announced,,https://www.richmond.gov.uk/news/news_august_2025/bus_strikes_disrupt_services
+2025-09-07,tube,part,Limited service; finished early,RMT,announced,,https://uk.news.yahoo.com/tube-strikes-full-list-dates-110300951.html
+2025-09-08,tube,network,London Underground,RMT,confirmed,,https://malaymail.com/news/world/2025/09/09/london-commuters-turn-to-bikes-and-boats-as-tube-strike-enters-second-day/190569
+2025-09-09,tube,network,London Underground,RMT,confirmed,,https://malaymail.com/news/world/2025/09/09/london-commuters-turn-to-bikes-and-boats-as-tube-strike-enters-second-day/190569
+2025-09-10,tube,network,London Underground,RMT,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2025-09-11,tube,network,London Underground,RMT,confirmed,,https://en.wikipedia.org/wiki/London_Underground_strikes
+2026-04-21,tube,network,London Underground drivers,RMT,confirmed,Noon on 21 April to noon on 22 April; many trains ran,https://uk.news.yahoo.com/commuters-tube-journeys-delayed-disrupted-162938175.html
+2026-04-22,tube,network,London Underground drivers,RMT,confirmed,Noon on 21 April to noon on 22 April; many trains ran,https://uk.news.yahoo.com/london-tube-strikes-may-2026-102441709.html
+2026-04-23,tube,network,London Underground drivers,RMT,confirmed,Noon on 23 April to noon on 24 April; many trains ran,https://uk.news.yahoo.com/london-tube-strikes-may-2026-102441709.html
+2026-04-24,bus,part,Some Stagecoach routes,,announced,,https://uk.news.yahoo.com/commuters-tube-journeys-delayed-disrupted-162938175.html
+2026-04-24,tube,network,London Underground drivers,RMT,confirmed,Noon on 23 April to noon on 24 April; many trains ran,https://uk.news.yahoo.com/london-tube-strikes-may-2026-102441709.html

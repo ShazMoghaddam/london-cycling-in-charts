@@ -7,7 +7,7 @@ Written by `python data/fetch.py`. Don't edit it by hand.
 - **Days with no data:** 0.
 - **Repeated journeys:** 0.
 - **Journeys with no recorded end:** 67,801. They count as hires but not as arrivals.
-- **Stations:** 843, of which 800 had a hire in the last four weeks. 97.5% of hires started at a station with a known location.
+- **Stations:** 845, of which 800 had a hire in the last four weeks. 99.9% of hires started at a station with a known location.
 
 ## Against TfL's published totals
 

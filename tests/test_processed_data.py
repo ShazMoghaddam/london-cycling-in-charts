@@ -15,7 +15,7 @@ def tables():
 
 def test_every_table_has_a_source():
     listed = set(yaml.safe_load(SOURCES_FILE.read_text())["processed"])
-    assert listed == {path.name for path in PROCESSED.glob("*.csv")}
+    assert listed == {path.name for path in PROCESSED.iterdir() if path.name != ".DS_Store"}
 
 
 def test_every_day_is_present_once(tables):

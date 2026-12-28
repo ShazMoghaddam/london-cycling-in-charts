@@ -41,11 +41,57 @@ processed:
     licence: TfL Transport Data Service terms, based on the Open Government Licence v2.0
     terms: https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service
     caveats:
-      - Locations and docks are from the live feed on the day the pipeline ran, so closed stations have none.
+      - Locations and docks are from the live feed. Closed stations keep their last known location, or one
+        from data/manual/station_locations.csv. A few small ones have none.
       - TfL reuses station numbers, so stations are matched by name. Renames are joined by hand in
         data/manual/station_links.csv.
 
+  cycle_routes.geojson:
+    title: TfL's open cycle routes (Cycleways, Cycle Superhighways and Quietways)
+    provider: Transport for London, Cycle Routes
+    url: https://cycling.data.tfl.gov.uk/CycleRoutes/CycleRoutes.json
+    licence: TfL Transport Data Service terms, based on the Open Government Licence v2.0
+    terms: https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service
+    caveats:
+      - These are the routes open when the pipeline ran, without opening dates, so they can't show
+        what a new route did to hires.
+
+  weather_hourly.csv:
+    title: Hourly temperature, rain, snow and wind for central London
+    provider: Open-Meteo, from the ERA5 reanalysis by the Copernicus Climate Change Service
+    url: https://open-meteo.com/en/docs/historical-weather-api
+    licence: CC BY 4.0, free for non-commercial use
+    terms: https://open-meteo.com/en/terms
+    changes: Converted from UTC to London time, with rain and snow moved to the hour they fell in.
+    caveats:
+      - ERA5 covers an area about 25 km wide, so it misses short local showers.
+      - When the clocks go back, two rows share one `hour`. `hour_utc` is always unique.
+      - Show "Weather data by Open-Meteo.com" with a link wherever it is displayed.
+
+  calendar.csv:
+    title: Bank holidays, strikes and scheme outages by day
+    provider: The holidays Python package (England), and data/manual/strikes.csv
+    url: https://pypi.org/project/holidays/
+    licence: MIT (holidays package)
+    caveats:
+      - Only strikes that a source supports as having happened are marked.
+      - Bus strikes and strikes at single rail companies are not a complete list.
+
 manual:
+  strikes.csv:
+    title: Tube, rail and bus strikes affecting London, with a source for each day
+    provider: ORR quarterly performance reports for national rail; news, union and reference pages for the rest
+    licence: Facts gathered by hand; each row links to its source
+
+  station_locations.csv:
+    title: Locations of closed stations the live feed never listed
+    provider: The spData R package, and a TfL Freedom of Information response (FOI 0689-2122)
+    url: https://github.com/Nowosad/spData
+    licence: CC0 (spData)
+    caveats:
+      - The FOI file gives some closed stations the location of the station that reused their number,
+        so it is only used for three stations that were checked by hand.
+
   official_annual_hires.csv:
     title: TfL's published hires by year, used only to check our totals
     provider: Transport for London via the London Datastore, as republished by DataHub

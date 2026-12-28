@@ -107,6 +107,34 @@ def build_lookup(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
     return resolve(labels(con), read_manual("station_links.csv"), read_manual("not_public.csv"))
 
 
+def remember_stations(live: pd.DataFrame, previous: pd.DataFrame) -> pd.DataFrame:
+    """Add stations the live feed used to list, from the last stations.csv.
+
+    A station leaves the feed as soon as it closes, even for a few days. Without this, a rebuild on
+    the wrong day would lose its location.
+    """
+    live = live.assign(location_source="TfL live feed")
+    # Tables made before location_source existed only had locations from the feed.
+    source = previous.get("location_source", pd.Series("TfL live feed", index=previous.index))
+    from_feed = previous["lat"].notna() & source.fillna("").str.startswith("TfL live feed")
+    gone = previous[from_feed & ~previous["station_id"].isin(live["station_id"])]
+    gone = gone.assign(location_source="TfL live feed, earlier")
+    return pd.concat([live, gone[live.columns]], ignore_index=True)
+
+
+def add_closed_locations(stations: pd.DataFrame, manual: pd.DataFrame) -> pd.DataFrame:
+    """Fill in locations for stations the feed never listed, and say where each came from."""
+    out = stations.copy()
+    out["location_source"] = out["location_source"].astype(object)
+    known = manual.assign(station_id=manual["name"].map(station_id)).set_index("station_id")
+    gaps = out["lat"].isna() & out["station_id"].isin(known.index)
+    ids = out.loc[gaps, "station_id"]
+    for column in ("lat", "lon"):
+        out.loc[gaps, column] = ids.map(known[column].astype(float))
+    out.loc[gaps, "location_source"] = ids.map(known["source"])
+    return out
+
+
 def station_table(
     lookup: pd.DataFrame, live: pd.DataFrame, activity: pd.DataFrame, last_day: str
 ) -> pd.DataFrame:
@@ -114,10 +142,20 @@ def station_table(
     names = lookup.dropna(subset=["station_id"]).groupby("station_id")["station"].first()
     out = activity.merge(names.rename("name"), on="station_id")
     out = out.merge(live.drop(columns="name"), on="station_id", how="left")
+    out = add_closed_locations(out, read_manual("station_locations.csv"))
     out["area"] = out["name"].str.rsplit(", ", n=1).str[-1]
     recent = pd.Timestamp(last_day) - pd.Timedelta(days=28)
     out["in_use"] = pd.to_datetime(out["last_hire"]) >= recent
     out["docks"] = out["docks"].astype("Int64")
     columns = ["station_id", "name", "area", "in_use", "old_number", "new_number"]
-    columns += ["lat", "lon", "docks", "first_hire", "last_hire", "hires", "arrivals"]
+    columns += [
+        "lat",
+        "lon",
+        "location_source",
+        "docks",
+        "first_hire",
+        "last_hire",
+        "hires",
+        "arrivals",
+    ]
     return out[columns].sort_values("station_id", ignore_index=True)

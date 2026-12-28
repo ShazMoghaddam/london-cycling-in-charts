@@ -4,6 +4,7 @@ Usage (from the repo root):
 
     python data/fetch.py                       # everything
     python data/fetch.py --only summaries      # rebuild the summary tables from local files
+    python data/fetch.py --only weather        # the weather alone, without downloading journeys
 
 The first run downloads about 13 GB from TfL, one file at a time. Each file is converted to Parquet
 and then deleted, so the finished data takes about 1.5 GB. If it stops part way, run it again and it
@@ -17,6 +18,7 @@ problem.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from datetime import date
@@ -27,13 +29,13 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cycling import audit, stations, summaries  # noqa: E402
+from cycling import audit, context, stations, summaries  # noqa: E402
 from cycling.config import JOURNEYS, LOCAL, PROCESSED, RAW  # noqa: E402
 from cycling.http import Fetcher  # noqa: E402
 from cycling.journeys import convert  # noqa: E402
 from cycling.listing import journey_files, missing_days  # noqa: E402
 
-STEPS = ("journeys", "summaries", "audit")
+STEPS = ("journeys", "summaries", "routes", "calendar", "weather", "audit")
 
 
 def log(msg: str) -> None:
@@ -58,6 +60,11 @@ def last_day() -> date:
     return max(date.fromisoformat(path.stem.split("_")[1]) for path in converted_files())
 
 
+def last_summary_day() -> date:
+    """The last day in the committed summaries, so context can be rebuilt without the journeys."""
+    return date.fromisoformat(pd.read_csv(PROCESSED / "daily.csv")["date"].max())
+
+
 def step_journeys(con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
     files = journey_files(fetcher)
     if gaps := missing_days(files):
@@ -80,8 +87,30 @@ def step_summaries(con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
     log(f"wrote data/local/station_hourly.parquet ({summaries.station_hourly(con):,} rows)")
     write(summaries.station_monthly(con, end), "station_monthly.csv")
     live = stations.live_stations(fetcher)
+    if (PROCESSED / "stations.csv").exists():
+        previous = pd.read_csv(
+            PROCESSED / "stations.csv", dtype={"old_number": str, "new_number": str}
+        )
+        live = stations.remember_stations(live, previous)
+    else:
+        live["location_source"] = "TfL live feed"
     activity = summaries.station_activity(con)
     write(stations.station_table(lookup, live, activity, str(end)), "stations.csv")
+
+
+def step_routes(_con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
+    routes = context.cycle_routes(fetcher)
+    text = json.dumps(routes, separators=(",", ":"), ensure_ascii=False)
+    (PROCESSED / "cycle_routes.geojson").write_text(text + "\n")
+    log(f"wrote data/processed/cycle_routes.geojson ({len(routes['features'])} routes)")
+
+
+def step_calendar(_con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
+    write(context.calendar(context.read_strikes(), last_summary_day()), "calendar.csv")
+
+
+def step_weather(_con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
+    write(context.fetch_weather(fetcher, last_summary_day()), "weather_hourly.csv")
 
 
 def step_audit(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:

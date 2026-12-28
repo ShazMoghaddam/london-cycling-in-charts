@@ -1,0 +1,35 @@
+name,lat,lon,source,source_url
+"Abyssinia Close, Clapham Junction",51.460333,-0.167029,spData cycle_hire,https://github.com/Nowosad/spData
+"Belgrave Road, Victoria",51.493204,-0.144133,spData cycle_hire,https://github.com/Nowosad/spData
+"Bouverie Street, Temple",51.513821,-0.107928,spData cycle_hire,https://github.com/Nowosad/spData
+"Bradmead, Battersea Park",51.4782,-0.144691,TfL FOI 0689-2122,https://www.whatdotheyknow.com/request/tfl_santander_bicycle_sharing_sc_3/response/1846134/attach/html/4/FOI%200689%202122.csv.txt.html
+"Chancery Lane, Holborn",51.514274,-0.111257,spData cycle_hire,https://github.com/Nowosad/spData
+"Concert Hall Approach 1, South Bank",51.505044,-0.115851,spData cycle_hire,https://github.com/Nowosad/spData
+"Edgware Road Station, Marylebone",51.519968,-0.169774,spData cycle_hire,https://github.com/Nowosad/spData
+"Great Marlborough Street, Soho",51.51462,-0.137841,spData cycle_hire,https://github.com/Nowosad/spData
+"Guildhouse Street, Victoria",51.492346,-0.141334,spData cycle_hire,https://github.com/Nowosad/spData
+"Hammersmith Town Hall, Hammersmith",51.492637,-0.234094,spData cycle_hire,https://github.com/Nowosad/spData
+"Hampstead Road (Cartmel), Euston",51.530078,-0.138846,spData cycle_hire,https://github.com/Nowosad/spData
+"Harrington Square 2, Camden Town",51.533379,-0.139159,spData cycle_hire,https://github.com/Nowosad/spData
+"Hertford Road, De Beauvoir Town",51.537278,-0.079202,spData cycle_hire,https://github.com/Nowosad/spData
+"Jubilee Gardens, South Bank",51.504636,-0.116542,spData cycle_hire,https://github.com/Nowosad/spData
+"Kennington Lane Tesco, Vauxhall",51.48678,-0.115854,spData cycle_hire,https://github.com/Nowosad/spData
+"King Edward Walk, Waterloo",51.49775,-0.10988,spData cycle_hire,https://github.com/Nowosad/spData
+"Lambeth Road, Vauxhall",51.494881,-0.117975,spData cycle_hire,https://github.com/Nowosad/spData
+"Maclise Road, Olympia",51.497608,-0.211456,spData cycle_hire,https://github.com/Nowosad/spData
+"New North Road 1, Hoxton",51.53114,-0.086016,spData cycle_hire,https://github.com/Nowosad/spData
+"Olympia Way, Olympia",51.496101,-0.208158,spData cycle_hire,https://github.com/Nowosad/spData
+"Oval Way, Vauxhall",51.486575,-0.117286,spData cycle_hire,https://github.com/Nowosad/spData
+"Paddington Green Police Station, Paddington",51.519943,-0.170704,spData cycle_hire,https://github.com/Nowosad/spData
+"Riverlight South, Nine Elms",51.481335,-0.138213,TfL FOI 0689-2122,https://www.whatdotheyknow.com/request/tfl_santander_bicycle_sharing_sc_3/response/1846134/attach/html/4/FOI%200689%202122.csv.txt.html
+"Rossmore Road, Marylebone",51.52527,-0.163795,spData cycle_hire,https://github.com/Nowosad/spData
+"South Wharf Road, Paddington",51.517336,-0.175811,spData cycle_hire,https://github.com/Nowosad/spData
+"Southwark Station 1, Southwark",51.504043,-0.105312,spData cycle_hire,https://github.com/Nowosad/spData
+"Southwark Station 2, Southwark",51.504044,-0.104778,spData cycle_hire,https://github.com/Nowosad/spData
+"St. Martin's Street, West End",51.509087,-0.129698,spData cycle_hire,https://github.com/Nowosad/spData
+"Stockwell Roundabout, Stockwell",51.4735,-0.122556,TfL FOI 0689-2122,https://www.whatdotheyknow.com/request/tfl_santander_bicycle_sharing_sc_3/response/1846134/attach/html/4/FOI%200689%202122.csv.txt.html
+"The Green Bridge, Mile End",51.524677,-0.03562,spData cycle_hire,https://github.com/Nowosad/spData
+"Vereker Road, West Kensington",51.489591,-0.209379,spData cycle_hire,https://github.com/Nowosad/spData
+"Walworth Road, Elephant & Castle",51.493373,-0.099681,spData cycle_hire,https://github.com/Nowosad/spData
+"Whiteley's, Bayswater",51.51477,-0.18813,spData cycle_hire,https://github.com/Nowosad/spData
+"Winsland Street, Paddington",51.51678,-0.175489,spData cycle_hire,https://github.com/Nowosad/spData

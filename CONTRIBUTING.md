@@ -24,6 +24,10 @@ CI runs the same checks.
 
 If two stations should be joined, or are joined by mistake, please open an issue with both names and how you know. Renames live in `data/manual/station_links.csv`, and every row there needs a reason.
 
+## Strikes
+
+To add or correct a strike, edit `data/manual/strikes.csv` and link a source. Use `confirmed` only if the source was written during or after the strike. Then run `python data/fetch.py --only calendar`.
+
 ## Style
 
 - Plain, clear names and short docstrings that explain why, not just what.

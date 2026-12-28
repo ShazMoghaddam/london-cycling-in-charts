@@ -5,6 +5,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ## [Unreleased]
 
 ### Added
+- Forecasts: next-day hires and arrivals for every hour at the 100 busiest stations, tested on 12 months the model never trained on, against two simple methods and an estimate of the limit set by chance.
+- A Christmas Day section in chapter 7: with no other public transport running, it beats Christmas Eve and Boxing Day every year.
+- Chapter 8, "Can we predict tomorrow?", with the results, the limits and how the test was kept fair.
 - Findings: seven chapters on Tube strikes, the map, the September 2022 drop, COVID, weather, e-bikes and seasons. Each says what the data can't tell us, and the build fails if the data stops supporting its text.
 - A model of expected hires from season, weekday and weather, so strikes are compared with a normal day that had the same weather.
 - A map of TfL's cycle routes, parks, the Thames and every station, drawn without outside map services.

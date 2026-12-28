@@ -7,7 +7,7 @@ fails with that claim, so the words can't quietly become wrong.
 from __future__ import annotations
 
 from ..theme import picture
-from . import covid, drop, ebikes, seasons, strikes, weather
+from . import covid, drop, ebikes, seasons, strikes, tomorrow, weather
 from .city_map import ALT as MAP_ALT
 from .city_map import NEAR
 
@@ -281,12 +281,17 @@ A little, perhaps. In the latest 12 months, e-bike hires rose {f["ebike_change_p
 def seasons_page(f: dict) -> str:
     index, week, grid = f["index"], f["week"], f["grid"]
     peak = week.stack().idxmax()
+    xmas, minutes = f["christmas"], f["christmas_minutes"]
     ratio = index.max() / index[12]
     check(
         june_or_july_is_busiest=index.idxmax() in (6, 7),
         december_is_quietest=index.idxmin() == 12,
         about_twice=near(ratio, 2, 0.15),
         tuesday_at_eight=peak == (1, 8),
+        christmas_day_always_beats_its_neighbours=(
+            f["christmas"]["25"] > f["christmas"][["24", "26"]].max(axis=1)
+        ).all(),
+        christmas_trips_are_longer=minutes.iloc[1] > 1.8 * minutes.iloc[0],
         monday_and_friday_quieter=week.loc[[0, 4], 8].max() < week.loc[[1, 2, 3], 8].min(),
     )
     drop_friday = 100 * (1 - week.loc[4, 8] / week.loc[1, 8])
@@ -306,10 +311,108 @@ In a typical year, {seasons.MONTHS[index.idxmax() - 1]} is {index.max() - 100:.0
 
 Weekdays have two sharp peaks, at 8am and from 5pm to 7pm. Weekends have one gentle hill, from late morning to early evening. Commuting is now a midweek habit: at 8am, Friday has {drop_friday:.0f}% fewer hires than Tuesday.
 
+## 7.3 The Christmas Day surprise
+
+{picture("c7-christmas", "Bar chart of hires on Christmas Eve, Christmas Day and Boxing Day each year. Christmas Day is the busiest of the three every year")}
+
+Christmas Eve and Boxing Day are usually among the quietest days of the year. Christmas Day, right between them, isn't. In every year since 2017 it has beaten both. In 2019 there were {xmas["25"][2019]:,} hires, against {xmas["24"][2019]:,} the day before.
+
+The likely reason is simple: there's [no Tube, bus or train](https://www.timeout.com/london/news/heres-the-full-list-of-london-tube-train-and-bus-closures-over-christmas-2024-120924) in London on Christmas Day, while the hire bikes keep running. People ride for longer too. The typical trip in {xmas.index[-1]} took {minutes.iloc[1]:.0f} minutes, against {minutes.iloc[0]:.0f} on Christmas Eve. That suggests many are out for a ride, or crossing town the only way they can.
+
 ## What this can't tell us
 
 - The week grid covers {f["period"][0]:%B %Y} to {f["period"][1]:%B %Y} only. It doesn't show whether Fridays were always quieter.
 - Seasons mix weather, daylight and holidays. Chapter 5 separates out the weather.
+"""
+
+
+def tomorrow_page(f: dict) -> str:
+    summary, kinds, gain = f["summary"], f["situations"], f["gain_pct"]
+    hour, day, city = (
+        summary[c] for c in ("hour_error", "station_day_pct", "all_stations_day_pct")
+    )
+    without = hour["model_without_weather"]
+    morning = f["morning"]
+    christmas = f["days"].loc["2025-12-25"]
+    beaten = f["stations_beaten"]
+    where = "all" if beaten == f["stations"] else f"{beaten} of the"
+    check(
+        beats_both_simple_methods=hour["model"] < 0.93 * hour["four_weeks"] < hour["last_week"],
+        beats_them_at_nearly_every_station=f["stations_beaten"] >= 0.95 * f["stations"],
+        still_above_the_limit=hour["model"] > f["chance"],
+        closes_over_half_the_gap=55 < f["gap_closed_pct"] < 75,
+        unusual_days_gain_most=gain[["Bank holidays", "Very wet days"]].min() > gain["Weekdays"],
+        weather_barely_matters_for_an_hour=without < 1.04 * hour["model"],
+        weather_matters_for_a_whole_day=city["model_without_weather"] > 1.4 * city["model"],
+        still_best_without_weather=city["model_without_weather"] < city["four_weeks"],
+        christmas_day_was_missed=christmas["model"] < 0.6 * christmas["actual"],
+        strikes_gain_little=gain["Whole-Tube strikes"] < gain["Weekdays"],
+        morning_gain_is_modest=0 < morning["model"] - morning["four_weeks"] < 0.6,
+    )
+    rows = "\n".join(
+        f"| {name} | {hour[m]:.2f} bikes | {day[m]:.0f}% | {city[m]:.0f}% |"
+        for m, name in tomorrow.NAMES.items()
+    )
+    return f"""# 8. Can we predict tomorrow?
+
+**Yes, usefully, but never perfectly.** For a whole day across {f["stations"]} stations, our forecast misses by about {city["model"]:.0f}%, against {city["last_week"]:.0f}% if you just assume tomorrow will look like the same day last week. For one station in one hour, chance gets in the way, and no model can fix that.
+
+## 8.1 Better than two simple guesses
+
+{picture("c8-accuracy", "Bar chart of the average miss for one station in one hour: same hour last week misses most, then the four-week average, then our model. The limit set by chance is lower still")}
+
+The model forecasts every hour of the next day at the {f["stations"]} busiest stations. It was tested on 12 months it had never been trained on, June 2025 to May 2026.
+
+| Average miss | One station, one hour | One station, whole day | All {f["stations"]} stations, whole day |
+|---|---:|---:|---:|
+{rows}
+
+Over the year, it beats both simple methods at {where} {f["stations"]} stations.
+
+## 8.2 The limit set by chance
+
+A typical hour at one of these stations sees only {summary["average_hires_an_hour"].iloc[0]:.1f} hires. Suppose you knew for certain that a station averages three hires at this hour. Some days there would still be one, and some days five, just by chance.
+
+We can estimate how big that effect is. If people turn up independently, even a perfect forecast would miss by about **{f["chance"]:.1f} bikes** an hour. Last week's figure misses by {hour["last_week"]:.2f} and our model by {hour["model"]:.2f}. So the model closes about {f["gap_closed_pct"]:.0f}% of the gap between the simple guess and the best anyone could do.
+
+{picture("c8-one-station", "Line chart of real and forecast hires in each hour of one week at the busiest station. The forecast follows the daily shape, while real hires jump around it")}
+
+This is an ordinary week at {f["example_name"]}, picked by a fixed rule and not because it went well. The forecast gets the shape of each day, while real hires jump around it.
+
+## 8.3 It earns its keep on unusual days
+
+{picture("c8-kinds-of-day", "Bar chart comparing the average miss of the four-week average and our model on weekdays, weekends, dry days, very wet days, bank holidays and whole-Tube strikes")}
+
+On an ordinary weekday, the average of the last four weeks is already a decent guess, and the model improves on it by {gain["Weekdays"]:.0f}%. On the {kinds["days"]["Bank holidays"]:.0f} bank holidays it improves on it by {gain["Bank holidays"]:.0f}%, and on the {kinds["days"]["Very wet days"]:.0f} very wet days by {gain["Very wet days"]:.0f}%.
+
+Tube strikes are the exception, at {gain["Whole-Tube strikes"]:.0f}%. The model had seen very few before the test year, so it had little to learn from.
+
+{picture("c8-winter", "Line chart of hires a day through winter 2025 to 2026. Our model follows the fall before Christmas and the return in January but misses a jump on Christmas Day; last week's figure lags a week behind")}
+
+Winter shows its strength and its weakness. Last week's figure is always a week late, while the model expects the fall before Christmas and the return in January.
+
+But it badly missed **Christmas Day**: {christmas["actual"]:,.0f} hires, against a forecast of {christmas["model"]:,.0f}. Hire bikes are always busy that day (see [chapter 7](07-the-shape-of-a-year-and-a-week.md)), but the model was only told that it was near Christmas, not which day it was. We found this after the test, so we've left the score as it is. Fixing it now and quoting a better score would be marking our own homework.
+
+## 8.4 Could it help plan the vans?
+
+A little. Bikes pile up at some stations and drain from others, so vans move them around. For each weekday morning, we asked each method to name the 10 stations that would lose the most bikes between 7am and 10am. The model got {morning["model"]:.1f} right on average, against {morning["four_weeks"]:.1f} for the four-week average and {morning["last_week"]:.1f} for last week's figure.
+
+That's only a small gain, because it's mostly the same stations every morning.
+
+## How it works
+
+The model is gradient boosting: hundreds of small decision trees, each correcting the mistakes of the ones before. It sees recent hires at each station, the hour, the day, holidays, Tube strikes and the weather.
+
+- **No peeking.** A forecast only uses hires up to the day before. The stations and settings were chosen on the year before the test year.
+- **It starts in October 2022,** because demand was different before the changes in chapter 3.
+
+## What this can't tell us
+
+- **The weather was real, not forecast.** A live system would use a weather forecast, which is sometimes wrong. For one station in one hour that hardly matters: with no weather at all, the average miss only rises from {hour["model"]:.2f} to {without:.2f}. But for a whole day across all {f["stations"]} stations it goes from {city["model"]:.0f}% to {city["model_without_weather"]:.0f}%, because the weather moves every station the same way. That still beats both simple methods. A real forecast should land somewhere in between.
+- **It predicts hires, not demand.** Nobody can hire from an empty station, so a forecast of few hires could mean few riders or no bikes.
+- **It doesn't know how many bikes are docked,** which real van planning would need.
+- **The limit set by chance is an estimate.** People arriving in groups would raise it, and it uses the model's own forecasts as the true averages.
+- Days when a station was closed all day aren't scored, and neither is 5 August 2025, when the whole scheme was down.
 """
 
 
@@ -321,5 +424,6 @@ PAGES = [
     ("05-rain-and-shine", "Rain and shine", weather_page),
     ("06-the-rise-of-the-e-bike", "The rise of the e-bike", ebikes_page),
     ("07-the-shape-of-a-year-and-a-week", "The shape of a year and a week", seasons_page),
+    ("08-can-we-predict-tomorrow", "Can we predict tomorrow?", tomorrow_page),
 ]
-CHART_MODULES = {1: strikes, 3: drop, 4: covid, 5: weather, 6: ebikes, 7: seasons}
+CHART_MODULES = {1: strikes, 3: drop, 4: covid, 5: weather, 6: ebikes, 7: seasons, 8: tomorrow}

@@ -11,8 +11,8 @@ and then deleted, so the finished data takes about 1.5 GB. If it stops part way,
 carries on from the next file. No API keys are needed.
 
 The full journey table stays in data/local/ (git-ignored). Summary tables go to data/processed/ and
-are described in data/README.md. The audit writes data/COVERAGE.md, and the run fails if it finds a
-problem.
+are described in data/README.md. The forecasts take several minutes, as they train the model several
+times. The audit writes data/COVERAGE.md, and the run fails if it finds a problem.
 """
 
 from __future__ import annotations
@@ -29,13 +29,13 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cycling import audit, context, stations, summaries  # noqa: E402
+from cycling import audit, context, forecast, stations, summaries  # noqa: E402
 from cycling.config import JOURNEYS, LOCAL, PROCESSED, RAW  # noqa: E402
 from cycling.http import Fetcher  # noqa: E402
 from cycling.journeys import convert  # noqa: E402
 from cycling.listing import journey_files, missing_days  # noqa: E402
 
-STEPS = ("journeys", "summaries", "routes", "calendar", "weather", "audit")
+STEPS = ("journeys", "summaries", "routes", "calendar", "weather", "forecasts", "audit")
 
 
 def log(msg: str) -> None:
@@ -112,6 +112,13 @@ def step_calendar(_con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
 
 def step_weather(_con: duckdb.DuckDBPyConnection, fetcher: Fetcher) -> None:
     write(context.fetch_weather(fetcher, last_summary_day()), "weather_hourly.csv")
+
+
+def step_forecasts(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
+    if not summaries.STATION_HOURLY.exists():
+        raise SystemExit("The forecasts need the full journeys. Run python data/fetch.py first.")
+    for name, table in forecast.backtest(con, pd.Timestamp(last_summary_day()), log).items():
+        write(table.round(4), f"{name}.csv")
 
 
 def step_audit(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:

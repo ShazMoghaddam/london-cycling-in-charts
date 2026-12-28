@@ -1,0 +1,67 @@
+{
+  "options": {
+    "color": [
+      "#6db7ff",
+      "#ff6fa5"
+    ],
+    "decimals": 2,
+    "frame": "bezel",
+    "heading": "Average miss by kind of day, in bikes",
+    "height": 230,
+    "highlight": "none",
+    "labels": [
+      "Weekdays",
+      "Weekends",
+      "Dry days",
+      "Very wet days",
+      "Bank holidays",
+      "Whole-Tube strikes"
+    ],
+    "series": [
+      "Average of the last four weeks",
+      "Our model"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        1.57,
+        1.47,
+        1.6,
+        1.49,
+        2.25,
+        2.31
+      ],
+      [
+        1.4,
+        1.32,
+        1.43,
+        1.17,
+        1.33,
+        2.22
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

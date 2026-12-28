@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "london-cycling-in-charts"
-version = "0.2.0"
+version = "0.3.0"
 description = "London's hire bikes since 2017: how weather, strikes and COVID shape demand, and forecasts by station."
 readme = "README.md"
 license = "MIT"
@@ -19,6 +19,7 @@ dependencies = [
   "pandas>=2.2",
   "pyyaml>=6.0",
   "requests>=2.32",
+  "scikit-learn>=1.5",
 ]
 
 [project.optional-dependencies]

@@ -1,0 +1,53 @@
+{
+  "options": {
+    "color": [
+      "#ffa04d",
+      "#6db7ff",
+      "#ff6fa5",
+      "#5f7096"
+    ],
+    "decimals": 2,
+    "frame": "bezel",
+    "heading": "Average miss for one station in one hour, in bikes",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "Same hour last week",
+      "Average of the last four weeks",
+      "Our model",
+      "Limit set by chance"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        1.86,
+        1.55,
+        1.38,
+        1.11
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

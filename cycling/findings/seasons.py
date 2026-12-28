@@ -26,7 +26,17 @@ def results() -> dict:
     keys = [recent["date"].dt.day_of_week, recent["hour"].str[11:13].astype(int)]
     counts = recent.groupby("date").size().index.day_of_week.value_counts()
     week = recent.groupby(keys)["hires"].sum().unstack(fill_value=0)
+    daily = pd.read_csv(PROCESSED / "daily.csv", index_col="date")
+    december = daily["hires"]
+    years = [y for y in grid.index if f"{y}-12-26" in december.index]
+    christmas = pd.DataFrame(
+        {day: [december[f"{y}-12-{day}"] for y in years] for day in ("24", "25", "26")}, index=years
+    )
     return {
+        "christmas": christmas,
+        "christmas_minutes": daily.loc[
+            [f"{years[-1]}-12-{d}" for d in ("24", "25")], "median_minutes"
+        ],
         "grid": grid,
         "index": index,
         "week": week.div(counts.sort_index().to_numpy(), axis=0),
@@ -62,4 +72,22 @@ def charts(found: dict) -> dict:
             **options(mode),
         )
 
-    return {"c7-years": years, "c7-week": hours}
+    def christmas(mode: str):
+        colours = palette(mode)
+        three = found["christmas"]
+        return bc.bars(
+            {
+                "Christmas Eve": three["24"].tolist(),
+                "Christmas Day": three["25"].tolist(),
+                "Boxing Day": three["26"].tolist(),
+            },
+            labels=[str(y) for y in three.index],
+            color=[colours[4], colours[0], colours[3]],
+            heading="Hires at Christmas",
+            axis=True,
+            highlight="none",
+            height=230,
+            **options(mode),
+        )
+
+    return {"c7-years": years, "c7-week": hours, "c7-christmas": christmas}

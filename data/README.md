@@ -15,6 +15,18 @@ Run `python data/fetch.py` from the repo root to rebuild everything here. Source
 | `calendar.csv` | day | `date`, `bank_holiday`, `tube_strike`, `rail_strike`, `bus_strike` (`network`, `part` or blank), `scheme_down` |
 | `cycle_routes.geojson` | open cycle route | `label`, `name`, `programme` |
 
+The forecast tables (`forecast_*.csv`) hold the results of the test in [chapter 8](../findings/08-can-we-predict-tomorrow.md). Errors are the average miss in bikes, unless the column ends in `_pct`. The methods are `last_week`, `four_weeks`, `model` and `model_without_weather`.
+
+| File | One row per |
+|---|---|
+| `forecast_summary.csv` | method |
+| `forecast_situations.csv` | kind of day, such as very wet days |
+| `forecast_stations.csv` | station |
+| `forecast_days.csv` | day, for all 100 stations together |
+| `forecast_morning.csv` | weekday morning: how many of the 10 stations that lost the most bikes each method named |
+| `forecast_example.csv` | hour, for one week at the busiest station |
+| `forecast_settings.csv` | model settings tried |
+
 `stations.csv` has:
 
 - `station_id`: a readable key made from the name, used in every table.

@@ -20,6 +20,17 @@ In a typical year, Jun is 27% above the average month and December 35% below it.
 
 Weekdays have two sharp peaks, at 8am and from 5pm to 7pm. Weekends have one gentle hill, from late morning to early evening. Commuting is now a midweek habit: at 8am, Friday has 37% fewer hires than Tuesday.
 
+## 7.3 The Christmas Day surprise
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../charts/c7-christmas-dark.svg">
+  <img alt="Bar chart of hires on Christmas Eve, Christmas Day and Boxing Day each year. Christmas Day is the busiest of the three every year" src="../charts/c7-christmas-light.svg">
+</picture>
+
+Christmas Eve and Boxing Day are usually among the quietest days of the year. Christmas Day, right between them, isn't. In every year since 2017 it has beaten both. In 2019 there were 34,116 hires, against 10,273 the day before.
+
+The likely reason is simple: there's [no Tube, bus or train](https://www.timeout.com/london/news/heres-the-full-list-of-london-tube-train-and-bus-closures-over-christmas-2024-120924) in London on Christmas Day, while the hire bikes keep running. People ride for longer too. The typical trip in 2025 took 29 minutes, against 11 on Christmas Eve. That suggests many are out for a ride, or crossing town the only way they can.
+
 ## What this can't tell us
 
 - The week grid covers June 2025 to May 2026 only. It doesn't show whether Fridays were always quieter.

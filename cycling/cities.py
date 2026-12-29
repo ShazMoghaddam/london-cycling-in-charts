@@ -284,22 +284,51 @@ def smooth(line: np.ndarray, tolerance: float) -> np.ndarray:
     return np.vstack([smooth(line[: far + 1], tolerance)[:-1], smooth(line[far:], tolerance)])
 
 
-def lines(pieces: np.ndarray, smooth_km: float) -> list[list[list[int]]]:
-    """Straight bits back into smoothed lines, in whole metres east and north of the centre."""
+def runs(pieces: np.ndarray) -> list[np.ndarray]:
+    """Straight bits back into the lines they came from, as points in km."""
     breaks = np.flatnonzero(abs(pieces[1:, :2] - pieces[:-1, 2:]).sum(axis=1) > 1e-9) + 1
+    return [np.vstack([run[:1, :2], run[:, 2:]]) for run in np.split(pieces, breaks)]
+
+
+def chain(runs: list[np.ndarray]) -> list[np.ndarray]:
+    """Join runs of a street that meet end to end, so the picture needs fewer, longer lines."""
+    ends: dict[tuple, list[int]] = {}
+    keys = [tuple(tuple(np.round(run[at], 6)) for at in (0, -1)) for run in runs]
+    for n, pair in enumerate(keys):
+        for key in pair:
+            ends.setdefault(key, []).append(n)
+    used = [False] * len(runs)
+
+    def grow(line: list[np.ndarray], key: tuple) -> None:
+        while True:
+            following = next((n for n in ends[key] if not used[n]), None)
+            if following is None:
+                return
+            used[following] = True
+            start, end = keys[following]
+            run = runs[following] if start == key else runs[following][::-1]
+            line.append(run[1:])
+            key = end if start == key else start
+
     out = []
-    for run in np.split(pieces, breaks):
-        line = smooth(np.vstack([run[:1, :2], run[:, 2:]]), smooth_km)
-        out.append(np.round(line * 1000).astype(int).tolist())
+    for n, run in enumerate(runs):
+        if used[n]:
+            continue
+        used[n] = True
+        forward, back = [run], [run[::-1]]
+        grow(forward, keys[n][1])
+        grow(back, keys[n][0])
+        out.append(np.vstack([*[part[::-1] for part in back[:0:-1]], *forward]))
     return out
 
 
 def drawing(ways: list[dict], centre: tuple[float, float]) -> dict[str, list]:
     """What the map needs: small streets, main roads, tracks and painted lanes.
 
-    Tracks in scraps too short to see are left out of the picture, but not out of the numbers.
+    Lines are smoothed and given in whole metres east and north of the centre. Tracks in scraps too
+    short to see are left out of the picture, but not out of the numbers.
     """
-    out: dict[str, list] = {"street": [], "main": [], "track": [], "lane": []}
+    found: dict[str, list[np.ndarray]] = {kind: [] for kind in SMOOTH_KM}
     tracks: list[np.ndarray] = []
     for way in ways:
         pieces = segments(way, centre, RADIUS_KM)
@@ -309,16 +338,21 @@ def drawing(ways: list[dict], centre: tuple[float, float]) -> dict[str, list]:
         if "track" in offers:
             tracks.append(pieces)
         elif "lane" in offers:
-            out["lane"] += lines(pieces, SMOOTH_KM["lane"])
+            found["lane"] += runs(pieces)
         if road:
-            kind = "main" if road == "main" else "street"
-            out[kind] += lines(pieces, SMOOTH_KM[kind])
+            found["main" if road == "main" else "street"] += runs(pieces)
     label, _, sizes = pieces_of_network(np.vstack(tracks))
     first = np.cumsum([0, *(len(t) for t in tracks[:-1])])
     for pieces, at in zip(tracks, first, strict=True):
         if sizes[label[at]] >= SCRAP_KM:
-            out["track"] += lines(pieces, SMOOTH_KM["track"])
-    return out
+            found["track"] += runs(pieces)
+    return {
+        kind: [
+            np.round(smooth(line, SMOOTH_KM[kind]) * 1000).astype(int).tolist()
+            for line in chain(found[kind])
+        ]
+        for kind in found
+    }
 
 
 def city_maps(folder: Path = CITY_MAPS) -> dict[str, dict]:

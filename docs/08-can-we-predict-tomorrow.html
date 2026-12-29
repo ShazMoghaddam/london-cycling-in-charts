@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can we predict tomorrow? · London Cycling in Charts</title>
+<meta name="description" content="Yes, usefully, but never perfectly. For a whole day across 100 stations, our forecast misses by about 7%, against 16% if you just assume tomorrow will look like the same day last week. For one station in one hour, chance gets in the way, and no model can fix that.">
+<meta name="author" content="Shaz Moghaddam">
+<link rel="canonical" href="https://shazmoghaddam.github.io/london-cycling-in-charts/08-can-we-predict-tomorrow.html">
+<meta property="og:title" content="Can we predict tomorrow? · London Cycling in Charts">
+<meta property="og:description" content="Yes, usefully, but never perfectly. For a whole day across 100 stations, our forecast misses by about 7%, against 16% if you just assume tomorrow will look like the same day last week. For one station in one hour, chance gets in the way, and no model can fix that.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://shazmoghaddam.github.io/london-cycling-in-charts/08-can-we-predict-tomorrow.html">
+<meta property="og:image" content="https://shazmoghaddam.github.io/london-cycling-in-charts/social-preview.png">
+<meta property="og:image:alt" content="A map of London’s cycle routes with the words London Cycling in Charts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f3df" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14203a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 16h32' stroke='%230f7d57' stroke-width='9'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fbf8ea' stroke='%231d2b4f' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Overpass-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">London Cycling in Charts</a>
+  <nav aria-label="Site">
+    <details>
+      <summary>Chapters</summary>
+      <ol class="menu"><li style="--c:var(--r1)"><a href="01-when-the-tube-stops.html">When the Tube stops</a></li><li style="--c:var(--r2)"><a href="02-the-map.html">The map</a></li><li style="--c:var(--r3)"><a href="03-the-sudden-drop.html">The sudden drop</a></li><li style="--c:var(--r4)"><a href="04-the-year-the-rush-hour-vanished.html">The year the rush hour vanished</a></li><li style="--c:var(--r5)"><a href="05-rain-and-shine.html">Rain and shine</a></li><li style="--c:var(--r6)"><a href="06-the-rise-of-the-e-bike.html">The rise of the e-bike</a></li><li style="--c:var(--r7)"><a href="07-the-shape-of-a-year-and-a-week.html">The shape of a year and a week</a></li><li style="--c:var(--r8)"><a href="08-can-we-predict-tomorrow.html" aria-current="page">Can we predict tomorrow?</a></li><li style="--c:var(--r9)"><a href="09-how-does-london-compare.html">How does London compare?</a></li></ol>
+    </details>
+    <a href="data-and-sources.html">Data and sources</a>
+    <a class="wide" href="https://github.com/ShazMoghaddam/london-cycling-in-charts">GitHub</a>
+  </nav>
+</header>
+<main id="main">
+<article style="--c:var(--r8)">
+<header class="opening">
+  <p>Chapter 8 of 9</p>
+  <h1>Can we predict tomorrow?</h1>
+  <div class="intro"><p><strong>Yes, usefully, but never perfectly.</strong> For a whole day across 100 stations, our forecast misses by about 7%, against 16% if you just assume tomorrow will look like the same day last week. For one station in one hour, chance gets in the way, and no model can fix that.</p></div>
+</header>
+<div class="body">
+<h2 id="s8-1"><span>8.1</span> Better than two simple guesses</h2>
+<figure class="chart" tabindex="0" role="group" aria-label="Chart, scrolls sideways on small screens"><picture><source media="(prefers-color-scheme: dark)" srcset="charts/c8-accuracy-dark.svg"><img src="charts/c8-accuracy-light.svg" alt="Bar chart of the average miss for one station in one hour: same hour last week misses most, then the four-week average, then our model. The limit set by chance is lower still" width="760" height="186" decoding="async"></picture></figure>
+
+<p>The model forecasts every hour of the next day at the 100 busiest stations. It was tested on 12 months it had never been trained on, June 2025 to May 2026.</p>
+<div class="table" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Average miss</th>
+<th style="text-align: right;">One station, one hour</th>
+<th style="text-align: right;">One station, whole day</th>
+<th style="text-align: right;">All 100 stations, whole day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Same hour last week</td>
+<td style="text-align: right;">1.86 bikes</td>
+<td style="text-align: right;">26%</td>
+<td style="text-align: right;">16%</td>
+</tr>
+<tr>
+<td>Average of the last four weeks</td>
+<td style="text-align: right;">1.55 bikes</td>
+<td style="text-align: right;">22%</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>Our model</td>
+<td style="text-align: right;">1.38 bikes</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Over the year, it beats both simple methods at all 100 stations.</p>
+<h2 id="s8-2"><span>8.2</span> The limit set by chance</h2>
+<p>A typical hour at one of these stations sees only 2.7 hires. Suppose you knew for certain that a station averages three hires at this hour. Some days there would still be one, and some days five, just by chance.</p>
+<p>We can estimate how big that effect is. If people turn up independently, even a perfect forecast would miss by about <strong>1.1 bikes</strong> an hour. Last week's figure misses by 1.86 and our model by 1.38. So the model closes about 64% of the gap between the simple guess and the best anyone could do.</p>
+<figure class="chart" tabindex="0" role="group" aria-label="Chart, scrolls sideways on small screens"><picture><source media="(prefers-color-scheme: dark)" srcset="charts/c8-one-station-dark.svg"><img src="charts/c8-one-station-light.svg" alt="Line chart of real and forecast hires in each hour of one week at the busiest station. The forecast follows the daily shape, while real hires jump around it" width="760" height="322" loading="lazy" decoding="async"></picture></figure>
+
+<p>This is an ordinary week at Hyde Park Corner, picked by a fixed rule and not because it went well. The forecast gets the shape of each day, while real hires jump around it.</p>
+<h2 id="s8-3"><span>8.3</span> It earns its keep on unusual days</h2>
+<figure class="chart" tabindex="0" role="group" aria-label="Chart, scrolls sideways on small screens"><picture><source media="(prefers-color-scheme: dark)" srcset="charts/c8-kinds-of-day-dark.svg"><img src="charts/c8-kinds-of-day-light.svg" alt="Bar chart comparing the average miss of the four-week average and our model on weekdays, weekends, dry days, very wet days, bank holidays and whole-Tube strikes" width="760" height="326" loading="lazy" decoding="async"></picture></figure>
+
+<p>On an ordinary weekday, the average of the last four weeks is already a decent guess, and the model improves on it by 10%. On the 8 bank holidays it improves on it by 41%, and on the 28 very wet days by 21%.</p>
+<p>Tube strikes are the exception, at 4%. The model had seen very few before the test year, so it had little to learn from.</p>
+<figure class="chart" tabindex="0" role="group" aria-label="Chart, scrolls sideways on small screens"><picture><source media="(prefers-color-scheme: dark)" srcset="charts/c8-winter-dark.svg"><img src="charts/c8-winter-light.svg" alt="Line chart of hires a day through winter 2025 to 2026. Our model follows the fall before Christmas and the return in January but misses a jump on Christmas Day; last week's figure lags a week behind" width="760" height="342" loading="lazy" decoding="async"></picture></figure>
+
+<p>Winter shows its strength and its weakness. Last week's figure is always a week late, while the model expects the fall before Christmas and the return in January.</p>
+<p>But it badly missed <strong>Christmas Day</strong>: 4,734 hires, against a forecast of 1,726. Hire bikes are always busy that day (see <a href="07-the-shape-of-a-year-and-a-week.html">chapter 7</a>), but the model was only told that it was near Christmas, not which day it was. We found this after the test, so we've left the score as it is. Fixing it now and quoting a better score would be marking our own homework.</p>
+<h2 id="s8-4"><span>8.4</span> Could it help plan the vans?</h2>
+<p>A little. Bikes pile up at some stations and drain from others, so vans move them around. For each weekday morning, we asked each method to name the 10 stations that would lose the most bikes between 7am and 10am. The model got 7.6 right on average, against 7.4 for the four-week average and 7.0 for last week's figure.</p>
+<p>That's only a small gain, because it's mostly the same stations every morning.</p>
+<h2 id="how-it-works">How it works</h2>
+<p>The model is gradient boosting: hundreds of small decision trees, each correcting the mistakes of the ones before. It sees recent hires at each station, the hour, the day, holidays, Tube strikes and the weather.</p>
+<ul>
+<li><strong>No peeking.</strong> A forecast only uses hires up to the day before. The stations and settings were chosen on the year before the test year.</li>
+<li><strong>It starts in October 2022,</strong> because demand was different before the changes in chapter 3.</li>
+</ul>
+<h2 id="what-this-can-t-tell-us">What this can't tell us</h2>
+<ul>
+<li><strong>The weather was real, not forecast.</strong> A live system would use a weather forecast, which is sometimes wrong. For one station in one hour that hardly matters: with no weather at all, the average miss only rises from 1.38 to 1.41. But for a whole day across all 100 stations it goes from 7% to 11%, because the weather moves every station the same way. That still beats both simple methods. A real forecast should land somewhere in between.</li>
+<li><strong>It predicts hires, not demand.</strong> Nobody can hire from an empty station, so a forecast of few hires could mean few riders or no bikes.</li>
+<li><strong>It doesn't know how many bikes are docked,</strong> which real van planning would need.</li>
+<li><strong>The limit set by chance is an estimate.</strong> People arriving in groups would raise it, and it uses the model's own forecasts as the true averages.</li>
+<li>Days when a station was closed all day aren't scored, and neither is 5 August 2025, when the whole scheme was down.</li>
+</ul>
+</div>
+</article>
+<nav class="onward" aria-label="Next and previous chapters">
+  <a href="07-the-shape-of-a-year-and-a-week.html" style="--c:var(--r7)"><small>Previous</small>The shape of a year and a week</a>
+  <a href="09-how-does-london-compare.html" style="--c:var(--r9)"><small>Next</small>How does London compare?</a>
+</nav>
+</main>
+<footer>
+  <div class="layer"><div class="words">
+      <p><a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts">GitHub</a></p>
+      <div>
+        <p>© 2026 Shaz Moghaddam · London</p>
+        <p>Charts: <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a> · Code: MIT licence</p>
+        <p>Data: <a href="data-and-sources.html">sources and licences</a></p>
+        <p>No cookies or tracking</p>
+      </div>
+    </div></div>
+  <div class="layer slope" aria-hidden="true"><div class="words">
+      <p><a href="https://shazmoghaddam.github.io/" tabindex="-1">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/" tabindex="-1">LinkedIn</a> · <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts" tabindex="-1">GitHub</a></p>
+      <div>
+        <p>© 2026 Shaz Moghaddam · London</p>
+        <p>Charts: <a href="https://github.com/ShazMoghaddam/bezel-charts" tabindex="-1">Bezel Charts</a> · Code: MIT licence</p>
+        <p>Data: <a href="data-and-sources.html" tabindex="-1">sources and licences</a></p>
+        <p>No cookies or tracking</p>
+      </div>
+    </div></div>
+  <svg class="bike" viewBox="0 0 64 42" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="29" r="11.5"/><circle cx="51" cy="29" r="11.5"/>
+      <path d="M13 29 23 13H44L31 29H13M23 13 31 29M51 29 42.500 6H49M20.500 8H27M24.500 8 23 13"/>
+    </g>
+    <circle cx="31" cy="29" r="2.6" fill="currentColor"/>
+  </svg>
+</footer>
+</body>
+</html>

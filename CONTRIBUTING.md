@@ -16,10 +16,11 @@ The tests run on the summary tables in `data/processed/`, so you don't need the 
 ruff check .
 ruff format .
 python findings/build.py
+python report/build.py
 pytest
 ```
 
-CI runs the same checks, and fails if the committed charts or findings don't match the code. The pages in `findings/` are written by the build, so edit their text in `cycling/findings/pages.py`.
+CI runs the same checks, and fails if the committed charts or findings don't match the code. The pages in `findings/` and `docs/` are written by the builds. Edit a chapter's text in `cycling/findings/pages.py`, and the site's look in `report/assets/style.css`. The summaries on the site's home page come from the table in the README.
 
 ## Station corrections
 

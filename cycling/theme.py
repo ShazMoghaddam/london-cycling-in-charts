@@ -48,6 +48,11 @@ PAPER = {
     },
 }
 MODES = ("light", "dark")
+DESK = {"light": "#f7f3df", "dark": "#14203a"}  # the page the charts sit on
+
+# The map on the site's home page takes its colours from the page's own style sheet.
+ON_PAGE = {name: f"var(--{name.replace('_', '-')})" for name in PAPER["light"]}
+ROUTES_ON_PAGE = [f"var(--r{n})" for n in range(1, len(ROUTES["light"]) + 1)]
 
 
 def bezel_theme(mode: str) -> dict:

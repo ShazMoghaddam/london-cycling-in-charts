@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "london-cycling-in-charts"
-version = "0.4.0"
+version = "1.0.0"
 description = "London's hire bikes since 2017: how weather, strikes and COVID shape demand, forecasts by station, and a comparison with three cities."
 readme = "README.md"
 license = "MIT"
@@ -15,6 +15,7 @@ dependencies = [
   "duckdb>=1.1",
   "holidays>=0.60",
   "openpyxl>=3.1",
+  "markdown>=3.7",
   "numpy>=1.26",
   "pandas>=2.2",
   "pyyaml>=6.0",
@@ -28,6 +29,7 @@ dev = ["pytest>=8.0", "ruff>=0.6"]
 
 [project.urls]
 Homepage = "https://shazmoghaddam.github.io/"
+Report = "https://shazmoghaddam.github.io/london-cycling-in-charts/"
 Repository = "https://github.com/ShazMoghaddam/london-cycling-in-charts"
 
 [tool.setuptools]

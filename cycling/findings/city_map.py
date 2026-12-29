@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 from ..config import MANUAL, PROCESSED
-from ..theme import PAPER, ROUTES
+from ..theme import ON_PAGE, PAPER, ROUTES, ROUTES_ON_PAGE
 
 CENTRE = (-0.1278, 51.5074)  # Charing Cross
 METRES = np.array([111_320 * np.cos(np.radians(51.51)), 111_320])  # per degree, at London
@@ -61,6 +61,14 @@ NEIGHBOURHOODS = [
     ("Bermondsey", -0.0725, 51.4961),
     ("St John’s Wood", -0.1725, 51.5285),
 ]
+
+# On wide screens the home page puts its sign over the south-west, or crops the map here. These
+# names would be cut off, so the page hides them there.
+UNDER_THE_SIGN = {
+    *("Hyde Park Corner", "Battersea", "Battersea Park", "Holland Park", "Shepherd’s Bush"),
+    *("Hammersmith", "Fulham", "Putney", "Clapham Junction", "Chelsea", "Victoria"),
+    *("Kennington", "Stockwell", "Brixton", "Camden Town", "Hackney"),
+}
 
 # The best-known parks, and where their names sit.
 PARK_NAMES = [
@@ -175,8 +183,14 @@ def colour_routes(routes: list[tuple[str, list[np.ndarray]]], colours: int) -> d
 
 
 def draw(found: dict, mode: str) -> str:
-    """The map as a self-contained SVG: no scripts, tiles or outside requests."""
-    ink = PAPER[mode]
+    """The map as a self-contained SVG: no scripts, tiles or outside requests.
+
+    The mode "page" is for the site's home page. It uses the page's colours and font, fills its
+    box, and leaves out the key, which the page explains in words.
+    """
+    on_page = mode == "page"
+    ink = ON_PAGE if on_page else PAPER[mode]
+    route_ink = ROUTES_ON_PAGE if on_page else ROUTES[mode]
     scale = HEIGHT / (NORTH - SOUTH)
     squash = np.cos(np.radians(51.5))
 
@@ -188,6 +202,9 @@ def draw(found: dict, mode: str) -> str:
 
     def path(line) -> str:
         return "M" + "L".join(f"{x(p[0]):.1f} {y(p[1]):.1f}" for p in line)
+
+    def tag(name: str) -> str:
+        return ' class="under"' if on_page and name in UNDER_THE_SIGN else ""
 
     def group(items: list[str], **attrs) -> str:
         text = " ".join(f'{k.replace("_", "-")}="{v}"' for k, v in attrs.items())
@@ -203,19 +220,21 @@ def draw(found: dict, mode: str) -> str:
         for shape in park["geometry"]["coordinates"]
     ]
     park_names = [
-        f'<text x="{x(lon):.0f}" y="{y(lat):.0f}" text-anchor="middle">{escape(name)}</text>'
+        f'<text{tag(name)} x="{x(lon):.0f}" y="{y(lat):.0f}" text-anchor="middle">'
+        f"{escape(name)}</text>"
         for name, lon, lat in PARK_NAMES
     ]
 
     areas = [
-        f'<text x="{x(lon):.0f}" y="{y(lat):.0f}" text-anchor="middle">{escape(name)}</text>'
+        f'<text{tag(name)} x="{x(lon):.0f}" y="{y(lat):.0f}" text-anchor="middle">'
+        f"{escape(name)}</text>"
         for name, lon, lat in NEIGHBOURHOODS
     ]
 
     routes = read_routes()
     colour = found["route_colours"]
     lines = [
-        f'<path d="{"".join(path(part) for part in parts)}" stroke="{ROUTES[mode][colour[name]]}"/>'
+        f'<path d="{"".join(path(part) for part in parts)}" stroke="{route_ink[colour[name]]}"/>'
         for name, parts in routes
     ]
 
@@ -234,7 +253,7 @@ def draw(found: dict, mode: str) -> str:
     ]
     at = stations.set_index("station_id")
     names = [
-        f'<text x="{x(at.lon[key]) + dx:.0f}" y="{y(at.lat[key]) + dy:.0f}" '
+        f'<text{tag(name)} x="{x(at.lon[key]) + dx:.0f}" y="{y(at.lat[key]) + dy:.0f}" '
         f'text-anchor="{anchor}">{escape(name)}</text>'
         for name, key, dx, dy, anchor in PLACES
     ]
@@ -249,7 +268,7 @@ def draw(found: dict, mode: str) -> str:
         f'stroke="{ink["grid"]}"/>',
         *(
             f'<path d="M{36 + 10 * i} {key_y + 17}h10" stroke="{c}" stroke-width="5"/>'
-            for i, c in enumerate(ROUTES[mode][:3])
+            for i, c in enumerate(route_ink[:3])
         ),
         f'<circle cx="51" cy="{key_y + 38}" r="7" fill="{ink["station"]}" '
         f'stroke="{ink["outline"]}" stroke-width="1.6"/>',
@@ -263,10 +282,15 @@ def draw(found: dict, mode: str) -> str:
             )
         ),
     ]
+    if on_page:
+        key, font = [], "inherit"
+    size = (
+        'preserveAspectRatio="xMidYMid slice"' if on_page else f'width="{WIDTH}" height="{HEIGHT}"'
+    )
     alt = escape(ALT)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" '
-        f'width="{WIDTH}" height="{HEIGHT}" role="img" aria-label="{alt}" font-family="{font}">'
+        f'{size} role="img" aria-label="{alt}" font-family="{font}">'
         f"<title>{alt}</title>"
         f'<rect width="{WIDTH}" height="{HEIGHT}" fill="{ink["tile"]}"/>'
         + group(grid, fill="none", stroke=ink["grid"], stroke_width=1)

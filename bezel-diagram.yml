@@ -1,0 +1,200 @@
+# How this repo fits together. Bezel Diagram draws the picture in the README from this file:
+# https://github.com/ShazMoghaddam/bezel-diagram
+# Each arrow has a quote from the code as proof. Change last-checked after checking them against the code.
+
+repo:
+  name: London Cycling in Charts
+  link: https://github.com/ShazMoghaddam/london-cycling-in-charts
+  about: How London uses its hire bikes, told through 90+ million journeys since 2017.
+  built-with: Python, DuckDB, Bezel Charts
+  made-by: Shaz Moghaddam
+  last-checked: 2026-12-29
+
+direction: vertical
+
+# The order here sets the colours: blue, green, amber, then rose.
+groups:
+  data: Data pipeline
+  findings: Findings
+  site: Website
+  care: Checks
+
+boxes:
+  tfl:
+    name: TfL open data
+    kind: outside
+  others:
+    name: Open-Meteo and OpenStreetMap
+    kind: outside
+  bezel:
+    name: Bezel Charts
+    kind: outside
+  reader:
+    name: Reader
+    kind: outside
+
+  fetch:
+    name: Data refresh
+    kind: code
+    group: data
+    path: data/fetch.py
+  manual:
+    name: Hand-made tables
+    kind: data
+    group: data
+    path: data/manual/
+  tables:
+    name: Summary tables
+    kind: data
+    group: data
+    path: data/processed/
+  forecast:
+    name: Forecast model
+    kind: code
+    group: data
+    path: cycling/forecast.py
+
+  build:
+    name: Findings builder
+    kind: code
+    group: findings
+    path: findings/build.py
+  charts:
+    name: Charts and maps
+    kind: page
+    group: findings
+    path: charts/
+  chapters:
+    name: Nine chapters
+    kind: page
+    group: findings
+    path: findings/
+
+  sitebuild:
+    name: Site builder
+    kind: code
+    group: site
+    path: cycling/site.py
+  site:
+    name: Report site
+    kind: page
+    group: site
+    path: docs/
+
+  tests:
+    name: Tests
+    kind: check
+    group: care
+    path: tests/
+
+arrows:
+  # The main path: from TfL's files to someone reading the report.
+  - from: tfl
+    to: fetch
+    label: gives every journey
+    main: true
+    proof:
+      file: data/fetch.py
+      text: raw = fetcher.download(file.url, RAW / file.name, file.size)
+  - from: fetch
+    to: tables
+    label: tidies and sums up
+    main: true
+    proof:
+      file: data/fetch.py
+      text: df.to_csv(PROCESSED / name, index=False, lineterminator="\n")
+  - from: tables
+    to: build
+    label: feed the findings
+    main: true
+    proof:
+      file: cycling/findings/expected.py
+      text: daily = pd.read_csv(PROCESSED / "daily.csv", parse_dates=["date"])
+  - from: build
+    to: chapters
+    label: writes, if claims hold
+    main: true
+    proof:
+      file: findings/build.py
+      text: (HERE / name).write_text(page)
+  - from: chapters
+    to: sitebuild
+    label: give the words
+    main: true
+    proof:
+      file: cycling/site.py
+      text: return (FINDINGS / f"{self.stem}.md").read_text(encoding="utf-8")
+  - from: sitebuild
+    to: site
+    label: builds every page
+    main: true
+    proof:
+      file: cycling/site.py
+      text: path.write_text(text, encoding="utf-8")
+  - from: site
+    to: reader
+    label: read online
+    main: true
+    proof:
+      file: README.md
+      text: "**[Read the report →](https://shazmoghaddam.github.io/london-cycling-in-charts/)**"
+
+  # What else goes in.
+  - from: others
+    to: fetch
+    label: give weather and maps
+    proof:
+      file: cycling/cities.py
+      text: "found = json.loads(fetcher.post_text(OVERPASS_URL, {\"data\": query(CITY_CENTRES[city])}))"
+  - from: manual
+    to: fetch
+    label: add strikes, renames
+    proof:
+      file: cycling/context.py
+      text: return pd.read_csv(MANUAL / "strikes.csv", keep_default_na=False)
+  - from: fetch
+    to: forecast
+    label: runs the test year
+    proof:
+      file: data/fetch.py
+      text: forecast.backtest(con, pd.Timestamp(last_summary_day()), log)
+  - from: forecast
+    to: tables
+    label: results saved in
+    proof:
+      file: data/fetch.py
+      text: write(table.round(4), f"{name}.csv")
+
+  # Charts.
+  - from: build
+    to: charts
+    label: draws day and night
+    proof:
+      file: findings/build.py
+      text: save(chart, draw)
+  - from: bezel
+    to: build
+    label: draws the charts
+    proof:
+      file: cycling/findings/seasons.py
+      text: return bc.matrix(
+  - from: charts
+    to: sitebuild
+    label: copied in
+    proof:
+      file: cycling/site.py
+      text: files[DOCS / "charts" / chart] = (CHARTS / chart).read_text(encoding="utf-8")
+
+  # Checks.
+  - from: tests
+    to: chapters
+    label: rebuild and compare
+    proof:
+      file: tests/test_findings.py
+      text: "assert (ROOT / \"findings\" / name).read_text() == text"
+  - from: tests
+    to: site
+    label: check links, credits
+    proof:
+      file: tests/test_site.py
+      text: "def test_credits_the_licences_ask_for_are_shown(html):"

@@ -1,0 +1,85 @@
+{
+  "options": {
+    "color": [
+      "#ff6fa5",
+      "#6db7ff"
+    ],
+    "dash": "solid,dashed",
+    "decimals": 0,
+    "fill": "none",
+    "frame": "bezel",
+    "heading": "Trips a day in each month, where 100 is the average, 2024 and 2025",
+    "height": 230,
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "series": [
+      "Santander Cycles",
+      "Vélib’"
+    ],
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        75,
+        82,
+        94,
+        99,
+        111,
+        118,
+        118,
+        111,
+        113,
+        110,
+        97,
+        72
+      ],
+      [
+        77,
+        85,
+        102,
+        110,
+        114,
+        124,
+        102,
+        86,
+        121,
+        109,
+        94,
+        75
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "line"
+}

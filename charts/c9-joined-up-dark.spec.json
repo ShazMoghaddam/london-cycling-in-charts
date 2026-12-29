@@ -1,0 +1,49 @@
+{
+  "options": {
+    "color": [
+      "#4fd6a0",
+      "#ffa04d",
+      "#6db7ff",
+      "#ff6fa5"
+    ],
+    "frame": "bezel",
+    "heading": "Share of each city’s cycle track in its largest joined-up piece",
+    "height": 260,
+    "labels": [
+      "Copenhagen",
+      "Amsterdam",
+      "Paris",
+      "London"
+    ],
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      95,
+      78,
+      77,
+      12
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "ring"
+}

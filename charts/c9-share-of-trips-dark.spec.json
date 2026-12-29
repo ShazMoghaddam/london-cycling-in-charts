@@ -1,0 +1,50 @@
+{
+  "options": {
+    "color": [
+      "#ffa04d",
+      "#4fd6a0",
+      "#6db7ff",
+      "#ff6fa5"
+    ],
+    "frame": "bezel",
+    "heading": "Out of every 100 trips, how many are by bike?",
+    "iconPath": "M5.5 10.5a5 5 0 1 0 0 10a5 5 0 1 0 0-10zm0 2.4a2.6 2.6 0 1 1 0 5.2a2.6 2.6 0 1 1 0-5.2zM18.5 10.5a5 5 0 1 0 0 10a5 5 0 1 0 0-10zm0 2.4a2.6 2.6 0 1 1 0 5.2a2.6 2.6 0 1 1 0-5.2zM7 5h5v2H7zM4.6 15L8.6 6.4l1.9.8-3.7 8.3zM14 3.5h4.2v2H16l3.6 9.6-1.9.8zM9.4 8h6.4v2H9.4zM15.6 8.4l1.2 1.6-5.3 6.4H5.4v-2h5.2z",
+    "keyLabel": "trip in 100",
+    "labels": [
+      "Amsterdam",
+      "Copenhagen",
+      "Paris",
+      "London"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      35,
+      28,
+      11,
+      5
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "pictogram"
+}

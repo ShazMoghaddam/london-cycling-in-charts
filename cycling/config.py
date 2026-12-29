@@ -17,9 +17,9 @@ PROCESSED = DATA / "processed"
 MANUAL = DATA / "manual"
 SOURCES_FILE = DATA / "sources.yaml"
 
-# Every request names the project, so TfL can see who is calling and why.
+# Every request names the project, so the servers can see who is calling and why.
 USER_AGENT = (
-    "london-cycling-in-charts/0.1 "
+    "london-cycling-in-charts/0.4 "
     "(open research project; https://github.com/ShazMoghaddam/london-cycling-in-charts)"
 )
 
@@ -39,9 +39,19 @@ FILES_URL = "https://cycling.data.tfl.gov.uk/"
 STATIONS_URL = "https://api.tfl.gov.uk/BikePoint"
 ROUTES_URL = "https://cycling.data.tfl.gov.uk/CycleRoutes/CycleRoutes.json"
 WEATHER_URL = "https://archive-api.open-meteo.com/v1/archive"
+OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 # Charing Cross, the usual centre of London and near the middle of the hire area.
 WEATHER_PLACE = {"latitude": 51.5074, "longitude": -0.1278}
 
 # Days when almost nobody could hire a bike (see data/COVERAGE.md). The first two are the switch to
 # the new hire system.
 OUTAGES = (date(2022, 9, 10), date(2022, 9, 11), date(2025, 8, 5))
+
+# The usual centre of each city in the comparison: Charing Cross, Notre-Dame, Dam Square and City
+# Hall Square.
+CITY_CENTRES = {
+    "London": (51.5074, -0.1278),
+    "Paris": (48.8534, 2.3488),
+    "Amsterdam": (52.3731, 4.8926),
+    "Copenhagen": (55.6761, 12.5683),
+}

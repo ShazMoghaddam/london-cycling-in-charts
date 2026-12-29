@@ -5,6 +5,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ## [Unreleased]
 
 ### Added
+- Chapter 9, "How does London compare?": cycle tracks, joined-up networks, trips by bike and hire bikes in London, Paris, Amsterdam and Copenhagen, with a map of all four at the same scale.
+- One measure of cycle tracks for four cities from OpenStreetMap (`python data/fetch.py --only cities`), within 5 km of each centre. It handles tracks drawn as their own line and tracks only noted on the road.
+- Yearly and monthly Vélib’ trips, and the share of trips by bike in each city, with sources.
 - Forecasts: next-day hires and arrivals for every hour at the 100 busiest stations, tested on 12 months the model never trained on, against two simple methods and an estimate of the limit set by chance.
 - A Christmas Day section in chapter 7: with no other public transport running, it beats Christmas Eve and Boxing Day every year.
 - Chapter 8, "Can we predict tomorrow?", with the results, the limits and how the test was kept fair.

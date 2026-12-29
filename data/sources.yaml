@@ -118,7 +118,41 @@ processed:
     <<: *forecasts
     title: The model settings tried on the year before the test year
 
+  city_lanes.csv: &openstreetmap
+    title: Cycle tracks and lanes within 5 km of four city centres
+    provider: Measured by cycling/cities.py from OpenStreetMap, through the Overpass API
+    url: https://www.openstreetmap.org/copyright
+    licence: Open Database Licence (ODbL) 1.0
+    terms: https://opendatacommons.org/licenses/odbl/1-0/
+    attribution: © OpenStreetMap contributors
+    caveats:
+      - Lengths are for both directions, so a track on one side of a street counts as half.
+      - Volunteers draw the map, so detail and labels vary between cities.
+      - A divided main road is two lines on the map and counts twice in `main_road_km`.
+
+  city_maps.json:
+    <<: *openstreetmap
+    title: Streets, main roads, cycle tracks and painted lanes for the four-city map
+    changes: Lines simplified by up to 20 metres, and scraps of track under 150 metres left out.
+
 manual:
+  cycling_share.csv:
+    title: Share of trips made by bike in four cities
+    provider: Gemeente Amsterdam, City of Copenhagen, Ville de Paris and Transport for London
+    licence: Single figures from public reports; each row links to its source
+    caveats:
+      - Each city counts different trips, so these are a rough guide and not a ranking.
+      - London's 2024 figure is provisional.
+
+  velib_trips.csv:
+    title: Vélib’ trips in Paris by year, and by month for 2024 and 2025
+    provider: Ville de Paris, Bilan des déplacements 2025
+    url: https://cdn.paris.fr/paris/2026/06/03/paris_ra2025-deplacements-a-velo-8-pages-19-05-copie-yKdj.pdf
+    licence: Figures from a public report
+    caveats:
+      - Only trips over three minutes are counted.
+      - Months are rounded to the nearest thousand. They add up to the yearly totals within 0.1%.
+
   strikes.csv:
     title: Tube, rail and bus strikes affecting London, with a source for each day
     provider: ORR quarterly performance reports for national rail; news, union and reference pages for the rest

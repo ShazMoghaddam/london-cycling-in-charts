@@ -152,7 +152,7 @@ def test_half_a_download_is_never_kept(tmp_path, monkeypatch):
 
     fetcher = http.Fetcher(min_interval=0, max_retries=1)
     monkeypatch.setattr(http.time, "sleep", lambda _s: None)
-    monkeypatch.setattr(fetcher.session, "get", lambda *_a, **_k: Response())
+    monkeypatch.setattr(fetcher.session, "request", lambda *_a, **_k: Response())
     with pytest.raises(http.IncompleteDownload):
         fetcher.download("https://example.com/a.csv", tmp_path / "a.csv", expected_size=8)
     assert list(tmp_path.iterdir()) == []

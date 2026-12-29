@@ -15,6 +15,9 @@ Run `python data/fetch.py` from the repo root to rebuild everything here. Source
 | `calendar.csv` | day | `date`, `bank_holiday`, `tube_strike`, `rail_strike`, `bus_strike` (`network`, `part` or blank), `scheme_down` |
 | `cycle_routes.geojson` | open cycle route | `label`, `name`, `programme` |
 
+| `city_lanes.csv` | city | km of `track`, painted `lane`, path `shared` with walkers and `bus_lane` within 5 km of the centre, `main_road_km`, the share of main roads with a track, and the share of track in the largest joined-up piece |
+| `city_maps.json` | city | the lines drawn on the four-city map, in whole metres east and north of the centre |
+
 The forecast tables (`forecast_*.csv`) hold the results of the test in [chapter 8](../findings/08-can-we-predict-tomorrow.md). Errors are the average miss in bikes, unless the column ends in `_pct`. The methods are `last_week`, `four_weeks`, `model` and `model_without_weather`.
 
 | File | One row per |
@@ -44,11 +47,14 @@ The forecast tables (`forecast_*.csv`) hold the results of the test in [chapter 
 - `station_locations.csv`: locations of closed stations the live feed never listed.
 - `parks.geojson`, `thames.geojson`: park and river outlines for the map.
 - `strikes.csv`: one row per strike day and dispute. `outcome` is `confirmed` when a source supports that it happened, and `announced` when we only know it was planned. Only confirmed ones reach `calendar.csv`.
+- `cycling_share.csv`: share of trips by bike in each city. `counts` says which trips, as every city counts differently.
+- `velib_trips.csv`: Vélib’ trips in Paris by year, and by month for 2024 and 2025. Yearly rows have no month.
 - `official_annual_hires.csv`: TfL's published totals, used only to check ours.
 
 ## Local files (`local/`, not in Git)
 
 - `journeys/*.parquet`: every journey, one file per TfL file.
+- `cities/*.json.gz`: streets and cycle tracks around each city centre, as downloaded from OpenStreetMap. Delete them to get newer maps.
 - `station_hourly.parquet`: hires and arrivals by station and hour, for the forecasts.
 
 To query every journey:

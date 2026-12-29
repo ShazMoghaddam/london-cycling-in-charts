@@ -7,7 +7,7 @@ fails with that claim, so the words can't quietly become wrong.
 from __future__ import annotations
 
 from ..theme import picture
-from . import covid, drop, ebikes, seasons, strikes, tomorrow, weather
+from . import compare, covid, drop, ebikes, seasons, strikes, tomorrow, weather
 from .city_map import ALT as MAP_ALT
 from .city_map import NEAR
 
@@ -416,6 +416,112 @@ The model is gradient boosting: hundreds of small decision trees, each correctin
 """
 
 
+def compare_page(f: dict) -> str:
+    lanes, share, yearly = f["lanes"], f["share"]["share_pct"], f["yearly"]
+    track, lane = lanes["main_with_track_pct"], lanes["main_with_track_or_lane_pct"]
+    joined, km, london = lanes["largest_piece_pct"], lanes["track_km"], f["london_share"]
+    santander, velib = yearly["Santander Cycles"], yearly["Vélib’"]
+    ours, paris = f["seasons"]["Santander Cycles"], f["seasons"]["Vélib’"]
+    times = velib[2024] / santander[2024]
+    check(
+        cities_rank_london_paris_amsterdam_copenhagen=track["London"]
+        < track["Paris"]
+        < track["Amsterdam"]
+        < track["Copenhagen"],
+        lanes_do_not_change_the_order=lane["London"] < lane["Paris"] < lane["Amsterdam"],
+        paris_has_over_twice_londons_share=track["Paris"] > 2 * track["London"],
+        amsterdam_has_the_most_track=km.idxmax() == "Amsterdam",
+        londons_track_is_scattered=joined["London"] < 25,
+        the_others_are_mostly_joined_up=joined.drop("London").min() > 70,
+        amsterdam_rides_most=share.idxmax() == "Amsterdam",
+        london_rides_least=share.idxmin() == "London",
+        london_has_grown=london[2024] > london[2019] > london[2000],
+        velib_over_five_times_santander=5 < times < 6,
+        velib_about_doubled_since_2019=1.9 < velib[2025] / velib[2019] < 2.1,
+        santander_is_down_since_2019=santander[2025] < 0.9 * santander[2019],
+        paris_empties_in_august=paris[8] < 0.8 * paris[6],
+        london_does_not=ours[8] > 0.9 * ours[6],
+    )
+    rows = "\n".join(
+        f"| {city} | {track[city]:.0f}% | {lane[city]:.0f}% | {km[city]:.0f} km |"
+        for city in track.sort_values(ascending=False).index
+    )
+    sources = "\n".join(
+        f"| {city} | {row.share_pct:g}% | {row.year} | [{row.counts}]({row.source}) |"
+        for city, row in f["share"].iterrows()
+    )
+    return f"""# 9. How does London compare?
+
+**Central London has cycle tracks beside {track["London"]:.0f}% of its main roads. Paris has {track["Paris"]:.0f}%, Amsterdam {track["Amsterdam"]:.0f}% and Copenhagen {track["Copenhagen"]:.0f}%.** And while the other three have networks, most of London's track is in short, separate pieces.
+
+## 9.1 Four cities, one ruler
+
+{picture("c9-map", compare.map_alt(lanes))}
+
+Cities count their own networks differently, so their official totals can't be compared. We measured all four ourselves from OpenStreetMap: the same map, the same rules, and a circle of the same size, 5 km around each centre.
+
+| Within 5 km of the centre | Main roads with a track | With a track or a painted lane | Cycle track in total |
+|---|---:|---:|---:|
+{rows}
+
+A **track** is mapped as separate from the traffic. A **painted lane** is only a line on the road. The percentages on the map count tracks.
+
+To match Paris, central London would need tracks along about {round(f["catch_up_km"] / 5) * 5:.0f} km more of its main roads, counting each side of a divided road.
+
+Amsterdam has the most track, but its old centre has very little. Its streets there are narrow and may be calm enough without, though this map can't tell us that.
+
+## 9.2 A network, or a set of pieces?
+
+{picture("c9-joined-up", f"Rings showing how much of each city's cycle track is in one joined-up piece: Copenhagen {joined['Copenhagen']:.0f}%, Amsterdam {joined['Amsterdam']:.0f}%, Paris {joined['Paris']:.0f}% and London {joined['London']:.0f}%")}
+
+A track that stops halfway leaves you in the traffic. So we asked: if you only used tracks, how much of them could you reach without leaving? We allowed gaps of up to 25 metres, about the width of a junction.
+
+In Copenhagen, {joined["Copenhagen"]:.0f}% of all the track is in one connected piece. In London the largest piece holds only {joined["London"]:.0f}%. Many London routes join their tracks with quiet streets, which this doesn't count, so the real routes are better connected than the tracks alone.
+
+## 9.3 How much do people ride?
+
+{picture("c9-share-of-trips", f"One bike for each trip in 100: Amsterdam {share['Amsterdam']:.0f}, Copenhagen {share['Copenhagen']:.0f}, Paris {share['Paris']:.0f} and London {share['London']:.0f}")}
+
+Amsterdam comes first here, though Copenhagen has tracks beside more of its main roads. This is a rough guide and not a league table, because each city counts different trips:
+
+| City | Trips by bike | Year | What it counts |
+|---|---:|---|---|
+{sources}
+
+London's figure covers all of Greater London, with far more suburbs than the others, and that pulls it down.
+
+It is rising, though. Cycling went from {london[2000]}% of London trips in 2000 to {london[2019]}% in 2019 and {london[2024]}% in 2024. The spike in 2020 is COVID, when people made far fewer trips by public transport.
+
+{picture("c9-london-share", "Area chart of the share of London trips made by bike from 2014 to 2024. It stays just under 4% until 2019, jumps to 6.2% in 2020, dips to 4% in 2021, then settles at 4.5% to 4.7%")}
+
+## 9.4 Santander and Vélib’
+
+{picture("c9-hire-bikes", "Bar chart of hire bike trips a year from 2018 to 2025. Santander Cycles goes from about 10 million to 9 million, while Vélib’ climbs from 7 million to nearly 50 million")}
+
+Paris's public hire bikes made {velib[2024] / 1e6:.1f} million trips in 2024, more than five times London's {santander[2024] / 1e6:.1f} million. Vélib’ has about doubled since 2019. Santander is {100 * (1 - santander[2025] / santander[2019]):.0f}% down, mostly from the fall in [chapter 3](03-the-sudden-drop.md).
+
+The two schemes aren't the same size. Vélib’ has [about 1,500 stations](https://cdn.paris.fr/paris/2026/06/03/paris_ra2025-deplacements-a-velo-8-pages-19-05-copie-yKdj.pdf) and reaches into the suburbs, against [more than 800](https://content.tfl.gov.uk/travel-in-london-2025-active-travel-trends-acc.pdf) in London. That still leaves each Paris station about three times as busy.
+
+{picture("c9-seasons", "Line chart of trips a day by month for both schemes. They rise and fall together, except that Vélib’ drops sharply in July and August and jumps back in September")}
+
+Through the year the two move together, with one exception: **August**. Paris empties for the summer holidays, and Vélib’ falls {100 * (1 - paris[8] / paris[6]):.0f}% below June. London falls only {100 * (1 - ours[8] / ours[6]):.0f}%.
+
+## How sure are we?
+
+We measured the tracks again with circles of 3, 4 and 6 km, with stricter and looser distances, with different kinds of main road, and with paths where people may also walk left out. London stayed between 15% and 23%, Paris between 41% and 53%, Amsterdam between 66% and 79%, and Copenhagen between 81% and 91%. The order never changed.
+
+The joined-up figures depend more on the gap allowed. From 10 to 100 metres, London goes from 8% to 16%, and stays far behind the rest. Paris and Amsterdam are too close to rank.
+
+## What this can't tell us
+
+- **Whether tracks make people ride.** Cities where many people cycle also build more tracks, and flat land, distances and habits matter too.
+- **How good the tracks are.** The map shows that one exists, not how wide, smooth or safe it is.
+- **How complete the map is.** Volunteers draw OpenStreetMap, and detail varies from city to city.
+- **All hire bikes.** Both cities also have Lime and others, which aren't in these numbers. We found no matching public figures for Amsterdam or Copenhagen.
+- Vélib’ leaves out trips of three minutes or less. They are about 4% of Santander's.
+"""
+
+
 PAGES = [
     ("01-when-the-tube-stops", "When the Tube stops", strikes_page),
     ("02-the-map", "The map", map_page),
@@ -425,5 +531,15 @@ PAGES = [
     ("06-the-rise-of-the-e-bike", "The rise of the e-bike", ebikes_page),
     ("07-the-shape-of-a-year-and-a-week", "The shape of a year and a week", seasons_page),
     ("08-can-we-predict-tomorrow", "Can we predict tomorrow?", tomorrow_page),
+    ("09-how-does-london-compare", "How does London compare?", compare_page),
 ]
-CHART_MODULES = {1: strikes, 3: drop, 4: covid, 5: weather, 6: ebikes, 7: seasons, 8: tomorrow}
+CHART_MODULES = {
+    1: strikes,
+    3: drop,
+    4: covid,
+    5: weather,
+    6: ebikes,
+    7: seasons,
+    8: tomorrow,
+    9: compare,
+}

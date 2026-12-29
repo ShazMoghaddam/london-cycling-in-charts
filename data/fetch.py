@@ -12,7 +12,8 @@ carries on from the next file. No API keys are needed.
 
 The full journey table stays in data/local/ (git-ignored). Summary tables go to data/processed/ and
 are described in data/README.md. The forecasts take several minutes, as they train the model several
-times. The audit writes data/COVERAGE.md, and the run fails if it finds a problem.
+times. The city maps come from OpenStreetMap once and are kept in data/local/cities/. Delete them to
+get newer ones. The audit writes data/COVERAGE.md, and the run fails if it finds a problem.
 """
 
 from __future__ import annotations
@@ -29,13 +30,13 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cycling import audit, context, forecast, stations, summaries  # noqa: E402
-from cycling.config import JOURNEYS, LOCAL, PROCESSED, RAW  # noqa: E402
+from cycling import audit, cities, context, forecast, stations, summaries  # noqa: E402
+from cycling.config import CITY_CENTRES, JOURNEYS, LOCAL, PROCESSED, RAW  # noqa: E402
 from cycling.http import Fetcher  # noqa: E402
 from cycling.journeys import convert  # noqa: E402
 from cycling.listing import journey_files, missing_days  # noqa: E402
 
-STEPS = ("journeys", "summaries", "routes", "calendar", "weather", "forecasts", "audit")
+STEPS = ("journeys", "summaries", "routes", "calendar", "weather", "forecasts", "cities", "audit")
 
 
 def log(msg: str) -> None:
@@ -119,6 +120,19 @@ def step_forecasts(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
         raise SystemExit("The forecasts need the full journeys. Run python data/fetch.py first.")
     for name, table in forecast.backtest(con, pd.Timestamp(last_summary_day()), log).items():
         write(table.round(4), f"{name}.csv")
+
+
+def step_cities(_con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:
+    # The map server is free and often busy, so ask slowly and wait longer before trying again.
+    fetcher = Fetcher(min_interval=10, max_retries=3, timeout=240, first_wait=30)
+    for city in CITY_CENTRES:
+        if not (cities.CITY_MAPS / f"{city.lower()}.json.gz").exists():
+            log(f"downloading the map of {city}")
+            cities.download(fetcher, city)
+    write(cities.city_lanes(), "city_lanes.csv")
+    text = json.dumps(cities.city_maps(), separators=(",", ":"))
+    (PROCESSED / "city_maps.json").write_text(text + "\n")
+    log(f"wrote data/processed/city_maps.json ({len(text) / 1e6:.1f} MB)")
 
 
 def step_audit(con: duckdb.DuckDBPyConnection, _fetcher: Fetcher) -> None:

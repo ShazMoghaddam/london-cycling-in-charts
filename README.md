@@ -11,7 +11,7 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
   <img alt="Map of central London with the Thames, parks and TfL's cycle routes in different colours. The 100 busiest hire stations cluster around Hyde Park, Waterloo, King's Cross and the City" src="charts/c2-map-light.svg">
 </picture>
 
-**Status:** in progress. The data, findings and forecasts are ready. A city comparison and the report site come next.
+**Status:** in progress. The data, findings, forecasts and city comparison are ready. The report site comes next.
 
 **Contents:** [What we found](#what-we-found) · [Plan](#plan) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
 
@@ -27,6 +27,7 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
 | [6. The rise of the e-bike](findings/06-the-rise-of-the-e-bike.md) | E-bikes went from 5% to 19% of hires by adding bikes, not by each one being ridden more |
 | [7. The shape of a year and a week](findings/07-the-shape-of-a-year-and-a-week.md) | June has twice the hires of December, but Christmas Day beats the days either side of it every year |
 | [8. Can we predict tomorrow?](findings/08-can-we-predict-tomorrow.md) | For a whole day at 100 stations, our forecast misses by about 7%, against 16% for the same day last week. Chance sets a limit no model can beat |
+| [9. How does London compare?](findings/09-how-does-london-compare.md) | 18% of central London's main roads have a cycle track beside them, against 46% in Paris, 75% in Amsterdam and 84% in Copenhagen |
 
 Every number in the findings comes from the data when the pages are built. If new data stops supporting a sentence, the build fails.
 
@@ -36,7 +37,7 @@ Every number in the findings comes from the data when the pages are built. If ne
 2. **Context** (done): weather, strikes, bank holidays and TfL's cycle routes.
 3. **Findings** (done): seasons, COVID, the 2023 drop, rain, strikes, e-bikes, and a map of routes and busy stations.
 4. **Forecasts** (done): hourly demand at the 100 busiest stations, tested against two simple methods.
-5. **City comparison:** London beside Amsterdam, Copenhagen and Paris.
+5. **City comparison** (done): London beside Amsterdam, Copenhagen and Paris.
 6. **Report site.**
 
 ## Data
@@ -49,6 +50,8 @@ Two things made this harder than it looks:
 - **Station numbers get reused.** Number 371 was King Edward Walk in Waterloo and is now Brockwell Lido in Brixton. Stations are matched by name instead, with renames joined in a [reviewed table](data/manual/station_links.csv).
 
 Around the hires, the project adds hourly weather, bank holidays, TfL's cycle routes, and a hand-made [list of Tube, rail and bus strikes](data/manual/strikes.csv) with a source for every day. Many announced strikes are called off, so only ones a source supports as having happened are used.
+
+For the comparison, cycle tracks in four cities are measured from OpenStreetMap with one set of rules, because each city counts its own network differently.
 
 The tables are described in [`data/README.md`](data/README.md).
 
@@ -74,6 +77,8 @@ pytest
 
 Training the forecasts takes several minutes, and is part of the first command. To run it alone, once you have the journeys: `python data/fetch.py --only forecasts`.
 
+The city maps come from OpenStreetMap's free server, which is often busy. The step waits and tries again, and can be run alone with `python data/fetch.py --only cities`.
+
 If the download stops, run it again and it carries on from the next file.
 
 ## Layout
@@ -96,11 +101,13 @@ Parks: contains Ordnance Survey data © Crown copyright and database right 2026,
 
 [Weather data by Open-Meteo.com](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), based on ERA5 from the Copernicus Climate Change Service. Times and rain hours were adjusted.
 
+City maps: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/). Vélib’ trips: Ville de Paris, Bilan des déplacements 2025.
+
 This is an independent project. It isn't affiliated with or endorsed by TfL or Santander.
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). The data isn't: it keeps its own terms, mainly TfL's [Transport Data Service terms](https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service) and CC BY 4.0 for the weather. See [`data/sources.yaml`](data/sources.yaml).
+The code is under the [MIT licence](LICENSE). The data isn't: it keeps its own terms, mainly TfL's [Transport Data Service terms](https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service) CC BY 4.0 for the weather, and the Open Database Licence for `city_lanes.csv` and `city_maps.json`, so anything you make from those two tables and share must keep that licence. See [`data/sources.yaml`](data/sources.yaml).
 
 ---
 

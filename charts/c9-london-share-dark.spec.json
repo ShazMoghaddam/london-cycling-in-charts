@@ -1,0 +1,63 @@
+{
+  "options": {
+    "color": "#ff6fa5",
+    "decimals": 1,
+    "frame": "bezel",
+    "heading": "Share of London trips made by bike",
+    "height": 220,
+    "labels": [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "points": true,
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#2c3c5e",
+      "fg": "#f5efd2",
+      "grid": "#2c3c5e",
+      "muted": "#aab3c8",
+      "palette": [
+        "#ff6fa5",
+        "#ffa04d",
+        "#b99aff",
+        "#4fd6a0",
+        "#6db7ff",
+        "#ff8a7a",
+        "#e0b84a",
+        "#45c4d6",
+        "#e08be0",
+        "#a5d06a"
+      ],
+      "tile": "#182745"
+    },
+    "values": [
+      [
+        3.6,
+        3.7,
+        3.6,
+        3.8,
+        3.7,
+        3.6,
+        6.2,
+        4,
+        4.5,
+        4.5,
+        4.7
+      ]
+    ],
+    "width": 760,
+    "zero": true
+  },
+  "spec": "bezel-charts/1",
+  "type": "area"
+}

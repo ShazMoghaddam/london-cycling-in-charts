@@ -4,6 +4,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+- A diagram of how the repo fits together, drawn by Bezel Diagram with a line of code behind every arrow. A workflow redraws it when its YAML file changes, and comments when it may be out of date.
+
 ## [1.0.0] - 2026-12-29
 
 ### Added

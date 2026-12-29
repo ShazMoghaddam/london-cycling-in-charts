@@ -15,7 +15,7 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
 
 **[Read the report →](https://shazmoghaddam.github.io/london-cycling-in-charts/)** Nine chapters, 20+ charts and two maps, by day or by night. No cookies, no tracking, and every number checked against the data.
 
-**Contents:** [What we found](#what-we-found) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
+**Contents:** [What we found](#what-we-found) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [How it fits together](#how-it-fits-together) · [Credits](#credits) · [Licence](#licence)
 
 ## What we found
 
@@ -77,7 +77,59 @@ To see the site on your own computer, run `python -m http.server -d docs` and op
 
 If the download stops, run it again and it carries on from the next file.
 
-## Layout
+## How it fits together
+
+<!-- bezel-diagram:start -->
+<!-- Written by Bezel Diagram. Change bezel-diagram.yml instead of this part, or your edits will be lost. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagram-dark.svg">
+  <img src="assets/diagram-light.svg" alt="Diagram of how London Cycling in Charts fits together. 10 parts of the repo in 4 groups: Data pipeline, Findings, Website and Checks. Outside the repo: TfL open data, Open-Meteo and OpenStreetMap, Bezel Charts and Reader. The main path goes from TfL open data to Data refresh, then Summary tables, then Findings builder, then Nine chapters, then Site builder, then Report site, then Reader.">
+</picture>
+
+<details>
+<summary><strong>About this diagram</strong></summary>
+
+How London uses its hire bikes, told through 90+ million journeys since 2017.
+
+**Repo:** [London Cycling in Charts](<https://github.com/ShazMoghaddam/london-cycling-in-charts>)<br>
+**Built with:** Python, DuckDB, Bezel Charts<br>
+**Made by:** Shaz Moghaddam<br>
+**Last checked by a person:** 29 December 2026
+
+**In words**
+
+10 parts of the repo in 4 groups: Data pipeline, Findings, Website and Checks. Outside the repo: TfL open data, Open-Meteo and OpenStreetMap, Bezel Charts and Reader. The main path goes from TfL open data to Data refresh, then Summary tables, then Findings builder, then Nine chapters, then Site builder, then Report site, then Reader.
+
+- **Data pipeline:** Data refresh (code that runs), Hand-made tables (stored data), Summary tables (stored data), Forecast model (code that runs)
+- **Findings:** Findings builder (code that runs), Charts and maps (something to read), Nine chapters (something to read)
+- **Website:** Site builder (code that runs), Report site (something to read)
+- **Checks:** Tests (pass or fail check)
+
+**Every arrow, with its proof** (the main path is in bold)
+
+| From | What happens | To | Proof in the code |
+|---|---|---|---|
+| TfL open data | **gives every journey** | Data refresh | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/data/fetch.py)<br><code>raw = fetcher.download(file.url, RAW / file.name, file.size)</code> |
+| Data refresh | **tidies and sums up** | Summary tables | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/data/fetch.py)<br><code>df.to&#95;csv(PROCESSED / name, index=False, lineterminator=&#34;&#92;n&#34;)</code> |
+| Summary tables | **feed the findings** | Findings builder | [<code>cycling/findings/expected.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/findings/expected.py)<br><code>daily = pd.read&#95;csv(PROCESSED / &#34;daily.csv&#34;, parse&#95;dates=&#91;&#34;date&#34;&#93;)</code> |
+| Findings builder | **writes, if claims hold** | Nine chapters | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/findings/build.py)<br><code>(HERE / name).write&#95;text(page)</code> |
+| Nine chapters | **give the words** | Site builder | [<code>cycling/site.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/site.py)<br><code>return (FINDINGS / f&#34;{self.stem}.md&#34;).read&#95;text(encoding=&#34;utf-8&#34;)</code> |
+| Site builder | **builds every page** | Report site | [<code>cycling/site.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/site.py)<br><code>path.write&#95;text(text, encoding=&#34;utf-8&#34;)</code> |
+| Report site | **read online** | Reader | [<code>README.md</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/README.md)<br><code>&#42;&#42;&#91;Read the report →&#93;(https&#58;//shazmoghaddam.github.io/london-cycling-in-charts/)&#42;&#42;</code> |
+| Open-Meteo and OpenStreetMap | give weather and maps | Data refresh | [<code>cycling/cities.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/cities.py)<br><code>found = json.loads(fetcher.post&#95;text(OVERPASS&#95;URL, {&#34;data&#34;: query(CITY&#95;CENTRES&#91;city&#93;)}))</code> |
+| Hand-made tables | add strikes, renames | Data refresh | [<code>cycling/context.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/context.py)<br><code>return pd.read&#95;csv(MANUAL / &#34;strikes.csv&#34;, keep&#95;default&#95;na=False)</code> |
+| Data refresh | runs the test year | Forecast model | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/data/fetch.py)<br><code>forecast.backtest(con, pd.Timestamp(last&#95;summary&#95;day()), log)</code> |
+| Forecast model | results saved in | Summary tables | [<code>data/fetch.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/data/fetch.py)<br><code>write(table.round(4), f&#34;{name}.csv&#34;)</code> |
+| Findings builder | draws day and night | Charts and maps | [<code>findings/build.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/findings/build.py)<br><code>save(chart, draw)</code> |
+| Bezel Charts | draws the charts | Findings builder | [<code>cycling/findings/seasons.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/findings/seasons.py)<br><code>return bc.matrix(</code> |
+| Charts and maps | copied in | Site builder | [<code>cycling/site.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/cycling/site.py)<br><code>files&#91;DOCS / &#34;charts&#34; / chart&#93; = (CHARTS / chart).read&#95;text(encoding=&#34;utf-8&#34;)</code> |
+| Tests | rebuild and compare | Nine chapters | [<code>tests/test&#95;findings.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/tests/test_findings.py)<br><code>assert (ROOT / &#34;findings&#34; / name).read&#95;text() == text</code> |
+| Tests | check links, credits | Report site | [<code>tests/test&#95;site.py</code>](https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/HEAD/tests/test_site.py)<br><code>def test&#95;credits&#95;the&#95;licences&#95;ask&#95;for&#95;are&#95;shown(html):</code> |
+
+</details>
+<!-- bezel-diagram:end -->
+
+Drawn by [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram) from [`bezel-diagram.yml`](bezel-diagram.yml), with a line of code behind every arrow.
 
 ```
 cycling/     pipeline code, and cycling/findings with one module per chapter

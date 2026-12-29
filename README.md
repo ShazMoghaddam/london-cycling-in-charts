@@ -93,7 +93,8 @@ How London uses its hire bikes, told through 90+ million journeys since 2017.
 
 **Repo:** [London Cycling in Charts](<https://github.com/ShazMoghaddam/london-cycling-in-charts>)<br>
 **Built with:** Python, DuckDB, Bezel Charts<br>
-**Made by:** Shaz Moghaddam
+**Made by:** Shaz Moghaddam<br>
+**Last checked by a person:** 29 December 2026
 
 **In words**
 

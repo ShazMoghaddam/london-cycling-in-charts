@@ -4,7 +4,13 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-29
+
 ### Added
+- The report site in `docs/`: a home page that opens on the map, a page for each chapter, and a page for sources, licences and privacy. It follows the reader's light or dark setting, works with a keyboard and on a phone, uses no scripts, cookies or tracking, and loads nothing from other websites.
+- A bike that climbs the footer as you scroll. It stays still if you've turned motion off.
+- README banner and social preview, drawn from the project's own map (`python report/images.py`).
+- Tests that the site matches the findings, its links work, every image is described and the credits the licences ask for are shown.
 - Chapter 9, "How does London compare?": cycle tracks, joined-up networks, trips by bike and hire bikes in London, Paris, Amsterdam and Copenhagen, with a map of all four at the same scale.
 - One measure of cycle tracks for four cities from OpenStreetMap (`python data/fetch.py --only cities`), within 5 km of each centre. It handles tracks drawn as their own line and tracks only noted on the road.
 - Yearly and monthly Vélib’ trips, and the share of trips by bike in each city, with sources.
@@ -27,3 +33,6 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Context for the hires: hourly weather from Open-Meteo (ERA5), bank holidays, TfL's open cycle routes, and a hand-made table of Tube, rail and bus strikes since 2017 with a source for every day.
 - Locations for 30+ closed stations, so about 99.9% of hires can be mapped. Stations that leave TfL's live feed keep their last known location.
 - Repo standards: security policy, contribution guide, Dependabot.
+
+[Unreleased]: https://github.com/ShazMoghaddam/london-cycling-in-charts/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ShazMoghaddam/london-cycling-in-charts/releases/tag/v1.0.0

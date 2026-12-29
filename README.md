@@ -1,19 +1,21 @@
+<p align="center">
+  <a href="https://shazmoghaddam.github.io/london-cycling-in-charts/">
+    <img src="assets/banner.png" alt="London Cycling in Charts: 90+ million hire bike journeys since 2017. Behind the title, a map of London with the Thames, cycle routes in different colours and the busiest hire stations." width="100%">
+  </a>
+</p>
+
 # London Cycling in Charts
 
 [![Check](https://github.com/ShazMoghaddam/london-cycling-in-charts/actions/workflows/ci.yml/badge.svg)](https://github.com/ShazMoghaddam/london-cycling-in-charts/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+[![Report: live](https://img.shields.io/badge/report-live-0f7d57)](https://shazmoghaddam.github.io/london-cycling-in-charts/)
 
 How London uses its hire bikes, told through 90+ million Santander Cycles journeys since 2017: the seasons, the weather, strikes and COVID, then forecasts of demand by station.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="charts/c2-map-dark.svg">
-  <img alt="Map of central London with the Thames, parks and TfL's cycle routes in different colours. The 100 busiest hire stations cluster around Hyde Park, Waterloo, King's Cross and the City" src="charts/c2-map-light.svg">
-</picture>
+**[Read the report →](https://shazmoghaddam.github.io/london-cycling-in-charts/)** Nine chapters, 20+ charts and two maps, by day or by night. No cookies, no tracking, and every number checked against the data.
 
-**Status:** in progress. The data, findings, forecasts and city comparison are ready. The report site comes next.
-
-**Contents:** [What we found](#what-we-found) · [Plan](#plan) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
+**Contents:** [What we found](#what-we-found) · [Data](#data) · [What the data can't tell us](#what-the-data-cant-tell-us) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits) · [Licence](#licence)
 
 ## What we found
 
@@ -30,15 +32,6 @@ How London uses its hire bikes, told through 90+ million Santander Cycles journe
 | [9. How does London compare?](findings/09-how-does-london-compare.md) | 18% of central London's main roads have a cycle track beside them, against 46% in Paris, 75% in Amsterdam and 84% in Copenhagen |
 
 Every number in the findings comes from the data when the pages are built. If new data stops supporting a sentence, the build fails.
-
-## Plan
-
-1. **Data pipeline** (done): every journey since 2017 in one tidy, checked format.
-2. **Context** (done): weather, strikes, bank holidays and TfL's cycle routes.
-3. **Findings** (done): seasons, COVID, the 2023 drop, rain, strikes, e-bikes, and a map of routes and busy stations.
-4. **Forecasts** (done): hourly demand at the 100 busiest stations, tested against two simple methods.
-5. **City comparison** (done): London beside Amsterdam, Copenhagen and Paris.
-6. **Report site.**
 
 ## Data
 
@@ -72,12 +65,15 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 python data/fetch.py      # downloads about 13 GB, keeps about 1.5 GB
 python findings/build.py  # redraws the charts and rewrites the findings
+python report/build.py    # builds the report site
 pytest
 ```
 
 Training the forecasts takes several minutes, and is part of the first command. To run it alone, once you have the journeys: `python data/fetch.py --only forecasts`.
 
 The city maps come from OpenStreetMap's free server, which is often busy. The step waits and tries again, and can be run alone with `python data/fetch.py --only cities`.
+
+To see the site on your own computer, run `python -m http.server -d docs` and open http://localhost:8000. `python report/images.py` redraws the banner and the social preview, and needs Chrome or Chromium.
 
 If the download stops, run it again and it carries on from the next file.
 
@@ -86,6 +82,8 @@ If the download stops, run it again and it carries on from the next file.
 ```
 cycling/     pipeline code, and cycling/findings with one module per chapter
 findings/    the findings, written by findings/build.py
+docs/        the report site, written by report/build.py
+report/      the site's build script, style sheet, fonts and images
 charts/      every chart in light and dark, with its data beside it
 data/        fetch script, source register, audit, summary tables, hand-made tables (data/manual)
 tests/       offline checks on the code and the summary tables
@@ -93,7 +91,7 @@ tests/       offline checks on the code and the summary tables
 
 ## Credits
 
-Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts).
+Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts). The site is set in [Overpass](https://github.com/RedHatOfficial/Overpass), under the SIL Open Font License.
 
 Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019].
 

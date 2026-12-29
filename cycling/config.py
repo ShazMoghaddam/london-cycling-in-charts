@@ -19,7 +19,7 @@ SOURCES_FILE = DATA / "sources.yaml"
 
 # Every request names the project, so the servers can see who is calling and why.
 USER_AGENT = (
-    "london-cycling-in-charts/0.4 "
+    "london-cycling-in-charts/1.0 "
     "(open research project; https://github.com/ShazMoghaddam/london-cycling-in-charts)"
 )
 

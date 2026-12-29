@@ -22,8 +22,10 @@ jobs:
       contents: write # to commit the redrawn charts
       actions: write # to run the checks on that commit
     with:
-      build: python findings/build.py
-      chart-paths: charts
+      build: |
+        python findings/build.py
+        python report/build.py
+      chart-paths: charts docs/charts
       install: pip install -e .
       python-version: "3.12"
       checks-workflow: ci.yml

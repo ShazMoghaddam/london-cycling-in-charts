@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and sources · London Cycling in Charts</title>
+<meta name="description" content="Where the data comes from, the licence of every table, and how this site treats privacy.">
+<meta name="author" content="Shaz Moghaddam">
+<link rel="canonical" href="https://shazmoghaddam.github.io/london-cycling-in-charts/data-and-sources.html">
+<meta property="og:title" content="Data and sources · London Cycling in Charts">
+<meta property="og:description" content="Where the data comes from, the licence of every table, and how this site treats privacy.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://shazmoghaddam.github.io/london-cycling-in-charts/data-and-sources.html">
+<meta property="og:image" content="https://shazmoghaddam.github.io/london-cycling-in-charts/social-preview.png">
+<meta property="og:image:alt" content="A map of London’s cycle routes with the words London Cycling in Charts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f3df" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14203a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 16h32' stroke='%230f7d57' stroke-width='9'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fbf8ea' stroke='%231d2b4f' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Overpass-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">London Cycling in Charts</a>
+  <nav aria-label="Site">
+    <details>
+      <summary>Chapters</summary>
+      <ol class="menu"><li style="--c:var(--r1)"><a href="01-when-the-tube-stops.html">When the Tube stops</a></li><li style="--c:var(--r2)"><a href="02-the-map.html">The map</a></li><li style="--c:var(--r3)"><a href="03-the-sudden-drop.html">The sudden drop</a></li><li style="--c:var(--r4)"><a href="04-the-year-the-rush-hour-vanished.html">The year the rush hour vanished</a></li><li style="--c:var(--r5)"><a href="05-rain-and-shine.html">Rain and shine</a></li><li style="--c:var(--r6)"><a href="06-the-rise-of-the-e-bike.html">The rise of the e-bike</a></li><li style="--c:var(--r7)"><a href="07-the-shape-of-a-year-and-a-week.html">The shape of a year and a week</a></li><li style="--c:var(--r8)"><a href="08-can-we-predict-tomorrow.html">Can we predict tomorrow?</a></li><li style="--c:var(--r9)"><a href="09-how-does-london-compare.html">How does London compare?</a></li></ol>
+    </details>
+    <a href="data-and-sources.html">Data and sources</a>
+    <a class="wide" href="https://github.com/ShazMoghaddam/london-cycling-in-charts">GitHub</a>
+  </nav>
+</header>
+<main id="main">
+<article>
+<header class="opening">
+  <h1>Data and sources</h1>
+  <div class="intro"><p>Everything here is built from open data, and the code is public. You can check any number, or build on it.</p></div>
+</header>
+<div class="body">
+<h2 id="credits">Credits</h2>
+<ul>
+  <li><strong>Journeys, stations and cycle routes:</strong> Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]. Used under TfL’s <a href="https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service">transport data terms</a>.</li>
+  <li><strong>Weather:</strong> <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, based on ERA5 from the Copernicus Climate Change Service. Times and rain hours were adjusted.</li>
+  <li><strong>City maps:</strong> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, under the <a href="https://opendatacommons.org/licenses/odbl/">Open Database Licence</a>.</li>
+  <li><strong>Parks:</strong> Contains Ordnance Survey data © Crown copyright and database right 2026, under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</li>
+  <li><strong>Thames and some closed stations:</strong> the <a href="https://github.com/Nowosad/spData">spData</a> package.</li>
+  <li><strong>Vélib’ trips:</strong> Ville de Paris, Bilan des déplacements 2025.</li>
+  <li><strong>Charts:</strong> <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a>. <strong>Fonts:</strong> Overpass and Overpass Mono, under the SIL Open Font License.</li>
+</ul>
+<p>This is an independent project. It isn’t affiliated with or endorsed by TfL or Santander.</p>
+<h2 id="tables">Every table</h2>
+<p>The code is under the MIT licence. The data keeps its own terms, shown here. The <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/sources.yaml">source register</a> has the caveats too, and the <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/COVERAGE.md">data audit</a> lists the checks and outages.</p>
+<div class="table" tabindex="0" role="group" aria-label="Table"><table>
+<thead><tr><th scope="col">Table</th><th scope="col">What’s in it</th><th scope="col">From</th><th scope="col">Licence</th></tr></thead>
+<tbody><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/daily.csv">daily.csv</a></td><td>Hires, e-bike hires and median trip length by day</td><td>Transport for London, Santander Cycles journey data</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/hourly.csv">hourly.csv</a></td><td>Hires across London in every hour</td><td>Transport for London, Santander Cycles journey data</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/bikes_monthly.csv">bikes_monthly.csv</a></td><td>Hires, bikes used and typical trip length by bike type and month</td><td>Transport for London, Santander Cycles journey data</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/station_monthly.csv">station_monthly.csv</a></td><td>Hires and arrivals by station and month</td><td>Transport for London, Santander Cycles journey data</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/stations.csv">stations.csv</a></td><td>Every public station since 2017, with its location where known</td><td>Transport for London, journey data and the BikePoint feed</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/cycle_routes.geojson">cycle_routes.geojson</a></td><td>TfL&#x27;s open cycle routes (Cycleways, Cycle Superhighways and Quietways)</td><td>Transport for London, Cycle Routes</td><td>TfL Transport Data Service terms, based on the Open Government Licence v2.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/weather_hourly.csv">weather_hourly.csv</a></td><td>Hourly temperature, rain, snow and wind for central London</td><td>Open-Meteo, from the ERA5 reanalysis by the Copernicus Climate Change Service</td><td>CC BY 4.0, free for non-commercial use</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/calendar.csv">calendar.csv</a></td><td>Bank holidays, strikes and scheme outages by day</td><td>The holidays Python package (England), and data/manual/strikes.csv</td><td>MIT (holidays package)</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_summary.csv">forecast_summary.csv</a></td><td>Average miss for each forecasting method</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_situations.csv">forecast_situations.csv</a></td><td>Average miss by kind of day</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_stations.csv">forecast_stations.csv</a></td><td>Average miss at each of the 100 stations</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_days.csv">forecast_days.csv</a></td><td>Real and forecast hires a day, all 100 stations together</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_morning.csv">forecast_morning.csv</a></td><td>How many of the 10 fastest-draining stations each method named, by weekday morning</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_example.csv">forecast_example.csv</a></td><td>One week of hourly hires and forecasts at the busiest station</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/forecast_settings.csv">forecast_settings.csv</a></td><td>The model settings tried on the year before the test year</td><td>Made by cycling/forecast.py from the TfL journeys and the weather and calendar above</td><td>As for the journeys and the weather</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/city_lanes.csv">city_lanes.csv</a></td><td>Cycle tracks and lanes within 5 km of four city centres</td><td>Measured by cycling/cities.py from OpenStreetMap, through the Overpass API</td><td>Open Database Licence (ODbL) 1.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/processed/city_maps.json">city_maps.json</a></td><td>Streets, main roads, cycle tracks and painted lanes for the four-city map</td><td>Measured by cycling/cities.py from OpenStreetMap, through the Overpass API</td><td>Open Database Licence (ODbL) 1.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/cycling_share.csv">cycling_share.csv</a></td><td>Share of trips made by bike in four cities</td><td>Gemeente Amsterdam, City of Copenhagen, Ville de Paris and Transport for London</td><td>Single figures from public reports; each row links to its source</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/velib_trips.csv">velib_trips.csv</a></td><td>Vélib’ trips in Paris by year, and by month for 2024 and 2025</td><td>Ville de Paris, Bilan des déplacements 2025</td><td>Figures from a public report</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/strikes.csv">strikes.csv</a></td><td>Tube, rail and bus strikes affecting London, with a source for each day</td><td>ORR quarterly performance reports for national rail; news, union and reference pages for the rest</td><td>Facts gathered by hand; each row links to its source</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/parks.geojson">parks.geojson</a></td><td>Public parks and gardens over 6 hectares, for the map</td><td>Ordnance Survey, OS Open Greenspace (October 2026)</td><td>Open Government Licence v3.0</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/thames.geojson">thames.geojson</a></td><td>The River Thames through London, for the map</td><td>Made from the gap between boroughs in the spData package&#x27;s London boundaries</td><td>CC0 (spData)</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/station_locations.csv">station_locations.csv</a></td><td>Locations of closed stations the live feed never listed</td><td>The spData R package, and a TfL Freedom of Information response (FOI 0689-2122)</td><td>CC0 (spData)</td></tr><tr><td><a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/blob/main/data/manual/official_annual_hires.csv">official_annual_hires.csv</a></td><td>TfL&#x27;s published hires by year, used only to check our totals</td><td>Transport for London via the London Datastore, as republished by DataHub</td><td>Open Government Licence v2.0 (London Datastore), CC BY 4.0 (DataHub)</td></tr></tbody></table></div>
+<h2 id="privacy">Privacy</h2>
+<p>This site has no cookies, analytics, forms or adverts, and loads nothing from other websites. It’s hosted on GitHub Pages, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub logs visitors’ IP addresses</a> for security. The journey data has no names or rider details.</p>
+<h2 id="corrections">Found a mistake?</h2>
+<p>Please <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts/issues">open an issue on GitHub</a>. Corrections to station names and strikes are especially welcome.</p>
+</div>
+</article>
+</main>
+<footer>
+  <div class="layer"><div class="words">
+      <p><a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts">GitHub</a></p>
+      <div>
+        <p>© 2026 Shaz Moghaddam · London</p>
+        <p>Charts: <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a> · Code: MIT licence</p>
+        <p>Data: <a href="data-and-sources.html">sources and licences</a></p>
+        <p>No cookies or tracking</p>
+      </div>
+    </div></div>
+  <div class="layer slope" aria-hidden="true"><div class="words">
+      <p><a href="https://shazmoghaddam.github.io/" tabindex="-1">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/" tabindex="-1">LinkedIn</a> · <a href="https://github.com/ShazMoghaddam/london-cycling-in-charts" tabindex="-1">GitHub</a></p>
+      <div>
+        <p>© 2026 Shaz Moghaddam · London</p>
+        <p>Charts: <a href="https://github.com/ShazMoghaddam/bezel-charts" tabindex="-1">Bezel Charts</a> · Code: MIT licence</p>
+        <p>Data: <a href="data-and-sources.html" tabindex="-1">sources and licences</a></p>
+        <p>No cookies or tracking</p>
+      </div>
+    </div></div>
+  <svg class="bike" viewBox="0 0 64 42" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="29" r="11.5"/><circle cx="51" cy="29" r="11.5"/>
+      <path d="M13 29 23 13H44L31 29H13M23 13 31 29M51 29 42.500 6H49M20.500 8H27M24.500 8 23 13"/>
+    </g>
+    <circle cx="31" cy="29" r="2.6" fill="currentColor"/>
+  </svg>
+</footer>
+</body>
+</html>
